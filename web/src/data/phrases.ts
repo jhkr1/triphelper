@@ -1047,6 +1047,36 @@ export const phraseSets = {
     { "source": "Buni ko'rsating", "pronunciation": "부니 쿠르사팅", "pronunciationEn": "bu-NI kur-SA-ting", "meaning": "이것 좀 보여주세요.", "meaningEn": "Please show me this." },
     { "source": "Men bron qilganman", "pronunciation": "멘 브론 킬간만", "pronunciationEn": "men bron kil-GAN-man", "meaning": "예약했어요. (체크인할게요)", "meaningEn": "I have a reservation." },
     { "source": "Chiqish soat nechada?", "pronunciation": "치키시 소앗 네차다?", "pronunciationEn": "chi-KISH so-AT ne-cha-DA?", "meaning": "체크아웃은 몇 시인가요?", "meaningEn": "What time is checkout?" }
+  ],
+  "icelandic": [
+    { "source": "Góðan daginn", "pronunciation": "고단 다인", "pronunciationEn": "GO-than DYE-in", "meaning": "안녕하세요.", "meaningEn": "Hello." },
+    { "source": "Takk fyrir", "pronunciation": "탁 피리르", "pronunciationEn": "tahk FIH-rir", "meaning": "감사합니다.", "meaningEn": "Thank you." },
+    { "source": "Fyrirgefðu", "pronunciation": "피리르게브두", "pronunciationEn": "FIH-rir-gev-thu", "meaning": "죄송합니다.", "meaningEn": "Sorry." },
+    { "source": "Hvað kostar þetta?", "pronunciation": "크바드 코스타르 쎄타?", "pronunciationEn": "kvath KOS-tar THET-ta?", "meaning": "이거 얼마예요?", "meaningEn": "How much is this?" },
+    { "source": "Hvar er klósettið?", "pronunciation": "크바르 에르 클로세티드?", "pronunciationEn": "kvar er KLO-set-tith?", "meaning": "화장실이 어디예요?", "meaningEn": "Where is the restroom?" },
+    { "source": "Má ég sjá þetta?", "pronunciation": "마우 예흐 시아우 쎄타?", "pronunciationEn": "mow yekh syow THET-ta?", "meaning": "이것 좀 보여주세요.", "meaningEn": "May I see this?" },
+    { "source": "Ég á pöntun", "pronunciation": "예흐 아우 푄툰", "pronunciationEn": "yekh ow PUHN-tun", "meaning": "예약했어요. (체크인할게요)", "meaningEn": "I have a reservation." },
+    { "source": "Hvenær er útskráning?", "pronunciation": "크베나이르 에르 우트스크라우닝?", "pronunciationEn": "KVEH-nyre er OOT-skrow-ning?", "meaning": "체크아웃은 몇 시인가요?", "meaningEn": "What time is checkout?" }
+  ],
+  "finnish": [
+    { "source": "Hei", "pronunciation": "헤이", "pronunciationEn": "hey", "meaning": "안녕하세요.", "meaningEn": "Hello." },
+    { "source": "Kiitos", "pronunciation": "키토스", "pronunciationEn": "KEE-tos", "meaning": "감사합니다.", "meaningEn": "Thank you." },
+    { "source": "Anteeksi", "pronunciation": "안테크시", "pronunciationEn": "AN-tehk-si", "meaning": "죄송합니다.", "meaningEn": "Sorry." },
+    { "source": "Paljonko tämä maksaa?", "pronunciation": "팔리온코 태매 막사?", "pronunciationEn": "PAL-yon-ko TA-ma MAK-saa?", "meaning": "이거 얼마예요?", "meaningEn": "How much is this?" },
+    { "source": "Missä on vessa?", "pronunciation": "미쌔 온 베싸?", "pronunciationEn": "MIS-sa on VES-sa?", "meaning": "화장실이 어디예요?", "meaningEn": "Where is the restroom?" },
+    { "source": "Voisitteko näyttää tämän?", "pronunciation": "보이시테코 내위태 태맨?", "pronunciationEn": "VOI-sit-te-ko NAY-ut-ta TA-man?", "meaning": "이것 좀 보여주세요.", "meaningEn": "Could you show me this?" },
+    { "source": "Minulla on varaus", "pronunciation": "미눌라 온 바라우스", "pronunciationEn": "MI-nul-la on VA-ra-us", "meaning": "예약했어요. (체크인할게요)", "meaningEn": "I have a reservation." },
+    { "source": "Mihin aikaan on uloskirjautuminen?", "pronunciation": "미힌 아이칸 온 울로스키르야우투미넨?", "pronunciationEn": "MI-hin AI-kaan on U-los-kir-yau-tu-mi-nen?", "meaning": "체크아웃은 몇 시인가요?", "meaningEn": "What time is checkout?" }
+  ],
+  "slovenian": [
+    { "source": "Dober dan", "pronunciation": "도베르 단", "pronunciationEn": "DO-ber dahn", "meaning": "안녕하세요.", "meaningEn": "Hello." },
+    { "source": "Hvala", "pronunciation": "흐발라", "pronunciationEn": "HVAH-lah", "meaning": "감사합니다.", "meaningEn": "Thank you." },
+    { "source": "Oprostite", "pronunciation": "오프로스티테", "pronunciationEn": "o-PROS-ti-teh", "meaning": "죄송합니다.", "meaningEn": "Sorry." },
+    { "source": "Koliko stane?", "pronunciation": "콜리코 스타네?", "pronunciationEn": "KO-li-ko STAH-neh?", "meaning": "이거 얼마예요?", "meaningEn": "How much is this?" },
+    { "source": "Kje je stranišče?", "pronunciation": "크예 예 스트라니슈체?", "pronunciationEn": "kyeh yeh stra-NEESH-cheh?", "meaning": "화장실이 어디예요?", "meaningEn": "Where is the restroom?" },
+    { "source": "Mi lahko to pokažete?", "pronunciation": "미 라흐코 토 포카제테?", "pronunciationEn": "mee LAH-ko toh po-KAH-zheh-teh?", "meaning": "이것 좀 보여주세요.", "meaningEn": "Could you show me this?" },
+    { "source": "Imam rezervacijo", "pronunciation": "이맘 레제르바치요", "pronunciationEn": "EE-mahm re-zer-VA-tsi-yo", "meaning": "예약했어요. (체크인할게요)", "meaningEn": "I have a reservation." },
+    { "source": "Ob kateri uri je odjava?", "pronunciation": "오브 카테리 우리 예 오댜바?", "pronunciationEn": "ob ka-TEH-ri OO-ri yeh od-YA-va?", "meaning": "체크아웃은 몇 시인가요?", "meaningEn": "What time is checkout?" }
   ]
 } satisfies Record<string, Phrase[]>;
 

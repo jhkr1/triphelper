@@ -51,6 +51,10 @@ const CURATED = {
   saipan: ["Managaha", "Mount Tapochau", "Banzai Cliff", "Suicide Cliff", "American Memorial Park", "Tinian", "Laulau Bay"],
   croatia: ["Walls of Dubrovnik", "Plitvice Lakes National Park", "Diocletian's Palace", "Krka National Park", "St. Mark's Church, Zagreb", "Zagreb Cathedral", "Sea Organ", "Hvar (town)"],
   uzbekistan: ["Registan", "Gur-e-Amir", "Shah-i-Zinda", "Bibi-Khanym Mosque", "Po-i-Kalyan", "Ark of Bukhara", "Itchan Kala", "Chorsu Bazaar"],
+  iceland: ["Hallgrímskirkja", "Blue Lagoon (geothermal spa)", "Þingvellir", "Gullfoss", "Strokkur", "Seljalandsfoss", "Skógafoss", "Jökulsárlón"],
+  belgium: ["Grand-Place", "Manneken Pis", "Atomium", "Galeries Royales Saint-Hubert", "Belfry of Bruges", "Gravensteen", "St Bavo's Cathedral, Ghent", "Cathedral of Our Lady (Antwerp)"],
+  finland: ["Helsinki Cathedral", "Suomenlinna", "Temppeliaukio Church", "Uspenski Cathedral", "Sibelius Monument", "Esplanadi", "Santa Claus Village", "Turku Castle"],
+  slovenia: ["Lake Bled", "Bled Castle", "Ljubljana Castle", "Triple Bridge", "Postojna Cave", "Predjama Castle", "Lake Bohinj", "Piran"],
   indonesia: ["Borobudur","Prambanan", "Tanah Lot", "Uluwatu Temple", "Ubud", "Mount Bromo", "Komodo National Park", "National Monument (Indonesia)"],
 };
 
@@ -105,6 +109,21 @@ const DISPLAY_NAMES = {
   "Chorsu Bazaar": "초르수 바자르",
   "Tinian": "티니안섬",
   "Laulau Bay": "라우라우 베이",
+  "Seljalandsfoss": "셀랴란드스포스",
+  "Jökulsárlón": "요쿨살론 빙하 호수",
+  "Royal Saint-Hubert Galleries": "생튀베르 갤러리",
+  "Galeries Royales Saint-Hubert": "생튀베르 갤러리",
+  "Belfry of Bruges": "브뤼헤 종탑",
+  "Gravensteen": "그라벤스테인 성",
+  "Saint Bavo's Cathedral, Ghent": "성 바보 대성당",
+  "Cathedral of Our Lady (Antwerp)": "안트베르펜 성모 대성당",
+  "Sibelius Monument": "시벨리우스 기념비",
+  "Esplanadi": "에스플라나디 공원",
+  "Predjama Castle": "프레드야마성",
+  "Lake Bled": "블레드 호수",
+  "Bled Castle": "블레드성",
+  "Lake Bohinj": "보힌 호수",
+  "Triple Bridge": "삼중교",
 };
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

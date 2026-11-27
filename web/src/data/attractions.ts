@@ -3678,5 +3678,397 @@ export const attractions: Record<string, Attraction[]> = {
       "city": "타슈켄트",
       "summary": ""
     }
+  ],
+  "iceland": [
+    {
+      "name": "할그림스키르캬",
+      "nameEn": "Hallgrímskirkja",
+      "wiki": "할그림스키르캬",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Hallgrimskirkja_mai_2026.jpg/500px-Hallgrimskirkja_mai_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 64.1417,
+        "lng": -21.9266
+      },
+      "city": "레이캬비크",
+      "summary": "아이슬란드에 위치한 교회"
+    },
+    {
+      "name": "블루 라군",
+      "nameEn": "Blue Lagoon (geothermal spa)",
+      "wiki": "블루 라군 (온천)",
+      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/00/Blue_Lagoon_Main_Building.JPG/500px-Blue_Lagoon_Main_Building.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 63.8799,
+        "lng": -22.4481
+      },
+      "city": "레이캬비크",
+      "summary": "블루 라군은 아이슬란드에 있는 온천 시설로, 레이캬비크 남서쪽 약 40km에 위치해 있다."
+    },
+    {
+      "name": "팅크베틀리르",
+      "nameEn": "Þingvellir",
+      "wiki": "팅크베틀리르",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/%C3%9Eingvellir_from_the_information_centre.JPG/500px-%C3%9Eingvellir_from_the_information_centre.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 64.25381,
+        "lng": -21.03725
+      },
+      "city": "레이캬비크",
+      "summary": "팅크베틀리르는 아이슬란드의 국립 공원 지역으로, 유네스코 세계유산에도 등록되어 있다."
+    },
+    {
+      "name": "굴포스",
+      "nameEn": "Gullfoss",
+      "wiki": "굴포스",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Gullfoss_from_the_Air_%28cropped%29.jpg/500px-Gullfoss_from_the_Air_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 64.32611,
+        "lng": -20.12111
+      },
+      "city": "",
+      "summary": "굴포스는 아이슬란드 남서쪽에 흐르는 흐비타강 협곡에 있는 폭포이다."
+    },
+    {
+      "name": "스트로퀴르",
+      "nameEn": "Strokkur",
+      "wiki": "스트로퀴르",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Strokkur_Geysir_%2814135319580%29_%28cropped%29.jpg/500px-Strokkur_Geysir_%2814135319580%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 64.31306,
+        "lng": -20.30056
+      },
+      "city": "",
+      "summary": "스트로퀴르는 아이슬란드 흐비타우 강 근처에 있는 간헐천이다."
+    },
+    {
+      "name": "셀랴란드스포스",
+      "nameEn": "Seljalandsfoss",
+      "wiki": "en:Seljalandsfoss",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Idyllic_landscape_with_a_waterfall_%28Unsplash%29.jpg/500px-Idyllic_landscape_with_a_waterfall_%28Unsplash%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 63.61583,
+        "lng": -19.99278
+      },
+      "city": "비크",
+      "summary": ""
+    },
+    {
+      "name": "스코가포스",
+      "nameEn": "Skógafoss",
+      "wiki": "스코가포스",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/2008-05-24_35_Sk%C3%B3gafoss.jpg/500px-2008-05-24_35_Sk%C3%B3gafoss.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 63.53211,
+        "lng": -19.51114
+      },
+      "city": "비크",
+      "summary": "스코아포스는 아이슬란드 남부에 있는 폭포이다."
+    },
+    {
+      "name": "요쿨살론 빙하 호수",
+      "nameEn": "Jökulsárlón",
+      "wiki": "en:Jökulsárlón",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/J%C3%B6kuls%C3%A1rl%C3%B3n_lagoon_in_southeastern_Iceland.jpg/500px-J%C3%B6kuls%C3%A1rl%C3%B3n_lagoon_in_southeastern_Iceland.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 64.07028,
+        "lng": -16.21167
+      },
+      "city": "회픈",
+      "summary": ""
+    }
+  ],
+  "belgium": [
+    {
+      "name": "그랑플라스",
+      "nameEn": "Grand-Place",
+      "wiki": "그랑플라스",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Grand-Place%2C_Brussels_-_panorama%2C_June_2018.jpg/500px-Grand-Place%2C_Brussels_-_panorama%2C_June_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 50.84667,
+        "lng": 4.3525
+      },
+      "city": "브뤼셀",
+      "summary": "그랑플라스 또는 흐로터 마르크트는 벨기에 브뤼셀의 중심부에 위치한 광장이다."
+    },
+    {
+      "name": "오줌싸개 소년",
+      "nameEn": "Manneken Pis",
+      "wiki": "오줌싸개 소년",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Bruxelles_Manneken_Pis_cropped.jpg/500px-Bruxelles_Manneken_Pis_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 50.84499,
+        "lng": 4.34999
+      },
+      "city": "브뤼셀",
+      "summary": "오줌싸개 소년은 벨기에 브뤼셀 중심부에 위치한 상징적인 55.5 cm 청동 분수 조각상으로, 소변을 보는 어린이, 즉 분수…"
+    },
+    {
+      "name": "아토미움",
+      "nameEn": "Atomium",
+      "wiki": "아토미움",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/The_Atomium_during_civil_twilight_%28DSCF1135%29.jpg/500px-The_Atomium_during_civil_twilight_%28DSCF1135%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 50.89472,
+        "lng": 4.34111
+      },
+      "city": "브뤼셀",
+      "summary": "아토미움은 벨기에 브뤼셀에 위치한 기념물로 높이는 102m이다."
+    },
+    {
+      "name": "생튀베르 갤러리",
+      "nameEn": "Royal Saint-Hubert Galleries",
+      "wiki": "en:Royal Saint-Hubert Galleries",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Galeries_Royales_Saint-Hubert_%28Brussels%29_-_Interior_view_of_the_Italianate_arcade_with_a_glass-paned_barrel-vaulted_roof_%283%29.jpg/500px-Galeries_Royales_Saint-Hubert_%28Brussels%29_-_Interior_view_of_the_Italianate_arcade_with_a_glass-paned_barrel-vaulted_roof_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 50.8475,
+        "lng": 4.355
+      },
+      "city": "브뤼셀",
+      "summary": ""
+    },
+    {
+      "name": "브뤼헤 종탑",
+      "nameEn": "Belfry of Bruges",
+      "wiki": "브뤼허의 종탑",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Brugge_Belfort_HDR.jpg/500px-Brugge_Belfort_HDR.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 51.20833,
+        "lng": 3.22472
+      },
+      "city": "브뤼헤",
+      "summary": "브뤼허의 종탑은 벨기에 브뤼허 중심부에 있는 중세의 종탑이다."
+    },
+    {
+      "name": "그라벤스테인 성",
+      "nameEn": "Gravensteen",
+      "wiki": "en:Gravensteen",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Gent_Gravensteen_R01.jpg/500px-Gent_Gravensteen_R01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 51.05722,
+        "lng": 3.72056
+      },
+      "city": "겐트",
+      "summary": ""
+    },
+    {
+      "name": "성 바보 대성당",
+      "nameEn": "Saint Bavo's Cathedral, Ghent",
+      "wiki": "en:Saint Bavo's Cathedral, Ghent",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Gent-Sint-Baafskathedraal_vom_Belfried_aus_gesehen.jpg/500px-Gent-Sint-Baafskathedraal_vom_Belfried_aus_gesehen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 51.053,
+        "lng": 3.727
+      },
+      "city": "겐트",
+      "summary": ""
+    },
+    {
+      "name": "안트베르펜 성모 대성당",
+      "nameEn": "Cathedral of Our Lady (Antwerp)",
+      "wiki": "성모 마리아 대성당 (안트베르펜)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Exterior_of_Onze-Lieve-Vrouwekathedraal_%28Antwerp%29-.jpg/500px-Exterior_of_Onze-Lieve-Vrouwekathedraal_%28Antwerp%29-.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 51.22056,
+        "lng": 4.40056
+      },
+      "city": "안트베르펜",
+      "summary": "벨기에 안트베르펜에 위치한 로마 가톨릭 성당"
+    }
+  ],
+  "finland": [
+    {
+      "name": "헬싱키 대성당",
+      "nameEn": "Helsinki Cathedral",
+      "wiki": "헬싱키 대성당",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Kirkko3.png/500px-Kirkko3.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 60.17028,
+        "lng": 24.95222
+      },
+      "city": "헬싱키",
+      "summary": "핀란드의 대성당"
+    },
+    {
+      "name": "수오멘린나",
+      "nameEn": "Suomenlinna",
+      "wiki": "수오멘린나",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Suomenlinna_aerial.JPG/500px-Suomenlinna_aerial.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 60.14361,
+        "lng": 24.98444
+      },
+      "city": "헬싱키",
+      "summary": "수오멘린나는 핀란드 헬싱키에 위치한 6개의 섬, 수시사리 섬, 이소무스타사리 섬, 피쿠무스타사리 섬, 랜시무스타사리 섬, …"
+    },
+    {
+      "name": "템펠리아우키오 교회",
+      "nameEn": "Temppeliaukio Church",
+      "wiki": "템펠리아우키오 교회",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Temppeliaukio_Church_Helsinki.jpg/500px-Temppeliaukio_Church_Helsinki.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 60.17306,
+        "lng": 24.92528
+      },
+      "city": "헬싱키",
+      "summary": "템펠리아우키오 교회는 헬싱키와 이웃하는 퇼뢰에 위치한 루터교회이다."
+    },
+    {
+      "name": "우스펜스키 대성당",
+      "nameEn": "Uspenski Cathedral",
+      "wiki": "우스펜스키 대성당",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Catedral_Uspenski%2C_Helsinki%2C_Finlandia%2C_2012-08-14%2C_DD_03.JPG/500px-Catedral_Uspenski%2C_Helsinki%2C_Finlandia%2C_2012-08-14%2C_DD_03.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 60.16833,
+        "lng": 24.96
+      },
+      "city": "헬싱키",
+      "summary": "우스펜스키 대성당은 핀란드 헬싱키에 있는 핀란드 정교회 주교좌 성당이다."
+    },
+    {
+      "name": "시벨리우스 기념비",
+      "nameEn": "Sibelius Monument",
+      "wiki": "en:Sibelius Monument",
+      "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sibelius-monumentin-paljastus.jpg?width=480",
+      "location": {
+        "lat": 60.18205,
+        "lng": 24.91343
+      },
+      "city": "헬싱키",
+      "summary": ""
+    },
+    {
+      "name": "에스플라나디 공원",
+      "nameEn": "Esplanadi",
+      "wiki": "en:Esplanadi",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Esplanadin_puisto_2020.jpg/500px-Esplanadin_puisto_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 60.1675,
+        "lng": 24.94778
+      },
+      "city": "헬싱키",
+      "summary": ""
+    },
+    {
+      "name": "산타클로스 마을",
+      "nameEn": "Santa Claus Village",
+      "wiki": "산타클로스 마을",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Santa_Claus_Village.jpg/500px-Santa_Claus_Village.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 66.54333,
+        "lng": 25.8475
+      },
+      "city": "로바니에미",
+      "summary": "산타클로스 마을은 핀란드 라피 주 로바니에미 근처의 테마파크이다."
+    },
+    {
+      "name": "투르쿠성",
+      "nameEn": "Turku Castle",
+      "wiki": "투르쿠성",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Turkucastle_edit.jpg/500px-Turkucastle_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 60.43528,
+        "lng": 22.22861
+      },
+      "city": "투르쿠",
+      "summary": "투르쿠성은 핀란드 내에 현존하는 가장 오래된 건물로서 스칸디나비아반도 내에서도 가장 오래된 건물 중의 하나로 손꼽힌다."
+    }
+  ],
+  "slovenia": [
+    {
+      "name": "블레드 호수",
+      "nameEn": "Lake Bled",
+      "wiki": "블레트호",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Lake_Bled_from_the_Mountain.jpg/500px-Lake_Bled_from_the_Mountain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 46.36444,
+        "lng": 14.09472
+      },
+      "city": "블레드",
+      "summary": "블레트호는 슬로베니아 북서부 율리안알프스산맥에 위치한 빙하호로 블레트와 접한다."
+    },
+    {
+      "name": "블레드성",
+      "nameEn": "Bled Castle",
+      "wiki": "블레트성",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/The_Great_Bled_Castle.jpg/500px-The_Great_Bled_Castle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 46.36972,
+        "lng": 14.10056
+      },
+      "city": "블레드",
+      "summary": "블레트성은 슬로베니아 블레트의 절벽 위에 세워진 중세 성으로, 블레트호를 굽어보고 있다."
+    },
+    {
+      "name": "류블랴나성",
+      "nameEn": "Ljubljana Castle",
+      "wiki": "류블랴나성",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Ljubljanski_grad_in_Grajski_gri%C4%8D.jpg/500px-Ljubljanski_grad_in_Grajski_gri%C4%8D.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 46.04889,
+        "lng": 14.50833
+      },
+      "city": "류블랴나",
+      "summary": "류블랴나성은 슬로베니아의 수도인 류블랴나 도심에 있는 언덕에 우뚝 솟은 성이다."
+    },
+    {
+      "name": "삼중교",
+      "nameEn": "Triple Bridge",
+      "wiki": "삼중교",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Le_triple_pont_%28Ljubljana%29_%289380933958%29.jpg/500px-Le_triple_pont_%28Ljubljana%29_%289380933958%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 46.05111,
+        "lng": 14.50611
+      },
+      "city": "류블랴나",
+      "summary": "삼중교 또는 트로모스토브예교는 슬로베니아 류블랴나에 있는 다리로, 류블랴니차강을 가로지르는 세 개의 다리로 구성되어 있다."
+    },
+    {
+      "name": "포스토이나 동굴",
+      "nameEn": "Postojna Cave",
+      "wiki": "포스토이나 동굴",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Postojna_%2822206343750%29.jpg/500px-Postojna_%2822206343750%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 45.78267,
+        "lng": 14.20367
+      },
+      "city": "류블랴나",
+      "summary": "포스토이나 동굴은 슬로베니아 남서부 포스토이나 인근에 위치한 24.34 km 길이의 카르스트 동굴 체계이다."
+    },
+    {
+      "name": "프레드야마성",
+      "nameEn": "Predjama Castle",
+      "wiki": "en:Predjama Castle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/H%C3%B6hlenburg_Predjama_in_Slovenien.jpg/500px-H%C3%B6hlenburg_Predjama_in_Slovenien.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 45.81528,
+        "lng": 14.12667
+      },
+      "city": "류블랴나",
+      "summary": ""
+    },
+    {
+      "name": "보힌 호수",
+      "nameEn": "Lake Bohinj",
+      "wiki": "보힌호",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Aerial_image_of_Lake_Bohinj_%28view_from_the_south%29.jpg/500px-Aerial_image_of_Lake_Bohinj_%28view_from_the_south%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 46.28231,
+        "lng": 13.85822
+      },
+      "city": "블레드",
+      "summary": "보힌호는 318 헥타르의 면적을 차지하는 슬로베니아에서 가장 큰 상설 호수이다."
+    },
+    {
+      "name": "피란",
+      "nameEn": "Piran",
+      "wiki": "피란 (슬로베니아)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Piran%2C_Slovenia%2C_Viewpoint.jpg/500px-Piran%2C_Slovenia%2C_Viewpoint.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "location": {
+        "lat": 45.52833,
+        "lng": 13.56833
+      },
+      "city": "피란",
+      "summary": "슬로베니아 남서쪽에 있는 마을"
+    }
   ]
 };

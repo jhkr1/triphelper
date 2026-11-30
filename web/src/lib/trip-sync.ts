@@ -142,7 +142,9 @@ export async function duplicateTrip(id: string, me: string, countries: PlannerCo
     title: `${tripName(remote, country?.name ?? "").slice(0, TRIP_TITLE_MAX - suffix.length)}${suffix}`,
     checklist: checklist ?? (country ? checklistFor(country) : { bags: {}, done: [] }),
   };
-  if (me !== userId) throw new Error("계정이 변경됐어요.");
+  // 목록 화면(/trips/)에서 바로 열면 자동 저장(startTripSync)이 아직 안 돌아 userId가 비어 있다: 로그인 상태를 직접 본다
+  const auth = authStore.getSnapshot();
+  if (auth.status !== "in" || auth.me.id !== me) throw new Error("계정이 변경됐어요.");
   const saved = await sb.from("trips").insert(rowOf(copy)).select("id, updated_at").single();
   if (saved.error) throw saved.error;
   const trip: Trip = { ...copy, cloud: { id: saved.data.id, userId: me, savedAt: saved.data.updated_at, role: "owner", shared: false } };

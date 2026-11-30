@@ -23,6 +23,8 @@ const warn = (slug, msg) => warnings.push(`${slug}: ${msg}`);
 const isBlank = (v) => typeof v !== "string" || v.trim() === "";
 const daysSince = (iso) => Math.floor((Date.now() - new Date(`${iso}T00:00:00Z`).getTime()) / 86_400_000);
 
+/** 출처가 달린 항목 수 (결과에 알려 준다) */
+const sourceCount = { items: 0, countries: new Set() };
 const seenSlugs = new Set();
 const seenCodes = new Set();
 
@@ -62,6 +64,16 @@ for (const d of destinations) {
     for (const item of d[key] ?? []) {
       if (isBlank(item.title)) err(s, `${key} 항목 제목이 비어 있습니다`);
       if (item.description !== undefined && isBlank(item.description)) err(s, `${key} "${item.title}" 설명이 비어 있습니다`);
+      // 출처: 공식 페이지 주소 + 확인일 (없어도 되지만, 있으면 형식이 맞아야 한다)
+      if (item.sources !== undefined) {
+        if (!Array.isArray(item.sources) || !item.sources.length) err(s, `${key} "${item.title}" sources는 비어 있지 않은 배열이어야 합니다`);
+        sourceCount.items++;
+        for (const src of item.sources ?? []) {
+          if (!/^https:\/\/\S+$/.test(src?.url ?? "")) err(s, `${key} "${item.title}" 출처 주소가 https 주소가 아닙니다 (${src?.url})`);
+          if (!/^\d{4}-\d{2}-\d{2}$/.test(src?.checked ?? "") || Number.isNaN(daysSince(src.checked))) err(s, `${key} "${item.title}" 출처 확인일 형식이 아닙니다 (YYYY-MM-DD, 지금: ${src?.checked})`);
+          else if (daysSince(src.checked) < 0) err(s, `${key} "${item.title}" 출처 확인일이 미래입니다 (${src.checked})`);
+        }
+      }
     }
   }
 
@@ -84,6 +96,8 @@ for (const d of destinations) {
   const count = attractions[d.slug]?.length ?? 0;
   if (count === 0) warn(s, "관광지가 없습니다 (scripts/build-attractions.mjs 의 CURATED에 추가 후 ONLY=slug 로 실행)");
   else if (count < MIN_ATTRACTIONS) warn(s, `관광지가 ${count}곳뿐입니다 (권장 ${MIN_ATTRACTIONS}곳 이상)`);
+
+  if (["manners", "souvenirs", "market", "essentials", "visa"].some((k) => (d[k] ?? []).some((x) => x.sources))) sourceCount.countries.add(d.slug);
 
   // 작성 중 표시
   if (PLACEHOLDER.test(JSON.stringify(d))) err(s, "'작성 필요'·TODO 같은 작성 중 표시가 남아 있습니다");
@@ -108,7 +122,7 @@ const grouped = (list) => {
   return [...byMsg].map(([msg, slugs]) => (slugs.length > 3 ? `${msg}\n      → ${slugs.length}개국: ${slugs.join(", ")}` : slugs.map((sl) => `${sl}: ${msg}`).join("\n  ")));
 };
 
-console.log(`나라 데이터 검사: ${destinations.length}개국`);
+console.log(`나라 데이터 검사: ${destinations.length}개국 · 출처가 달린 항목 ${sourceCount.items}개 (${sourceCount.countries.size}개국)`);
 if (warnings.length) console.log(`\n경고 ${warnings.length}개 (빌드는 계속됩니다)\n  ${grouped(warnings).join("\n  ")}`);
 if (errors.length) {
   console.error(`\n오류 ${errors.length}개 — 고친 뒤 다시 빌드하세요\n  ${errors.join("\n  ")}`);

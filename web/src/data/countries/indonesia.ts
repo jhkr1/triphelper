@@ -143,7 +143,10 @@ const country: Destination = {
     },
     {
       "title": "발리 관광세",
-      "description": "발리를 방문하는 외국인은 비자와 별도로 1인당 약 15만 루피아의 발리 관광세를 내야 합니다. 공식 사이트(lovebali.baliprov.go.id)에서 미리 납부할 수 있으며, 금액이 바뀔 수 있으니 출발 전 공식 사이트에서 확인하세요."
+      "description": "발리를 방문하는 외국인은 비자와 별도로 1인당 약 15만 루피아의 발리 관광세를 내야 합니다. 공식 사이트(lovebali.baliprov.go.id)에서 미리 납부할 수 있으며, 금액이 바뀔 수 있으니 출발 전 공식 사이트에서 확인하세요.",
+      "sources": [
+        { "url": "https://lovebali.baliprov.go.id/", "checked": "2026-11-30" }
+      ]
     }
   ],
   "cities": [

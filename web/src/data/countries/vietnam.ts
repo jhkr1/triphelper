@@ -56,7 +56,11 @@ const country: Destination = {
     },
     {
       "title": "전자담배 금지",
-      "description": "베트남은 2025년 1월부터 전자담배와 궐련형 전자담배(가열담배)의 판매·수입·보관·운반·사용을 모두 금지했습니다. 2025년 12월 31일부터는 사용만 해도 300만~500만 동의 벌금과 기기 폐기 처분을 받을 수 있으니 가져가지 마시기 바랍니다."
+      "description": "베트남은 2025년 1월부터 전자담배와 궐련형 전자담배(가열담배)의 판매·수입·보관·운반·사용을 모두 금지했습니다. 2025년 12월 31일부터는 사용만 해도 300만~500만 동의 벌금과 기기 폐기 처분을 받을 수 있으니 가져가지 마시기 바랍니다.",
+      "sources": [
+        { "url": "https://www.who.int/vietnam/news/detail/30-11-2024-national-assembly-support-ministry-of-health-s-fight-to-protect-vietnamese-youth", "checked": "2026-11-30" },
+        { "url": "https://hatinh.gov.vn/vi/bai-viet/phat-toi-10-trieu-dong-doi-voi-hanh-vi-chua-chap-nguoi-su-dung-thuoc-la-dien-tu", "checked": "2026-11-30" }
+      ]
     }
   ],
   "souvenirs": [
@@ -137,7 +141,10 @@ const country: Destination = {
   "visa": [
     {
       "title": "무비자 입국",
-      "description": "한국인은 입국일로부터 최대 45일간 무비자로 체류할 수 있습니다. 여권 유효기간이 6개월 이상 남아 있어야 하며, 귀국 또는 제3국행 항공권을 요구받을 수 있습니다. 45일을 넘게 체류하려면 베트남 출입국관리국 공식 사이트(evisa.gov.vn)에서 최대 90일 전자비자를 미리 신청해야 합니다. 비자 수수료는 바뀔 수 있으니 출발 전 공식 사이트에서 확인하세요."
+      "description": "한국인은 입국일로부터 최대 45일간 무비자로 체류할 수 있습니다. 여권 유효기간이 6개월 이상 남아 있어야 하며, 귀국 또는 제3국행 항공권을 요구받을 수 있습니다. 45일을 넘게 체류하려면 베트남 출입국관리국 공식 사이트(evisa.gov.vn)에서 최대 90일 전자비자를 미리 신청해야 합니다. 비자 수수료는 바뀔 수 있으니 출발 전 공식 사이트에서 확인하세요.",
+      "sources": [
+        { "url": "https://mofa.gov.vn/tin-chi-tiet/chi-tiet/viet-nam-39-s-visa-exemption-list-57163-172.html", "checked": "2026-11-30" }
+      ]
     }
   ],
   "cities": [

@@ -129,7 +129,10 @@ const country: Destination = {
   "visa": [
     {
       "title": "ETA 필요",
-      "description": "한국인은 호주 입국 전에 전자여행허가 ETA(subclass 601)를 받아야 합니다. 'Australian ETA' 공식 앱으로만 신청할 수 있으며, 약 20호주달러의 서비스 수수료가 있습니다. 승인 후 12개월 동안 여러 번 입국할 수 있고, 한 번 입국할 때마다 최대 3개월까지 머물 수 있습니다. 보통 당일 안에 승인되지만 여유 있게 신청하시기 바랍니다. 수수료는 바뀔 수 있으니 출발 전 공식 사이트에서 확인하세요."
+      "description": "한국인은 호주 입국 전에 전자여행허가 ETA(subclass 601)를 받아야 합니다. 'Australian ETA' 공식 앱으로만 신청할 수 있으며, 약 20호주달러의 서비스 수수료가 있습니다. 승인 후 12개월 동안 여러 번 입국할 수 있고, 한 번 입국할 때마다 최대 3개월까지 머물 수 있습니다. 보통 당일 안에 승인되지만 여유 있게 신청하시기 바랍니다. 수수료는 바뀔 수 있으니 출발 전 공식 사이트에서 확인하세요.",
+      "sources": [
+        { "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601", "checked": "2026-11-30" }
+      ]
     }
   ],
   "cities": [

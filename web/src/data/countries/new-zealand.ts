@@ -34,7 +34,11 @@ const country: Destination = {
   "manners": [
     {
       "title": "엄격한 검역",
-      "description": "뉴질랜드는 동식물 검역이 매우 엄격합니다. 과일, 꿀, 육류 등 음식과 흙 묻은 등산화·캠핑 장비는 입국 신고서(NZ Traveller Declaration, 앱·누리집에서 무료로 출발 24시간 전부터 작성)에 반드시 신고하세요. 신고하지 않으면 현장에서 벌금(NZ$400)을 낼 수 있습니다."
+      "description": "뉴질랜드는 동식물 검역이 매우 엄격합니다. 과일, 꿀, 육류 등 음식과 흙 묻은 등산화·캠핑 장비는 입국 신고서(NZ Traveller Declaration, 앱·누리집에서 무료로 출발 24시간 전부터 작성)에 반드시 신고하세요. 신고하지 않으면 현장에서 벌금(NZ$400)을 낼 수 있습니다.",
+      "sources": [
+        { "url": "https://www.mpi.govt.nz/travel-and-recreation/arriving-in-new-zealand/items-to-declare/failing-to-declare", "checked": "2026-11-30" },
+        { "url": "https://www.travellerdeclaration.govt.nz/", "checked": "2026-11-30" }
+      ]
     },
     {
       "title": "마오리 문화 존중",
@@ -100,7 +104,11 @@ const country: Destination = {
   "essentials": [
     {
       "title": "NZeTA 신청",
-      "description": "무비자로 가더라도 출발 전에 전자여행허가(NZeTA)를 앱이나 이민국 누리집에서 신청하고, 관광세(IVL) NZ$100을 함께 내야 합니다. NZeTA 수수료는 앱 NZ$17, 누리집 NZ$23입니다. 승인까지 최대 72시간이 걸릴 수 있으니 미리 신청하세요."
+      "description": "무비자로 가더라도 출발 전에 전자여행허가(NZeTA)를 앱이나 이민국 누리집에서 신청하고, 관광세(IVL) NZ$100을 함께 내야 합니다. NZeTA 수수료는 앱 NZ$17, 누리집 NZ$23입니다. 승인까지 최대 72시간이 걸릴 수 있으니 미리 신청하세요.",
+      "sources": [
+        { "url": "https://www.immigration.govt.nz/process-to-apply/applying-for-a-visa/fees-processing-times-and-refunds/paying-the-international-visitor-levy/", "checked": "2026-11-30" },
+        { "url": "https://www.customs.govt.nz/media/elbktvir/schedule-of-fees.pdf", "checked": "2026-11-30" }
+      ]
     },
     {
       "title": "전기 어댑터",

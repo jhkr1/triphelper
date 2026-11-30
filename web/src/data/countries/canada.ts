@@ -130,7 +130,10 @@ const country: Destination = {
   "visa": [
     {
       "title": "eTA 신청 필요",
-      "description": "한국인은 캐나다 입국 시 eTA(전자여행허가) 신청이 필요합니다. 관광 목적으로 6개월간 체류 가능하며, 온라인으로 신청할 수 있습니다. 수수료는 약 CA$7이며, 승인까지 보통 몇 분에서 몇 시간 소요됩니다."
+      "description": "한국인은 캐나다 입국 시 eTA(전자여행허가) 신청이 필요합니다. 관광 목적으로 6개월간 체류 가능하며, 온라인으로 신청할 수 있습니다. 수수료는 약 CA$7이며, 승인까지 보통 몇 분에서 몇 시간 소요됩니다.",
+      "sources": [
+        { "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/apply.html", "checked": "2026-11-30" }
+      ]
     }
   ],
   "cities": [

@@ -115,7 +115,11 @@ const country: Destination = {
     },
     {
       "title": "전자담배 반입 금지",
-      "description": "홍콩은 전자담배·궐련형 전자담배·허브 담배를 양이나 개인 용도에 상관없이 가지고 들어올 수 없습니다. 2026년 4월 30일부터는 공공장소에서 가지고 있기만 해도 처벌받으니 가져가지 마세요."
+      "description": "홍콩은 전자담배·궐련형 전자담배·허브 담배를 양이나 개인 용도에 상관없이 가지고 들어올 수 없습니다. 2026년 4월 30일부터는 공공장소에서 가지고 있기만 해도 처벌받으니 가져가지 마세요.",
+      "sources": [
+        { "url": "https://www.1823.gov.hk/en/faq/can-i-bring-a-small-amount-of-alternative-smoking-products-e-g-e-cigarette-heatstick-and-herbal-cigarette-into-hong-kong", "checked": "2026-11-30" },
+        { "url": "https://www.info.gov.hk/gia/general/202604/30/P2026043000787.htm", "checked": "2026-11-30" }
+      ]
     },
     {
       "title": "여행자 보험",

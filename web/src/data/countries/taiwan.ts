@@ -127,11 +127,18 @@ const country: Destination = {
   "visa": [
     {
       "title": "무비자 입국",
-      "description": "한국인은 관광 목적으로 90일간 무비자 입국이 가능합니다. 여권 유효기간이 6개월 이상 남아있어야 하며, 왕복 항공권을 소지해야 합니다."
+      "description": "한국인은 관광 목적으로 90일간 무비자 입국이 가능합니다. 여권 유효기간이 6개월 이상 남아있어야 하며, 왕복 항공권을 소지해야 합니다.",
+      "sources": [
+        { "url": "https://www.boca.gov.tw/cp-149-4486-7785a-2.html", "checked": "2026-11-30" }
+      ]
     },
     {
       "title": "온라인 입국카드",
-      "description": "2025년 10월 1일부터 종이 입국카드가 없어지고 온라인 입국카드(Taiwan Arrival Card) 작성이 필수가 되었습니다. 대만 도착 7일 전부터 대만 이민서 공식 사이트에서 무료로 작성할 수 있으며, 작성하지 않으면 입국 심사를 받을 수 없습니다."
+      "description": "2025년 10월 1일부터 종이 입국카드가 없어지고 온라인 입국카드(Taiwan Arrival Card) 작성이 필수가 되었습니다. 대만 도착 7일 전부터 대만 이민서 공식 사이트에서 무료로 작성할 수 있으며, 작성하지 않으면 입국 심사를 받을 수 없습니다.",
+      "sources": [
+        { "url": "https://www.immigration.gov.tw/5385/7229/7238/398036/cp_news", "checked": "2026-11-30" },
+        { "url": "https://www.immigration.gov.tw/5385/7229/7238/415735/cp_news", "checked": "2026-11-30" }
+      ]
     }
   ],
   "cities": [

@@ -119,7 +119,10 @@ const country: Destination = {
     },
     {
       "title": "칸쿤 관광세(VISITAX)",
-      "description": "칸쿤·툴룸 등 킨타나로오주를 여행하는 외국인 관광객은 주 관광세 비지택스(VISITAX)를 내야 합니다. 공식 사이트(visitax.gob.mx)에서 내고 영수증을 보관하세요. 비슷한 이름의 대행 사이트에 주의하세요."
+      "description": "칸쿤·툴룸 등 킨타나로오주를 여행하는 외국인 관광객은 주 관광세 비지택스(VISITAX)를 내야 합니다. 공식 사이트(visitax.gob.mx)에서 내고 영수증을 보관하세요. 비슷한 이름의 대행 사이트에 주의하세요.",
+      "sources": [
+        { "url": "https://visitax.gob.mx/sitio/", "checked": "2026-11-30" }
+      ]
     },
     {
       "title": "여행자 보험",

@@ -4,15 +4,24 @@ export interface LatLng {
   lng: number;
 }
 
+/** 내용을 확인한 공식 출처 (정부·대사관·운영사 공식 페이지). 화면에는 보이지 않고, 다시 점검할 때 쓴다 */
+export interface Source {
+  url: string;
+  /** 이 출처로 확인한 날 (YYYY-MM-DD) */
+  checked: string;
+}
+
 export interface InfoItem {
   title: string;
   description: string;
+  sources?: Source[];
 }
 
 /** 여행 필수템. 상품 링크가 붙은 항목(설명 없음)은 추천 상품으로 따로 보여 준다. */
 export interface EssentialItem {
   title: string;
   description?: string;
+  sources?: Source[];
   link?: string;
   iframe?: string;
 }

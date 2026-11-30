@@ -137,7 +137,10 @@ const country: Destination = {
     },
     {
       "title": "eTravel 등록 필수",
-      "description": "필리핀에 입국하는 모든 외국인은 도착 전 72시간 이내에 공식 사이트(etravel.gov.ph)에서 eTravel을 등록하고 QR코드를 받아야 합니다. 등록은 무료이며 입국할 때마다 새로 해야 합니다. 비용을 요구하는 대행 사이트에 주의하시고, 출발 전 공식 사이트에서 확인하세요."
+      "description": "필리핀에 입국하는 모든 외국인은 도착 전 72시간 이내에 공식 사이트(etravel.gov.ph)에서 eTravel을 등록하고 QR코드를 받아야 합니다. 등록은 무료이며 입국할 때마다 새로 해야 합니다. 비용을 요구하는 대행 사이트에 주의하시고, 출발 전 공식 사이트에서 확인하세요.",
+      "sources": [
+        { "url": "https://etravel.gov.ph/", "checked": "2026-11-30" }
+      ]
     }
   ],
   "cities": [

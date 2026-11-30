@@ -106,7 +106,10 @@ const country: Destination = {
     },
     {
       "title": "교통카드",
-      "description": "베를린과 뮌헨 모두 1회권과 1일권을 BVG·MVV 앱이나 발매기에서 살 수 있으며, 베를린에서는 관광용 Berlin WelcomeCard도 있습니다. 발매기에서 산 종이 승차권은 승강장 개찰기에 각인해야 하는 경우가 있고, 검표가 수시로 이루어지므로 승차권을 항상 소지해야 합니다. 체류가 길다면 전국 근거리·지역 교통을 무제한 이용하는 월 구독형 도이칠란트티켓(2026년 월 63유로, 2027년 1월부터 월 66.80유로, 해지 신청 필요)도 고려해 보세요. 요금은 변동될 수 있으니 출발 전 공식 사이트에서 확인하세요."
+      "description": "베를린과 뮌헨 모두 1회권과 1일권을 BVG·MVV 앱이나 발매기에서 살 수 있으며, 베를린에서는 관광용 Berlin WelcomeCard도 있습니다. 발매기에서 산 종이 승차권은 승강장 개찰기에 각인해야 하는 경우가 있고, 검표가 수시로 이루어지므로 승차권을 항상 소지해야 합니다. 체류가 길다면 전국 근거리·지역 교통을 무제한 이용하는 월 구독형 도이칠란트티켓(2026년 월 63유로, 2027년 1월부터 월 66.80유로, 해지 신청 필요)도 고려해 보세요. 요금은 변동될 수 있으니 출발 전 공식 사이트에서 확인하세요.",
+      "sources": [
+        { "url": "https://www.stmb.bayern.de/med/pressemitteilungen/pressearchiv/2026/115/index.php", "checked": "2026-11-30" }
+      ]
     },
     {
       "title": "인터넷 연결",
@@ -137,7 +140,12 @@ const country: Destination = {
     },
     {
       "title": "EES 출입국 등록",
-      "description": "2026년 4월부터 솅겐 지역 출입국 시 여권 도장 대신 EES(출입국 시스템)에 얼굴 사진과 지문(만 12세 미만은 지문 제외)이 등록됩니다. 첫 입국 시 등록 절차로 대기 시간이 길어질 수 있습니다. ETIAS(유럽 사전 여행 허가)는 아직 시행되지 않았고 공식 시행일도 정해지지 않아 지금은 신청할 필요가 없습니다. 시행되면 신청비는 20유로(18세 미만·70세 이상 면제)입니다. 유료 대행 사이트에 주의하시고, 출발 전 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
+      "description": "2026년 4월부터 솅겐 지역 출입국 시 여권 도장 대신 EES(출입국 시스템)에 얼굴 사진과 지문(만 12세 미만은 지문 제외)이 등록됩니다. 첫 입국 시 등록 절차로 대기 시간이 길어질 수 있습니다. ETIAS(유럽 사전 여행 허가)는 아직 시행되지 않았고 공식 시행일도 정해지지 않아 지금은 신청할 필요가 없습니다. 시행되면 신청비는 20유로(18세 미만·70세 이상 면제)입니다. 유료 대행 사이트에 주의하시고, 출발 전 공식 사이트(travel-europe.europa.eu)에서 확인하세요.",
+      "sources": [
+        { "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en", "checked": "2026-11-30" },
+        { "url": "https://home-affairs.ec.europa.eu/news/main-differences-between-ees-and-etias-what-travellers-need-know-2026-04-28_en", "checked": "2026-11-30" },
+        { "url": "https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en", "checked": "2026-11-30" }
+      ]
     }
   ],
   "cities": [

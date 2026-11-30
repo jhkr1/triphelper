@@ -123,7 +123,10 @@ const country: Destination = {
     },
     {
       "title": "숙박 요금·크루즈 하선 요금",
-      "description": "그리스 숙소는 숙박비와 별도로 1박마다 기후위기 대응 요금(climate resilience fee)을 받으며, 금액은 숙소 등급과 계절에 따라 다릅니다. 크루즈로 섬에 내릴 때도 승객마다 하선 요금이 붙습니다."
+      "description": "그리스 숙소는 숙박비와 별도로 1박마다 기후위기 대응 요금(climate resilience fee)을 받으며, 금액은 숙소 등급과 계절에 따라 다릅니다. 크루즈로 섬에 내릴 때도 승객마다 하선 요금이 붙습니다.",
+      "sources": [
+        { "url": "https://minfin.gov.gr/wp-content/uploads/2024/10/Greece_DBP_2025_final-1.pdf", "checked": "2026-11-30" }
+      ]
     },
     {
       "title": "여행자 보험",
@@ -141,7 +144,12 @@ const country: Destination = {
     },
     {
       "title": "EES 출입국 등록",
-      "description": "2026년 4월부터 솅겐 지역 출입국 시스템(EES)이 전면 시행되어, 처음 입국할 때 여권 정보와 얼굴 사진·지문을 등록합니다. 여권 도장 대신 전자 기록이 남으며, 첫 입국 때는 심사가 길어질 수 있으니 여유 있게 이동하시기 바랍니다. 사전 여행허가제(ETIAS)는 아직 시행되지 않았고 공식 시작일도 정해지지 않았습니다. 시행되면 신청비는 20유로(18세 미만·70세 이상 면제)입니다. ETIAS 신청을 유료로 대행한다는 사이트에 주의하시고, 출발 전 EU 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
+      "description": "2026년 4월부터 솅겐 지역 출입국 시스템(EES)이 전면 시행되어, 처음 입국할 때 여권 정보와 얼굴 사진·지문을 등록합니다. 여권 도장 대신 전자 기록이 남으며, 첫 입국 때는 심사가 길어질 수 있으니 여유 있게 이동하시기 바랍니다. 사전 여행허가제(ETIAS)는 아직 시행되지 않았고 공식 시작일도 정해지지 않았습니다. 시행되면 신청비는 20유로(18세 미만·70세 이상 면제)입니다. ETIAS 신청을 유료로 대행한다는 사이트에 주의하시고, 출발 전 EU 공식 사이트(travel-europe.europa.eu)에서 확인하세요.",
+      "sources": [
+        { "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en", "checked": "2026-11-30" },
+        { "url": "https://home-affairs.ec.europa.eu/news/main-differences-between-ees-and-etias-what-travellers-need-know-2026-04-28_en", "checked": "2026-11-30" },
+        { "url": "https://home-affairs.ec.europa.eu/news/european-travel-authorisation-etias-will-cost-eur-20-2025-07-17_en", "checked": "2026-11-30" }
+      ]
     }
   ],
   "cities": [

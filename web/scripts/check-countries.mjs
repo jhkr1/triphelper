@@ -2,7 +2,7 @@
 // 직접 실행 (컨테이너 /app/web): npm run check:countries
 //
 // - 오류: 화면이 깨지거나 비는 문제 → 빌드를 멈춘다
-// - 경고: 품질 문제(번역 개수 불일치, 관광지 부족, 확인일 없음·오래됨 등) → 알려만 준다
+// - 경고: 품질 문제(관광지 부족, 확인일 없음·오래됨 등) → 알려만 준다
 import { destinations } from "../src/data/destinations.ts";
 import { phraseSets } from "../src/data/phrases.ts";
 import { attractions } from "../src/data/attractions.ts";

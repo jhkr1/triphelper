@@ -380,7 +380,11 @@ export const destinations: Destination[] = [
       },
       {
         "title": "현금 준비",
-        "description": "일본은 아직도 현금 중심 사회이므로 소액 현금이 필요합니다. 편의점 ATM 위치를 확인하거나, 공항에서 환전하는 것이 좋습니다."
+        "description": "일본은 아직도 현금 중심 사회이므로 소액 현금이 필요합니다. 해외 카드는 세븐일레븐의 세븐은행 ATM(한국어 화면 지원, 1회 최대 10만 엔·마그네틱 카드는 3만 엔)과 우체국(유초은행) ATM(1회 최대 5만 엔, 일부 카드는 1회 220엔 수수료)에서 출금할 수 있습니다. 이온몰 등의 이온은행 ATM은 2026년 12월 16일부터 해외 발행 Visa·Mastercard·은련 카드로 출금하면 1회 880엔(세금 포함)의 수수료가 붙으니 피하는 것이 좋습니다. 세븐은행 수수료는 카드 브랜드마다 다르고, 어느 ATM이든 카드사 수수료가 따로 붙을 수 있으니 출국 전 카드사에 확인하세요."
+      },
+      {
+        "title": "면세(택스프리) 쇼핑",
+        "description": "2026년 11월 1일부터 환급 방식으로 바뀌었습니다. 면세점에서도 소비세를 포함한 가격을 먼저 내고, 출국할 때 세관 확인을 받은 뒤 돌려받습니다. 같은 가게에서 하루 5,000엔 이상(세금 제외) 사면 대상이며, 구입일로부터 90일 안에 출국 공항에서 짐을 부치기 전에 산 물건을 모두 가지고 면세 수속 단말기에 여권을 대야 합니다. 세관 확인은 영수증 단위라서, 한 영수증에 든 물건 중 하나라도 없거나 일본에서 먹고 쓴 것이 있으면 그 영수증 전체가 환급되지 않습니다. 여행 중에 먹을 과자·음료나 쓸 화장품은 가져갈 물건과 따로 계산해 영수증을 나눠 두세요. 환급 방법(현금·카드 등)은 가게마다 다르니 살 때 확인하세요."
       },
       {
         "title": "여행자 보험",
@@ -476,7 +480,11 @@ export const destinations: Destination[] = [
       },
       {
         "title": "Cash Preparation",
-        "description": "Japan is still largely a cash-based society, so small cash is needed. Check convenience store ATM locations or exchange money at the airport."
+        "description": "Japan is still largely a cash-based society, so small cash is needed. Overseas cards work at Seven Bank ATMs in 7-Eleven stores (Korean screens available; up to ¥100,000 per withdrawal, ¥30,000 for magnetic-stripe cards) and at Japan Post Bank ATMs (up to ¥50,000 per withdrawal; ¥220 per withdrawal for some cards). From December 16, 2026, AEON Bank ATMs (in AEON malls and elsewhere) charge ¥880 (tax included) per withdrawal with overseas-issued Visa, Mastercard and UnionPay cards, so they are best avoided. Seven Bank fees vary by card brand, and at any ATM your card issuer may charge its own fee, so check with your card company before you leave."
+      },
+      {
+        "title": "Tax-Free Shopping",
+        "description": "Since November 1, 2026, Japan uses a refund method. You pay the tax-inclusive price at tax-free shops and get the tax back after customs confirms the goods leave Japan. Purchases of ¥5,000 or more (before tax) per shop per day qualify. Within 90 days of purchase, at your departure airport and before checking your bags, present your passport at a tax-free procedure terminal with all the goods on hand. Customs confirms each receipt as a whole: if even one item on a receipt is missing or was used in Japan, nothing on that receipt is refunded. Pay separately for snacks, drinks or cosmetics you will use during the trip so they are on a different receipt from the goods you take home. How the refund is paid (cash, card, etc.) differs by shop, so ask when you buy."
       },
       {
         "title": "Travel Insurance",

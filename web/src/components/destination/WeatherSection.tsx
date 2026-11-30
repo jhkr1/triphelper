@@ -11,25 +11,25 @@ type CityState = WeatherBundle | "loading" | "error";
 
 /** 도시별 현재 날씨 + 대표 도시의 5일 예보·공기질 */
 export function WeatherSection({ cities }: { cities: City[] }) {
-  const { lang, t } = useApp();
-  // 결과를 요청 조건(도시 목록·언어)과 함께 저장해, 조건이 바뀌면 "불러오는 중"으로 보이게 한다
-  const key = `${cities.map((c) => c.name).join("|")}:${lang}`;
+  const { t } = useApp();
+  // 결과를 요청한 도시 목록과 함께 저장해, 도시가 바뀌면 "불러오는 중"으로 보이게 한다
+  const key = cities.map((c) => c.name).join("|");
   const [result, setResult] = useState<{ key: string; list: CityState[] } | null>(null);
   const byCity: CityState[] = result?.key === key ? result.list : cities.map(() => "loading");
-  const locale = lang === "en" ? "en-US" : "ko-KR";
+  const locale = "ko-KR";
 
   useEffect(() => {
     let alive = true;
     const load = () =>
-      Promise.all(cities.map((c) => fetchWeather(c.name, lang).catch(() => "error" as const)))
+      Promise.all(cities.map((c) => fetchWeather(c.name).catch(() => "error" as const)))
         .then((list) => { if (alive) setResult({ key, list }); });
     load();
     const timer = window.setInterval(load, REFRESH_MS); // 1시간마다 갱신
     return () => { alive = false; window.clearInterval(timer); };
-  }, [cities, lang, key]);
+  }, [cities, key]);
 
   const lead = typeof byCity[0] === "object" ? byCity[0] : null;
-  const cityLabel = (c: City) => (lang === "en" ? c.name : c.nameKo || c.name);
+  const cityLabel = (c: City) => c.nameKo || c.name;
   const localTime = lead
     ? new Intl.DateTimeFormat(locale, { year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hour12: false })
         .format(new Date(lead.current.time))
@@ -92,7 +92,7 @@ export function WeatherSection({ cities }: { cities: City[] }) {
       <div className="air-quality-panel">
         {lead?.airQuality ? (() => {
           const aq = lead.airQuality;
-          const meta = airQualityMeta(aq.aqi, lang);
+          const meta = airQualityMeta(aq.aqi);
           return (
             <>
               <div className={`air-quality-badge air-quality-badge--${meta.tone}`}>{meta.label} · AQI {Math.round(aq.aqi)}</div>

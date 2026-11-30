@@ -9,9 +9,9 @@ const REFRESH_MS = 60 * 60 * 1000;
 
 /** 환율 · 계산기 · 7일 추이 */
 export function ExchangeSection({ currencyCode }: { currencyCode: string }) {
-  const { lang, t, theme } = useApp();
-  // 결과를 요청 조건(통화·언어)과 함께 저장해, 조건이 바뀌면 이전 결과 대신 "불러오는 중"으로 보이게 한다
-  const key = `${currencyCode}:${lang}`;
+  const { t, theme } = useApp();
+  // 결과를 요청한 통화와 함께 저장해, 통화가 바뀌면 이전 결과 대신 "불러오는 중"으로 보이게 한다
+  const key = currencyCode;
   const [result, setResult] = useState<{ key: string; data: ExchangeBundle | null; failed: boolean } | null>(null);
   const [amount, setAmount] = useState("");
   const data = result?.key === key ? result.data : null;
@@ -20,15 +20,15 @@ export function ExchangeSection({ currencyCode }: { currencyCode: string }) {
   useEffect(() => {
     let alive = true;
     const load = () =>
-      fetchExchange(currencyCode, lang)
+      fetchExchange(currencyCode)
         .then((d) => { if (alive) setResult({ key, data: d, failed: false }); })
         .catch(() => { if (alive) setResult({ key, data: null, failed: true }); });
     load();
     const timer = window.setInterval(load, REFRESH_MS); // 1시간마다 갱신
     return () => { alive = false; window.clearInterval(timer); };
-  }, [currencyCode, lang, key]);
+  }, [currencyCode, key]);
 
-  const locale = lang === "en" ? "en-US" : "ko-KR";
+  const locale = "ko-KR";
   const numeric = Number(amount);
   const converted = data && amount && !Number.isNaN(numeric) ? numeric * data.rate : 0;
   // API는 날짜만 주므로 시각 없이 표시 (UTC 자정이 한국 시각 09:00으로 보이지 않게)
@@ -44,7 +44,7 @@ export function ExchangeSection({ currencyCode }: { currencyCode: string }) {
         <div className="currency-rate">
           {data && <span className="currency-rate__label">1 {data.from} =</span>}
           <span className="currency-rate__value">
-            {failed ? t("quickInfo.unavailable") : data ? formatRate(data.rate, lang) : t("quickInfo.loading")}
+            {failed ? t("quickInfo.unavailable") : data ? formatRate(data.rate) : t("quickInfo.loading")}
           </span>
           {data && <span className="currency-rate__unit"> {data.to}</span>}
         </div>
@@ -78,7 +78,7 @@ export function ExchangeSection({ currencyCode }: { currencyCode: string }) {
           {data.history.length > 1 && (
             <div className="currency-chart-container">
               <h4 className="currency-chart__title">{t("quickInfo.exchangeRate")}</h4>
-              <ExchangeChart history={data.history} from={data.from} to={data.to} lang={lang} theme={theme} />
+              <ExchangeChart history={data.history} from={data.from} to={data.to} theme={theme} />
             </div>
           )}
         </>

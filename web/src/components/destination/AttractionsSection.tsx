@@ -15,7 +15,7 @@ interface Props {
 
 /** 주요 관광지 사진 카드 + "일정에 담기" (내 여행의 여행지 바구니에 모아 두고, 날짜·순서는 내 여행에서 드래그로 정한다) */
 export function AttractionsSection({ attractions, country }: Props) {
-  const { lang, t } = useApp();
+  const { t } = useApp();
   const trip = useSyncExternalStore(tripStore.subscribe, tripStore.getSnapshot, tripStore.getServerSnapshot);
   const [notice, setNotice] = useState<string | null>(null);
   const currentTrip = trip && trip !== LOADING ? trip : null;
@@ -44,9 +44,9 @@ export function AttractionsSection({ attractions, country }: Props) {
               {/* eslint-disable-next-line @next/next/no-img-element -- 위키미디어 외부 이미지 */}
               <img className="attr__img" src={a.image} alt={a.name} loading="lazy" />
               <div className="attr__body">
-                <h3 className="attr__name">{lang === "en" ? a.nameEn : a.name}</h3>
+                <h3 className="attr__name">{a.name}</h3>
                 {a.city && <p className="attr__city"><Icon name="pin" />{a.city}</p>}
-                {lang === "ko" && a.summary && <p className="attr__summary">{a.summary}</p>}
+                {a.summary && <p className="attr__summary">{a.summary}</p>}
                 <button type="button" className={added ? "attr__add attr__add--done" : "attr__add"} onClick={() => add(a)} disabled={added}>
                   {added ? t("attractions.added") : t("attractions.add")}
                 </button>

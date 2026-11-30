@@ -19,7 +19,6 @@ export interface EssentialItem {
 
 export interface Product {
   title: string;
-  titleEn?: string;
   link?: string;
   iframe?: string;
   image?: string;
@@ -28,16 +27,13 @@ export interface Product {
 export interface Phrase {
   source: string;
   pronunciation: string;
-  pronunciationEn: string;
   meaning: string;
-  meaningEn: string;
 }
 
 export interface Currency {
   /** ISO 4217 통화 코드 (예: JPY) */
   code: string;
   name: string;
-  nameEn: string;
   symbol: string;
 }
 
@@ -48,12 +44,11 @@ export interface City {
 }
 
 export interface CountryProfile {
-  capital: string;
   capitalKo: string;
+  /** 영어 지역명 ("Asia · East Asia"). 앞부분(대륙)은 메인 화면 대륙 묶음의 키 */
   region: string;
   regionKo: string;
   population: number;
-  languages: string[];
   languagesKo: string[];
   drivingSide: "left" | "right";
 }
@@ -62,7 +57,6 @@ export interface CountryProfile {
 export interface Attraction {
   /** 한국어 이름 (한국어 문서가 없으면 영어) */
   name: string;
-  nameEn: string;
   /** 사진·출처용 위키백과 문서 ("센소지" 또는 "en:Senso-ji") */
   wiki: string;
   image: string;

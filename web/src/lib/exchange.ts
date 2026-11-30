@@ -1,4 +1,3 @@
-import type { Lang } from "@/i18n/messages";
 
 export interface RatePoint {
   /** YYYY-MM-DD */
@@ -52,11 +51,10 @@ type CurrencyFile = { date?: string } & Record<string, Record<string, number> | 
 
 /**
  * 현지 통화 → 원화 환율과 최근 7일 추이.
- * 영어 화면에서는 기존 사이트와 같이 USD → 현지 통화로 보여 준다.
  */
-export async function fetchExchange(currencyCode: string, lang: Lang): Promise<ExchangeBundle> {
-  const from = lang === "en" ? "USD" : currencyCode;
-  const to = lang === "en" ? currencyCode : "KRW";
+export async function fetchExchange(currencyCode: string): Promise<ExchangeBundle> {
+  const from = currencyCode;
+  const to = "KRW";
   const dates = lastNDates(7);
 
   if (from === to) {
@@ -90,8 +88,8 @@ export async function fetchExchange(currencyCode: string, lang: Lang): Promise<E
 }
 
 /** 1 이상이면 소수점 2자리, 1 미만(동·루피아 등)은 4자리까지 */
-export function formatRate(rate: number, lang: Lang): string {
-  return rate.toLocaleString(lang === "en" ? "en-US" : "ko-KR", {
+export function formatRate(rate: number): string {
+  return rate.toLocaleString("ko-KR", {
     minimumFractionDigits: rate >= 1 ? 2 : 0,
     maximumFractionDigits: rate >= 1 ? 2 : 4,
   });

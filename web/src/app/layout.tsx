@@ -62,7 +62,7 @@ const jsonLd = [
       target: { "@type": "EntryPoint", urlTemplate: `${SITE_URL}/?q={search_term_string}` },
       "query-input": "required name=search_term_string",
     },
-    inLanguage: ["ko", "en"],
+    inLanguage: "ko",
   },
 ];
 

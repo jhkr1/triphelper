@@ -1,9 +1,6 @@
 import { legacyTranslations } from "@/data/legacy-translations";
 
-export type Lang = "ko" | "en";
-export const LANGS: Lang[] = ["ko", "en"];
-
-/** 기존 사이트 문구 + 새 화면 문구. 문구 키는 두 언어에 모두 있어야 한다. */
+/** 화면 문구 (한국어 전용 사이트). 기존 사이트 문구 + 새 화면 문구 */
 const ko = {
   ...legacyTranslations.ko,
   "nav.home": "홈",
@@ -48,56 +45,11 @@ const ko = {
   "attractions.credit": "사진·설명: 위키백과 (위키미디어 공용)",
 } as const;
 
-const en: Record<keyof typeof ko, string> = {
-  ...legacyTranslations.en,
-  "nav.home": "Home",
-  "nav.trip": "My trip",
-  "nav.board": "Routes",
-  "hero.badge": "AI POWERED TRAVEL CONCIERGE",
-  "hero.title": "Where to next?",
-  "hero.sub": "Spin the globe and tap a highlighted country, or search for a destination.",
-  "globe.hint": "Drag to rotate · pinch to zoom · tap a country",
-  "globe.zoomIn": "Zoom in on the globe",
-  "globe.zoomOut": "Zoom out of the globe",
-  "globe.label": "Globe for choosing a destination",
-  "chips.label": "Popular destinations",
-  "chips.all": "All destinations",
-  "chips.matches": "Matching destinations",
-  "chips.more": "+{count} more",
-  "chips.less": "Show less",
-  "continent.Asia": "Asia",
-  "continent.Europe": "Europe",
-  "continent.Americas": "Americas",
-  "continent.Oceania": "Oceania",
-  "sections.exchange": "Exchange Rate & Calculator",
-  "sections.weather": "Weather, Forecast & Air",
-  "ui.insight": "Know before you go",
-  "ui.back": "Back to the globe",
-  "ui.listen": "Listen to pronunciation",
-  "ui.visa": "Visa",
-  "ui.destination": "DESTINATION",
-  "quickInfo.rateTime": "As of:",
-  "quickInfo.rateNote": "Reference rate only. Actual bank or exchange-counter rates may differ.",
-  "quickInfo.rateFallback": "Couldn't reach the rate server, so this is an approximate value and may differ noticeably.",
-  "quickInfo.leftDriving": "Left",
-  "quickInfo.rightDriving": "Right",
-  "airQuality.summary": "PM2.5 and UV are based on the latest hourly forecast for the lead city.",
-  "trip.planHere": "Plan a trip to {country}",
-  "sections.attractions": "Top Attractions",
-  "attractions.add": "Add to my trip",
-  "attractions.added": "Saved",
-  "attractions.addedToast": "Saved {name}. Drag it onto a day in My trip.",
-  "attractions.viewTrip": "Open my trip",
-  "attractions.newTripConfirm": "Start a new {country} trip and add this place? Your current trip will be replaced.",
-  "attractions.credit": "Photos & descriptions: Wikipedia (Wikimedia Commons)",
-};
-
-export const messages = { ko, en } as const;
 export type MessageKey = keyof typeof ko;
 
 /** "{query}" 같은 자리표시를 채워 문구를 돌려준다. */
-export function translate(lang: Lang, key: MessageKey, params: Record<string, string | number> = {}): string {
-  let text: string = messages[lang][key] ?? messages.ko[key] ?? key;
+export function translate(key: MessageKey, params: Record<string, string | number> = {}): string {
+  let text: string = ko[key] ?? key;
   for (const [k, v] of Object.entries(params)) text = text.replace(`{${k}}`, String(v));
   return text;
 }

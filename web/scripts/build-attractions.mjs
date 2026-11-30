@@ -248,7 +248,6 @@ for (const d of destinations) {
     list.push({
       // 화면용 이름: 직접 정한 한국어 표기 → 한국어 문서 제목(구분용 괄호 제거) → 영어 제목
       name: DISPLAY_NAMES[page.title] ?? DISPLAY_NAMES[requested] ?? (ko ? ko.replace(/\s*\([^)]*\)$/, "") : page.title),
-      nameEn: page.title,
       wiki: ko || `en:${page.title}`,
       image: page.thumbnail.source,
       location,

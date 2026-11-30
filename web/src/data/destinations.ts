@@ -24,7 +24,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "KRW",
       "name": "대한민국 원",
-      "nameEn": "South Korean Won",
       "symbol": "₩"
     },
     "manners": [
@@ -141,14 +140,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "korean",
     "profile": {
-      "capital": "Seoul",
       "capitalKo": "서울",
       "region": "Asia · Eastern Asia",
       "regionKo": "아시아 · 동아시아",
       "population": 51700000,
-      "languages": [
-        "Korean"
-      ],
       "languagesKo": [
         "한국어"
       ],
@@ -178,7 +173,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "JPY",
       "name": "일본 엔",
-      "nameEn": "Japanese Yen",
       "symbol": "¥"
     },
     "manners": [
@@ -320,14 +314,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "japanese",
     "profile": {
-      "capital": "Tokyo",
       "capitalKo": "도쿄",
       "region": "Asia · Eastern Asia",
       "regionKo": "아시아 · 동아시아",
       "population": 123000000,
-      "languages": [
-        "Japanese"
-      ],
       "languagesKo": [
         "일본어"
       ],
@@ -357,7 +347,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "EUR",
       "name": "유로",
-      "nameEn": "Euro",
       "symbol": "€"
     },
     "manners": [
@@ -491,14 +480,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "french",
     "profile": {
-      "capital": "Paris",
       "capitalKo": "파리",
       "region": "Europe · Western Europe",
       "regionKo": "유럽 · 서유럽",
       "population": 68000000,
-      "languages": [
-        "French"
-      ],
       "languagesKo": [
         "프랑스어"
       ],
@@ -528,7 +513,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "EUR",
       "name": "유로",
-      "nameEn": "Euro",
       "symbol": "€"
     },
     "manners": [
@@ -662,14 +646,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "spanish",
     "profile": {
-      "capital": "Madrid",
       "capitalKo": "마드리드",
       "region": "Europe · Southern Europe",
       "regionKo": "유럽 · 남유럽",
       "population": 48600000,
-      "languages": [
-        "Spanish"
-      ],
       "languagesKo": [
         "스페인어"
       ],
@@ -699,7 +679,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "USD",
       "name": "미국 달러",
-      "nameEn": "US Dollar",
       "symbol": "$"
     },
     "manners": [
@@ -829,14 +808,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "english",
     "profile": {
-      "capital": "Washington, D.C.",
       "capitalKo": "워싱턴 D.C.",
       "region": "Americas · North America",
       "regionKo": "아메리카 · 북아메리카",
       "population": 340000000,
-      "languages": [
-        "English"
-      ],
       "languagesKo": [
         "영어"
       ],
@@ -866,7 +841,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "EUR",
       "name": "유로",
-      "nameEn": "Euro",
       "symbol": "€"
     },
     "manners": [
@@ -1000,14 +974,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "italian",
     "profile": {
-      "capital": "Rome",
       "capitalKo": "로마",
       "region": "Europe · Southern Europe",
       "regionKo": "유럽 · 남유럽",
       "population": 58900000,
-      "languages": [
-        "Italian"
-      ],
       "languagesKo": [
         "이탈리아어"
       ],
@@ -1038,7 +1008,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "TRY",
       "name": "튀르키예 리라",
-      "nameEn": "Turkish Lira",
       "symbol": "₺"
     },
     "manners": [
@@ -1164,14 +1133,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "turkish",
     "profile": {
-      "capital": "Ankara",
       "capitalKo": "앙카라",
       "region": "Asia · Western Asia",
       "regionKo": "아시아 · 서아시아",
       "population": 85300000,
-      "languages": [
-        "Turkish"
-      ],
       "languagesKo": [
         "튀르키예어"
       ],
@@ -1201,7 +1166,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "MXN",
       "name": "멕시코 페소",
-      "nameEn": "Mexican Peso",
       "symbol": "$"
     },
     "manners": [
@@ -1327,14 +1291,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "spanish",
     "profile": {
-      "capital": "Mexico City",
       "capitalKo": "멕시코시티",
       "region": "Americas · North America",
       "regionKo": "아메리카 · 북아메리카",
       "population": 129000000,
-      "languages": [
-        "Spanish"
-      ],
       "languagesKo": [
         "스페인어"
       ],
@@ -1364,7 +1324,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "GBP",
       "name": "영국 파운드",
-      "nameEn": "British Pound",
       "symbol": "£"
     },
     "manners": [
@@ -1498,14 +1457,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "english",
     "profile": {
-      "capital": "London",
       "capitalKo": "런던",
       "region": "Europe · Northern Europe",
       "regionKo": "유럽 · 북유럽",
       "population": 69300000,
-      "languages": [
-        "English"
-      ],
       "languagesKo": [
         "영어"
       ],
@@ -1535,7 +1490,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "EUR",
       "name": "유로",
-      "nameEn": "Euro",
       "symbol": "€"
     },
     "manners": [
@@ -1669,14 +1623,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "german",
     "profile": {
-      "capital": "Berlin",
       "capitalKo": "베를린",
       "region": "Europe · Western Europe",
       "regionKo": "유럽 · 서유럽",
       "population": 83500000,
-      "languages": [
-        "German"
-      ],
       "languagesKo": [
         "독일어"
       ],
@@ -1706,7 +1656,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "EUR",
       "name": "유로",
-      "nameEn": "Euro",
       "symbol": "€"
     },
     "manners": [
@@ -1844,14 +1793,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "greek",
     "profile": {
-      "capital": "Athens",
       "capitalKo": "아테네",
       "region": "Europe · Southern Europe",
       "regionKo": "유럽 · 남유럽",
       "population": 10400000,
-      "languages": [
-        "Greek"
-      ],
       "languagesKo": [
         "그리스어"
       ],
@@ -1881,7 +1826,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "EUR",
       "name": "유로",
-      "nameEn": "Euro",
       "symbol": "€"
     },
     "manners": [
@@ -2015,14 +1959,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "german",
     "profile": {
-      "capital": "Vienna",
       "capitalKo": "빈",
       "region": "Europe · Western Europe",
       "regionKo": "유럽 · 서유럽",
       "population": 9100000,
-      "languages": [
-        "German"
-      ],
       "languagesKo": [
         "독일어"
       ],
@@ -2052,7 +1992,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "CNY",
       "name": "중국 위안",
-      "nameEn": "Chinese Yuan",
       "symbol": "¥"
     },
     "manners": [
@@ -2194,14 +2133,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "chinese",
     "profile": {
-      "capital": "Beijing",
       "capitalKo": "베이징",
       "region": "Asia · Eastern Asia",
       "regionKo": "아시아 · 동아시아",
       "population": 1410000000,
-      "languages": [
-        "Chinese"
-      ],
       "languagesKo": [
         "중국어"
       ],
@@ -2232,7 +2167,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "CAD",
       "name": "캐나다 달러",
-      "nameEn": "Canadian Dollar",
       "symbol": "$"
     },
     "manners": [
@@ -2358,15 +2292,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "english",
     "profile": {
-      "capital": "Ottawa",
       "capitalKo": "오타와",
       "region": "Americas · North America",
       "regionKo": "아메리카 · 북아메리카",
       "population": 40000000,
-      "languages": [
-        "English",
-        "French"
-      ],
       "languagesKo": [
         "영어",
         "프랑스어"
@@ -2397,7 +2326,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "HUF",
       "name": "포린트",
-      "nameEn": "Hungarian Forint",
       "symbol": "Ft"
     },
     "manners": [
@@ -2519,14 +2447,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "hungarian",
     "profile": {
-      "capital": "Budapest",
       "capitalKo": "부다페스트",
       "region": "Europe · Central Europe",
       "regionKo": "유럽 · 중앙유럽",
       "population": 9600000,
-      "languages": [
-        "Hungarian"
-      ],
       "languagesKo": [
         "헝가리어"
       ],
@@ -2559,7 +2483,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "CHF",
       "name": "스위스 프랑",
-      "nameEn": "Swiss Franc",
       "symbol": "Fr"
     },
     "manners": [
@@ -2689,17 +2612,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "german",
     "profile": {
-      "capital": "Bern",
       "capitalKo": "베른",
       "region": "Europe · Western Europe",
       "regionKo": "유럽 · 서유럽",
       "population": 8900000,
-      "languages": [
-        "German",
-        "French",
-        "Italian",
-        "Romansh"
-      ],
       "languagesKo": [
         "독일어",
         "프랑스어",
@@ -2735,7 +2651,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "EUR",
       "name": "유로",
-      "nameEn": "Euro",
       "symbol": "€"
     },
     "manners": [
@@ -2865,14 +2780,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "dutch",
     "profile": {
-      "capital": "Amsterdam",
       "capitalKo": "암스테르담",
       "region": "Europe · Western Europe",
       "regionKo": "유럽 · 서유럽",
       "population": 17900000,
-      "languages": [
-        "Dutch"
-      ],
       "languagesKo": [
         "네덜란드어"
       ],
@@ -2905,7 +2816,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "EUR",
       "name": "유로",
-      "nameEn": "Euro",
       "symbol": "€"
     },
     "manners": [
@@ -3035,14 +2945,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "portuguese",
     "profile": {
-      "capital": "Lisbon",
       "capitalKo": "리스본",
       "region": "Europe · Southern Europe",
       "regionKo": "유럽 · 남유럽",
       "population": 11400000,
-      "languages": [
-        "Portuguese"
-      ],
       "languagesKo": [
         "포르투갈어"
       ],
@@ -3076,7 +2982,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "PHP",
       "name": "필리핀 페소",
-      "nameEn": "Philippine Peso",
       "symbol": "₱"
     },
     "manners": [
@@ -3206,15 +3111,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "filipino",
     "profile": {
-      "capital": "Manila",
       "capitalKo": "마닐라",
       "region": "Asia · South-Eastern Asia",
       "regionKo": "아시아 · 동남아시아",
       "population": 114000000,
-      "languages": [
-        "Filipino",
-        "English"
-      ],
       "languagesKo": [
         "필리핀어",
         "영어"
@@ -3249,7 +3149,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "VND",
       "name": "베트남 동",
-      "nameEn": "Vietnamese Dong",
       "symbol": "₫"
     },
     "manners": [
@@ -3379,14 +3278,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "vietnamese",
     "profile": {
-      "capital": "Hanoi",
       "capitalKo": "하노이",
       "region": "Asia · South-Eastern Asia",
       "regionKo": "아시아 · 동남아시아",
       "population": 100300000,
-      "languages": [
-        "Vietnamese"
-      ],
       "languagesKo": [
         "베트남어"
       ],
@@ -3421,7 +3316,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "AUD",
       "name": "호주 달러",
-      "nameEn": "Australian Dollar",
       "symbol": "A$"
     },
     "manners": [
@@ -3542,14 +3436,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "english",
     "profile": {
-      "capital": "Canberra",
       "capitalKo": "캔버라",
       "region": "Oceania · Australia and New Zealand",
       "regionKo": "오세아니아 · 호주/뉴질랜드",
       "population": 27500000,
-      "languages": [
-        "English"
-      ],
       "languagesKo": [
         "영어"
       ],
@@ -3583,7 +3473,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "THB",
       "name": "태국 바트",
-      "nameEn": "Thai Baht",
       "symbol": "฿"
     },
     "manners": [
@@ -3712,14 +3601,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "thai",
     "profile": {
-      "capital": "Bangkok",
       "capitalKo": "방콕",
       "region": "Asia · South-Eastern Asia",
       "regionKo": "아시아 · 동남아시아",
       "population": 71600000,
-      "languages": [
-        "Thai"
-      ],
       "languagesKo": [
         "태국어"
       ],
@@ -3752,7 +3637,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "TWD",
       "name": "신대만 달러",
-      "nameEn": "New Taiwan Dollar",
       "symbol": "NT$"
     },
     "manners": [
@@ -3877,14 +3761,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "chinese",
     "profile": {
-      "capital": "Taipei",
       "capitalKo": "타이베이",
       "region": "Asia · Eastern Asia",
       "regionKo": "아시아 · 동아시아",
       "population": 23400000,
-      "languages": [
-        "Mandarin Chinese"
-      ],
       "languagesKo": [
         "중국어"
       ],
@@ -3914,7 +3794,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "HKD",
       "name": "홍콩 달러",
-      "nameEn": "Hong Kong Dollar",
       "symbol": "HK$"
     },
     "manners": [
@@ -4040,15 +3919,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "chinese",
     "profile": {
-      "capital": "Hong Kong",
       "capitalKo": "홍콩",
       "region": "Asia · Eastern Asia",
       "regionKo": "아시아 · 동아시아",
       "population": 7500000,
-      "languages": [
-        "Chinese",
-        "English"
-      ],
       "languagesKo": [
         "중국어",
         "영어"
@@ -4078,7 +3952,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "SGD",
       "name": "싱가포르 달러",
-      "nameEn": "Singapore Dollar",
       "symbol": "S$"
     },
     "manners": [
@@ -4168,17 +4041,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "english",
     "profile": {
-      "capital": "Singapore",
       "capitalKo": "싱가포르",
       "region": "Asia · South-Eastern Asia",
       "regionKo": "아시아 · 동남아시아",
       "population": 6100000,
-      "languages": [
-        "English",
-        "Malay",
-        "Mandarin Chinese",
-        "Tamil"
-      ],
       "languagesKo": [
         "영어",
         "말레이어",
@@ -4213,7 +4079,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "MYR",
       "name": "말레이시아 링깃",
-      "nameEn": "Malaysian Ringgit",
       "symbol": "RM"
     },
     "manners": [
@@ -4339,14 +4204,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "english",
     "profile": {
-      "capital": "Kuala Lumpur",
       "capitalKo": "쿠알라룸푸르",
       "region": "Asia · South-Eastern Asia",
       "regionKo": "아시아 · 동남아시아",
       "population": 34500000,
-      "languages": [
-        "Malay"
-      ],
       "languagesKo": [
         "말레이어"
       ],
@@ -4378,7 +4239,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "IDR",
       "name": "인도네시아 루피아",
-      "nameEn": "Indonesian Rupiah",
       "symbol": "Rp"
     },
     "manners": [
@@ -4512,14 +4372,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "english",
     "profile": {
-      "capital": "Jakarta",
       "capitalKo": "자카르타",
       "region": "Asia · South-Eastern Asia",
       "regionKo": "아시아 · 동남아시아",
       "population": 281000000,
-      "languages": [
-        "Indonesian"
-      ],
       "languagesKo": [
         "인도네시아어"
       ],
@@ -4553,7 +4409,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "RUB",
       "name": "러시아 루블",
-      "nameEn": "Russian Ruble",
       "symbol": "₽"
     },
     "manners": [
@@ -4682,14 +4537,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "russian",
     "profile": {
-      "capital": "Moscow",
       "capitalKo": "모스크바",
       "region": "Europe · Eastern Europe",
       "regionKo": "유럽 · 동유럽",
       "population": 144000000,
-      "languages": [
-        "Russian"
-      ],
       "languagesKo": [
         "러시아어"
       ],
@@ -4725,7 +4576,6 @@ export const destinations: Destination[] = [
     "currency": {
       "code": "NZD",
       "name": "뉴질랜드 달러",
-      "nameEn": "New Zealand Dollar",
       "symbol": "NZ$"
     },
     "manners": [
@@ -4846,16 +4696,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "english",
     "profile": {
-      "capital": "Wellington",
       "capitalKo": "웰링턴",
       "region": "Oceania · Australia and New Zealand",
       "regionKo": "오세아니아 · 호주/뉴질랜드",
       "population": 5300000,
-      "languages": [
-        "English",
-        "Māori",
-        "NZ Sign Language"
-      ],
       "languagesKo": [
         "영어",
         "마오리어",
@@ -4876,7 +4720,7 @@ export const destinations: Destination[] = [
     "flag": "🇬🇺",
     "languageCode": "en-US",
     "summary": "에메랄드빛 바다와 쇼핑을 가까이서 즐기는 미국령 휴양지 괌 여행 가이드.",
-    "currency": { "code": "USD", "name": "미국 달러", "nameEn": "US Dollar", "symbol": "$" },
+    "currency": { "code": "USD", "name": "미국 달러", "symbol": "$" },
     "manners": [
       { "title": "팁 문화", "description": "미국식 팁 문화가 있습니다. 식당에서는 보통 음식값의 10~15%를 팁으로 주는데, 계산서에 봉사료(service charge)가 이미 붙어 있으면 따로 주지 않아도 됩니다. 호텔 객실 청소나 짐을 들어 준 직원에게도 1~2달러 정도를 줍니다." },
       { "title": "차모로 문화 존중", "description": "괌의 원주민인 차모로족의 문화와 유적(라테 스톤 등)을 소중히 여깁니다. 유적 위에 올라가거나 돌을 가져가지 마세요." },
@@ -4914,12 +4758,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "english",
     "profile": {
-      "capital": "Hagåtña",
       "capitalKo": "하갓냐",
       "region": "Oceania · Micronesia",
       "regionKo": "오세아니아 · 미크로네시아",
       "population": 154000,
-      "languages": ["English", "Chamorro"],
       "languagesKo": ["영어", "차모로어"],
       "drivingSide": "right"
     },
@@ -4936,7 +4778,7 @@ export const destinations: Destination[] = [
     "flag": "🇲🇳",
     "languageCode": "mn-MN",
     "summary": "끝없는 초원과 게르, 별이 쏟아지는 밤하늘을 만나는 몽골 여행 가이드.",
-    "currency": { "code": "MNT", "name": "몽골 투그릭", "nameEn": "Mongolian Tögrög", "symbol": "₮" },
+    "currency": { "code": "MNT", "name": "몽골 투그릭", "symbol": "₮" },
     "manners": [
       { "title": "게르 예절", "description": "게르에 들어갈 때 문턱을 밟지 말고, 안에서는 시계 방향으로 움직입니다. 가운데 기둥에 기대거나 그 사이를 지나가지 않는 것이 예의입니다." },
       { "title": "음식 받기", "description": "차나 음식을 권하면 오른손이나 두 손으로 받고, 조금이라도 맛보는 것이 좋습니다. 거절할 때도 살짝 입에 대는 시늉을 하면 예의 바르게 여깁니다." },
@@ -4973,12 +4815,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "mongolian",
     "profile": {
-      "capital": "Ulaanbaatar",
       "capitalKo": "울란바토르",
       "region": "Asia · Eastern Asia",
       "regionKo": "아시아 · 동아시아",
       "population": 3500000,
-      "languages": ["Mongolian"],
       "languagesKo": ["몽골어"],
       "drivingSide": "right"
     },
@@ -4995,7 +4835,7 @@ export const destinations: Destination[] = [
     "flag": "🇨🇿",
     "languageCode": "cs-CZ",
     "summary": "동화 같은 붉은 지붕과 중세 골목을 걷는 프라하·체코 여행 가이드.",
-    "currency": { "code": "CZK", "name": "체코 코루나", "nameEn": "Czech Koruna", "symbol": "Kč" },
+    "currency": { "code": "CZK", "name": "체코 코루나", "symbol": "Kč" },
     "manners": [
       { "title": "팁 문화", "description": "식당에서는 서비스가 만족스러우면 음식값의 10% 안팎을 팁으로 줍니다. 계산할 때 직원에게 팁을 포함한 금액을 말하면 됩니다. 계산서에 봉사료가 이미 붙어 있는지 먼저 확인하세요." },
       { "title": "인사", "description": "가게나 식당에 들어갈 때 '도브리 덴(안녕하세요)', 나올 때 '나 스흘레다노우(안녕히 계세요)'라고 인사하면 친절하게 맞아 줍니다." },
@@ -5033,12 +4873,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "czech",
     "profile": {
-      "capital": "Prague",
       "capitalKo": "프라하",
       "region": "Europe · Central Europe",
       "regionKo": "유럽 · 중앙유럽",
       "population": 10900000,
-      "languages": ["Czech"],
       "languagesKo": ["체코어"],
       "drivingSide": "right"
     },
@@ -5055,7 +4893,7 @@ export const destinations: Destination[] = [
     "flag": "🇦🇪",
     "languageCode": "ar-AE",
     "summary": "사막 위 초고층 빌딩과 전통 시장이 공존하는 두바이·아부다비 여행 가이드.",
-    "currency": { "code": "AED", "name": "아랍에미리트 디르함", "nameEn": "UAE Dirham", "symbol": "AED" },
+    "currency": { "code": "AED", "name": "아랍에미리트 디르함", "symbol": "AED" },
     "manners": [
       { "title": "옷차림", "description": "쇼핑몰이나 관공서 같은 공공장소에서는 어깨와 무릎을 가리는 옷이 무난합니다. 모스크에 들어갈 때는 팔다리를 가리고, 여성은 머리카락도 가려야 합니다." },
       { "title": "공공장소 예절", "description": "공공장소에서 지나친 애정 표현, 큰 소리 다툼, 무례한 손짓은 처벌받을 수 있습니다. 술은 허가받은 호텔·식당 등에서만 마시고 길에서 취한 모습을 보이지 마세요." },
@@ -5092,12 +4930,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "arabic",
     "profile": {
-      "capital": "Abu Dhabi",
       "capitalKo": "아부다비",
       "region": "Asia · Western Asia",
       "regionKo": "아시아 · 서아시아",
       "population": 10700000,
-      "languages": ["Arabic", "English"],
       "languagesKo": ["아랍어", "영어"],
       "drivingSide": "right"
     },
@@ -5114,7 +4950,7 @@ export const destinations: Destination[] = [
     "flag": "🇱🇦",
     "languageCode": "lo-LA",
     "summary": "느린 메콩강과 사원의 아침, 방비엥의 자연을 즐기는 라오스 여행 가이드.",
-    "currency": { "code": "LAK", "name": "라오스 낍", "nameEn": "Lao Kip", "symbol": "₭" },
+    "currency": { "code": "LAK", "name": "라오스 낍", "symbol": "₭" },
     "manners": [
       { "title": "탁밧(새벽 탁발) 예절", "description": "루앙프라방의 새벽 탁발 행렬은 신앙 의식입니다. 멀리서 조용히 보고, 플래시를 터뜨리거나 승려 앞을 가로막지 마세요. 공양에 참여할 때는 무릎을 꿇거나 앉아서 하고, 어깨와 무릎을 가리는 옷을 입습니다." },
       { "title": "사원 예절", "description": "사원에 들어갈 때는 신발과 모자를 벗고 어깨와 무릎을 가립니다. 여성은 승려의 몸에 닿거나 물건을 직접 건네지 않는 것이 예의입니다." },
@@ -5153,12 +4989,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "lao",
     "profile": {
-      "capital": "Vientiane",
       "capitalKo": "비엔티안",
       "region": "Asia · South-Eastern Asia",
       "regionKo": "아시아 · 동남아시아",
       "population": 7700000,
-      "languages": ["Lao"],
       "languagesKo": ["라오어"],
       "drivingSide": "right"
     },
@@ -5175,7 +5009,7 @@ export const destinations: Destination[] = [
     "flag": "🇲🇴",
     "languageCode": "zh-HK",
     "summary": "포르투갈풍 옛 거리와 화려한 리조트가 함께 있는 마카오 여행 가이드.",
-    "currency": { "code": "MOP", "name": "마카오 파타카", "nameEn": "Macanese Pataca", "symbol": "MOP$" },
+    "currency": { "code": "MOP", "name": "마카오 파타카", "symbol": "MOP$" },
     "manners": [
       { "title": "팁 문화", "description": "호텔과 식당 대부분은 계산서에 10% 봉사료를 붙이므로 따로 팁을 주지 않아도 됩니다. 서비스가 좋았다면 잔돈을 남기는 정도면 충분합니다." },
       { "title": "카지노 예절", "description": "카지노는 만 21세 이상만 들어갈 수 있고 여권 등 신분증을 확인합니다. 카지노 안에서는 사진·동영상 촬영이 금지되어 있습니다." },
@@ -5213,12 +5047,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "chinese",
     "profile": {
-      "capital": "Macau",
       "capitalKo": "마카오",
       "region": "Asia · Eastern Asia",
       "regionKo": "아시아 · 동아시아",
       "population": 690000,
-      "languages": ["Chinese", "Portuguese"],
       "languagesKo": ["중국어(광둥어)", "포르투갈어"],
       "drivingSide": "left"
     },
@@ -5235,7 +5067,7 @@ export const destinations: Destination[] = [
     "flag": "🇲🇵",
     "languageCode": "en-US",
     "summary": "맑은 바다와 산호섬, 가족 리조트가 가까운 미국령 휴양지 사이판 여행 가이드.",
-    "currency": { "code": "USD", "name": "미국 달러", "nameEn": "US Dollar", "symbol": "$" },
+    "currency": { "code": "USD", "name": "미국 달러", "symbol": "$" },
     "manners": [
       { "title": "팁 문화", "description": "미국식 팁 문화가 있습니다. 식당에서는 음식값의 10~15%를 팁으로 주는데, 계산서에 봉사료가 이미 붙어 있으면 따로 주지 않아도 됩니다." },
       { "title": "전쟁 유적 예절", "description": "사이판은 태평양 전쟁의 격전지라 만세 절벽, 자살 절벽, 위령비 같은 추모 장소가 많습니다. 조용히 둘러보고 위령비 위에 올라가지 마세요." },
@@ -5272,12 +5104,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "english",
     "profile": {
-      "capital": "Saipan",
       "capitalKo": "사이판",
       "region": "Oceania · Micronesia",
       "regionKo": "오세아니아 · 미크로네시아",
       "population": 47000,
-      "languages": ["English", "Chamorro", "Carolinian"],
       "languagesKo": ["영어", "차모로어", "캐롤리니안어"],
       "drivingSide": "right"
     },
@@ -5294,7 +5124,7 @@ export const destinations: Destination[] = [
     "flag": "🇭🇷",
     "languageCode": "hr-HR",
     "summary": "아드리아해의 성벽 도시와 에메랄드빛 호수를 잇는 크로아티아 여행 가이드.",
-    "currency": { "code": "EUR", "name": "유로", "nameEn": "Euro", "symbol": "€" },
+    "currency": { "code": "EUR", "name": "유로", "symbol": "€" },
     "manners": [
       { "title": "팁 문화", "description": "식당에서는 서비스가 만족스러우면 음식값의 10% 안팎을 팁으로 줍니다. 카페에서는 잔돈을 남기는 정도면 충분합니다." },
       { "title": "옷차림", "description": "스플리트, 흐바르 같은 도시는 구시가에서 수영복만 입거나 웃옷을 벗고 다니면 벌금을 물릴 수 있습니다. 해변을 벗어나면 겉옷을 걸치세요. 성당에 들어갈 때는 어깨와 무릎을 가리세요." },
@@ -5332,12 +5162,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "croatian",
     "profile": {
-      "capital": "Zagreb",
       "capitalKo": "자그레브",
       "region": "Europe · Southern Europe",
       "regionKo": "유럽 · 남유럽",
       "population": 3860000,
-      "languages": ["Croatian"],
       "languagesKo": ["크로아티아어"],
       "drivingSide": "right"
     },
@@ -5354,7 +5182,7 @@ export const destinations: Destination[] = [
     "flag": "🇺🇿",
     "languageCode": "uz-UZ",
     "summary": "푸른 돔의 모스크와 실크로드 옛 도시를 기차로 잇는 우즈베키스탄 여행 가이드.",
-    "currency": { "code": "UZS", "name": "우즈베키스탄 숨", "nameEn": "Uzbekistani Som", "symbol": "soʻm" },
+    "currency": { "code": "UZS", "name": "우즈베키스탄 숨", "symbol": "soʻm" },
     "manners": [
       { "title": "모스크·영묘 예절", "description": "모스크와 영묘에 들어갈 때는 어깨와 무릎을 가리고, 여성은 스카프를 챙기면 좋습니다. 기도 중인 사람 앞을 지나가거나 촬영하지 마세요." },
       { "title": "인사와 손님 대접", "description": "오른손을 가슴에 얹고 가볍게 고개를 숙이는 인사를 많이 합니다. 차나 빵(논)을 권하면 조금이라도 받는 것이 예의이며, 빵은 뒤집어 놓거나 바닥에 두지 않습니다." },
@@ -5392,12 +5220,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "uzbek",
     "profile": {
-      "capital": "Tashkent",
       "capitalKo": "타슈켄트",
       "region": "Asia · Central Asia",
       "regionKo": "아시아 · 중앙아시아",
       "population": 37500000,
-      "languages": ["Uzbek", "Russian"],
       "languagesKo": ["우즈베크어", "러시아어"],
       "drivingSide": "right"
     },
@@ -5414,7 +5240,7 @@ export const destinations: Destination[] = [
     "flag": "🇮🇸",
     "languageCode": "is-IS",
     "summary": "폭포와 빙하, 오로라를 따라 섬을 한 바퀴 도는 아이슬란드 여행 가이드.",
-    "currency": { "code": "ISK", "name": "아이슬란드 크로나", "nameEn": "Icelandic Króna", "symbol": "kr" },
+    "currency": { "code": "ISK", "name": "아이슬란드 크로나", "symbol": "kr" },
     "manners": [
       { "title": "수영장·온천 샤워", "description": "수영장과 온천에 들어가기 전에는 탈의실에서 수영복을 벗고 몸을 씻는 것이 규칙입니다. 직원이 확인하기도 하니 꼭 지키세요." },
       { "title": "길가 정차 금지", "description": "경치가 좋다고 도로 위나 좁은 갓길에 차를 세우면 큰 사고가 날 수 있습니다. 사진은 주차장이나 정해진 쉼터에 차를 세운 뒤 찍으세요." },
@@ -5453,12 +5279,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "icelandic",
     "profile": {
-      "capital": "Reykjavík",
       "capitalKo": "레이캬비크",
       "region": "Europe · Northern Europe",
       "regionKo": "유럽 · 북유럽",
       "population": 390000,
-      "languages": ["Icelandic"],
       "languagesKo": ["아이슬란드어"],
       "drivingSide": "right"
     },
@@ -5475,7 +5299,7 @@ export const destinations: Destination[] = [
     "flag": "🇧🇪",
     "languageCode": "nl-BE",
     "summary": "중세 운하 도시와 초콜릿, 와플, 맥주를 기차로 잇는 벨기에 여행 가이드.",
-    "currency": { "code": "EUR", "name": "유로", "nameEn": "Euro", "symbol": "€" },
+    "currency": { "code": "EUR", "name": "유로", "symbol": "€" },
     "manners": [
       { "title": "지역마다 다른 언어", "description": "북쪽 플랑드르(브뤼헤·겐트·안트베르펜)는 네덜란드어, 남쪽 왈로니아는 프랑스어를 쓰고 브뤼셀은 두 언어를 함께 씁니다. 플랑드르에서는 프랑스어보다 영어로 말을 거는 편이 좋습니다." },
       { "title": "인사", "description": "가게에 들어갈 때 플랑드르에서는 '할로(Hallo)', 브뤼셀·왈로니아에서는 '봉주르(Bonjour)'라고 인사합니다." },
@@ -5515,12 +5339,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "dutch",
     "profile": {
-      "capital": "Brussels",
       "capitalKo": "브뤼셀",
       "region": "Europe · Western Europe",
       "regionKo": "유럽 · 서유럽",
       "population": 11830000,
-      "languages": ["Dutch", "French", "German"],
       "languagesKo": ["네덜란드어", "프랑스어", "독일어"],
       "drivingSide": "right"
     },
@@ -5537,7 +5359,7 @@ export const destinations: Destination[] = [
     "flag": "🇫🇮",
     "languageCode": "fi-FI",
     "summary": "헬싱키의 디자인 거리와 라플란드의 오로라, 사우나를 즐기는 핀란드 여행 가이드.",
-    "currency": { "code": "EUR", "name": "유로", "nameEn": "Euro", "symbol": "€" },
+    "currency": { "code": "EUR", "name": "유로", "symbol": "€" },
     "manners": [
       { "title": "사우나 예절", "description": "공용 사우나는 남녀가 따로 쓰고 보통 수영복 없이 들어갑니다. 들어가기 전에 샤워하고, 앉을 때는 작은 수건이나 깔개를 깔아요. 수영복을 입어야 하는 곳도 있으니 안내를 확인하세요." },
       { "title": "조용함과 거리 두기", "description": "핀란드 사람들은 대중교통에서 조용히 지내고, 줄을 설 때도 간격을 넉넉히 둡니다. 큰 소리로 통화하는 것은 피하세요." },
@@ -5575,12 +5397,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "finnish",
     "profile": {
-      "capital": "Helsinki",
       "capitalKo": "헬싱키",
       "region": "Europe · Northern Europe",
       "regionKo": "유럽 · 북유럽",
       "population": 5640000,
-      "languages": ["Finnish", "Swedish"],
       "languagesKo": ["핀란드어", "스웨덴어"],
       "drivingSide": "right"
     },
@@ -5597,7 +5417,7 @@ export const destinations: Destination[] = [
     "flag": "🇸🇮",
     "languageCode": "sl-SI",
     "summary": "알프스 호수와 동굴, 아드리아해 항구 마을을 가까이 잇는 슬로베니아 여행 가이드.",
-    "currency": { "code": "EUR", "name": "유로", "nameEn": "Euro", "symbol": "€" },
+    "currency": { "code": "EUR", "name": "유로", "symbol": "€" },
     "manners": [
       { "title": "인사", "description": "가게나 식당에 들어갈 때 '도베르 단(안녕하세요)', 나올 때 '흐발라(감사합니다)'라고 인사하면 좋아합니다." },
       { "title": "팁 문화", "description": "팁은 꼭 주지 않아도 되지만, 식당에서 서비스가 좋았다면 음식값의 5~10%쯤 남기거나 금액을 올려 냅니다." },
@@ -5635,12 +5455,10 @@ export const destinations: Destination[] = [
     ],
     "phraseSet": "slovenian",
     "profile": {
-      "capital": "Ljubljana",
       "capitalKo": "류블랴나",
       "region": "Europe · Southern Europe",
       "regionKo": "유럽 · 남유럽",
       "population": 2130000,
-      "languages": ["Slovene"],
       "languagesKo": ["슬로베니아어"],
       "drivingSide": "right"
     },

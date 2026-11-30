@@ -11,7 +11,7 @@ import { Icon } from "@/components/ui/Icon";
 import { flagUrl } from "@/lib/geo";
 import { toPlannerCountry } from "@/lib/trip-model";
 import type { Attraction, Destination, EssentialItem, InfoItem, Phrase } from "@/types/destination";
-import type { Lang, MessageKey } from "@/i18n/messages";
+import type { MessageKey } from "@/i18n/messages";
 
 interface Props {
   destination: Destination;
@@ -45,9 +45,9 @@ function Items({ items }: { items: { title: string; description?: string }[] }) 
   );
 }
 
-function languageName(code: string, lang: Lang) {
+function languageName(code: string) {
   try {
-    return new Intl.DisplayNames([lang], { type: "language" }).of(code) ?? code;
+    return new Intl.DisplayNames(["ko"], { type: "language" }).of(code) ?? code;
   } catch {
     return code;
   }
@@ -55,20 +55,19 @@ function languageName(code: string, lang: Lang) {
 
 /** 나라 정보 페이지 본문 (에디토리얼 레이아웃) */
 export function DestinationView({ destination: d, phrases, attractions, no, total }: Props) {
-  const { lang, t } = useApp();
+  const { t } = useApp();
   const rootRef = useRef<HTMLElement>(null);
   const [activeKey, setActiveKey] = useState<string>("");
-  const en = lang === "en";
 
   const manners = d.manners;
   const visa = d.visa;
   const essentials = d.essentials.filter((x) => !isProduct(x));
   const p = d.profile;
   const facts: { label: MessageKey; value: string }[] = [
-    { label: "quickInfo.capital", value: en ? p.capital : p.capitalKo },
-    { label: "quickInfo.population", value: p.population.toLocaleString(en ? "en-US" : "ko-KR") },
-    { label: "quickInfo.region", value: en ? p.region : p.regionKo },
-    { label: "quickInfo.languages", value: (en ? p.languages : p.languagesKo).join(", ") },
+    { label: "quickInfo.capital", value: p.capitalKo },
+    { label: "quickInfo.population", value: p.population.toLocaleString("ko-KR") },
+    { label: "quickInfo.region", value: p.regionKo },
+    { label: "quickInfo.languages", value: p.languagesKo.join(", ") },
     { label: "quickInfo.drivingSide", value: t(p.drivingSide === "left" ? "quickInfo.leftDriving" : "quickInfo.rightDriving") },
   ];
 
@@ -148,7 +147,7 @@ export function DestinationView({ destination: d, phrases, attractions, no, tota
     }), { rootMargin: "-30% 0px -60% 0px" });
     root.querySelectorAll(".chap").forEach((el) => spy.observe(el));
     return () => { reveal.disconnect(); spy.disconnect(); };
-  }, [lang]);
+  }, []);
 
   return (
     <section className="paper paper--page results" ref={rootRef}>
@@ -158,17 +157,17 @@ export function DestinationView({ destination: d, phrases, attractions, no, tota
         <h1 className="ed__title reveal">
           {/* eslint-disable-next-line @next/next/no-img-element -- 작은 외부 국기 이미지 */}
           <img className="fl" src={flagUrl(d.countryCode, 80)} alt="" />
-          {en ? d.nameEn : d.name}
+          {d.name}
         </h1>
         <p className="ed__lede reveal">{d.summary}</p>
         <dl className="meta reveal">
           <div>
             <dt>{t("quickInfo.currency")}</dt>
-            <dd>{en ? d.currency.nameEn : d.currency.name} · {d.currency.code} {d.currency.symbol}</dd>
+            <dd>{d.currency.name} · {d.currency.code} {d.currency.symbol}</dd>
           </div>
           <div>
             <dt>{t("quickInfo.languages")}</dt>
-            <dd>{languageName(d.languageCode, lang)}</dd>
+            <dd>{languageName(d.languageCode)}</dd>
           </div>
           {visa[0] && (
             <div>
@@ -178,7 +177,7 @@ export function DestinationView({ destination: d, phrases, attractions, no, tota
           )}
         </dl>
         <Link className="dest-cta reveal" href={`/trip/?country=${d.slug}`}>
-          {t("trip.planHere", { country: en ? d.nameEn : d.name })}
+          {t("trip.planHere", { country: d.name })}
         </Link>
         <div className="ed__body">
           <nav className="toc" aria-label="chapters">

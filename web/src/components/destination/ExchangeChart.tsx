@@ -2,14 +2,12 @@
 
 import { useEffect, useRef, useState } from "react";
 import type { RatePoint } from "@/lib/exchange";
-import type { Lang } from "@/i18n/messages";
 import type { Theme } from "@/components/providers/AppProviders";
 
 interface Props {
   history: RatePoint[];
   from: string;
   to: string;
-  lang: Lang;
   theme: Theme;
 }
 
@@ -18,7 +16,7 @@ interface Point extends RatePoint { x: number; y: number }
 const HEIGHT = 220;
 
 /** 최근 7일 환율 추이 (캔버스로 직접 그림) */
-export function ExchangeChart({ history, from, to, lang, theme }: Props) {
+export function ExchangeChart({ history, from, to, theme }: Props) {
   const wrapRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const [points, setPoints] = useState<Point[]>([]);
@@ -116,7 +114,7 @@ export function ExchangeChart({ history, from, to, lang, theme }: Props) {
         >
           <strong>{hover.date}</strong>
           <span>
-            1 {from} = {hover.rate.toLocaleString(lang === "en" ? "en-US" : "ko-KR", { minimumFractionDigits: 2, maximumFractionDigits: 4 })} {to}
+            1 {from} = {hover.rate.toLocaleString("ko-KR", { minimumFractionDigits: 2, maximumFractionDigits: 4 })} {to}
           </span>
         </div>
       )}

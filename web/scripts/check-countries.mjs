@@ -46,7 +46,7 @@ for (const d of destinations) {
 
   // 통화
   const c = d.currency ?? {};
-  for (const key of ["code", "name", "nameEn", "symbol"]) if (isBlank(c[key])) err(s, `currency.${key}가 비어 있습니다`);
+  for (const key of ["code", "name", "symbol"]) if (isBlank(c[key])) err(s, `currency.${key}가 비어 있습니다`);
   if (c.code && FALLBACK_USD[c.code] == null) warn(s, `환율 대체값이 없습니다 (src/lib/exchange.ts FALLBACK_USD 에 ${c.code} 추가)`);
 
   // 도시 (날씨 검색용)
@@ -67,9 +67,9 @@ for (const d of destinations) {
 
   // 국가 프로필
   const p = d.profile ?? {};
-  for (const key of ["capital", "capitalKo", "region", "regionKo"]) if (isBlank(p[key])) err(s, `profile.${key}가 비어 있습니다`);
+  for (const key of ["capitalKo", "region", "regionKo"]) if (isBlank(p[key])) err(s, `profile.${key}가 비어 있습니다`);
   if (!(p.population > 0)) err(s, "profile.population이 없습니다");
-  if (!p.languages?.length || !p.languagesKo?.length) err(s, "profile.languages(Ko)가 비어 있습니다");
+  if (!p.languagesKo?.length) err(s, "profile.languagesKo가 비어 있습니다");
   if (p.drivingSide !== "left" && p.drivingSide !== "right") err(s, "profile.drivingSide는 left 또는 right여야 합니다");
   if (!isBlank(p.region) && !["Asia", "Europe", "Americas", "Oceania", "Africa"].includes(p.region.split(" · ")[0])) {
     warn(s, `profile.region의 대륙(${p.region.split(" · ")[0]})이 메인 화면 대륙 묶음에 없습니다`);

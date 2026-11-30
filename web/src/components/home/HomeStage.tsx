@@ -17,7 +17,7 @@ const CONTINENTS = ["Asia", "Europe", "Americas", "Oceania"];
 
 /** 첫 화면: 검색 · 인기 여행지 · 지구본. 나라를 고르면 지구본이 돌아간 뒤 나라 페이지로 이동한다. */
 export function HomeStage({ list }: { list: DestinationSummary[] }) {
-  const { lang, t } = useApp();
+  const { t } = useApp();
   const router = useRouter();
   const [query, setQuery] = useState("");
   const [message, setMessage] = useState("");
@@ -26,7 +26,7 @@ export function HomeStage({ list }: { list: DestinationSummary[] }) {
   const planeRef = useRef<HTMLDivElement>(null);
   const globeRef = useRef<HTMLDivElement>(null);
 
-  const labelOf = useCallback((d: DestinationSummary) => (lang === "en" ? d.nameEn : d.name), [lang]);
+  const labelOf = useCallback((d: DestinationSummary) => d.name, []);
 
   const [showAll, setShowAll] = useState(false);
   // 더 보기/접기 버튼은 펼침 상태마다 다른 자리에 새로 그려지므로, 누른 뒤 새 버튼으로 초점을 옮긴다

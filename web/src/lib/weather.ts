@@ -1,5 +1,4 @@
 import type { IconName } from "@/components/ui/Icon";
-import type { Lang } from "@/i18n/messages";
 
 export interface CurrentWeather {
   time: string;
@@ -57,9 +56,9 @@ interface ForecastResponse {
 interface AirResponse { current?: { us_aqi?: number; pm2_5?: number; uv_index?: number } }
 
 /** Open-Meteo(무료, 키 불필요)로 도시의 현재 날씨·5일 예보·공기질을 가져온다. */
-export async function fetchWeather(cityName: string, lang: Lang): Promise<WeatherBundle> {
+export async function fetchWeather(cityName: string): Promise<WeatherBundle> {
   const geo = await fetchJson<GeocodeResponse>(
-    `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(cityName)}&count=1&language=${lang}`,
+    `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(cityName)}&count=1&language=ko`,
   );
   const place = geo.results?.[0];
   if (!place) throw new Error("Location not found");
@@ -127,15 +126,15 @@ export function weatherIcon(code: number): IconName {
 
 export type AirTone = "good" | "moderate" | "careful" | "bad" | "danger";
 
-export function airQualityMeta(aqi: number, lang: Lang): { label: string; tone: AirTone } {
-  const levels: { max: number; ko: string; en: string; tone: AirTone }[] = [
-    { max: 50, ko: "좋음", en: "Good", tone: "good" },
-    { max: 100, ko: "보통", en: "Moderate", tone: "moderate" },
-    { max: 150, ko: "민감군 주의", en: "Sensitive", tone: "careful" },
-    { max: 200, ko: "나쁨", en: "Unhealthy", tone: "bad" },
-    { max: 300, ko: "매우 나쁨", en: "Very Unhealthy", tone: "bad" },
-    { max: Infinity, ko: "위험", en: "Hazardous", tone: "danger" },
+export function airQualityMeta(aqi: number): { label: string; tone: AirTone } {
+  const levels: { max: number; label: string; tone: AirTone }[] = [
+    { max: 50, label: "좋음", tone: "good" },
+    { max: 100, label: "보통", tone: "moderate" },
+    { max: 150, label: "민감군 주의", tone: "careful" },
+    { max: 200, label: "나쁨", tone: "bad" },
+    { max: 300, label: "매우 나쁨", tone: "bad" },
+    { max: Infinity, label: "위험", tone: "danger" },
   ];
   const level = levels.find((l) => aqi <= l.max) ?? levels[0];
-  return { label: level[lang], tone: level.tone };
+  return { label: level.label, tone: level.tone };
 }

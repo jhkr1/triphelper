@@ -310,8 +310,8 @@ function PlannerBody({ trip: saved, countries, countryOf, notice, startSetup = f
     let alive = true;
     const code = country.currencyCode;
     if (code === "KRW") return;
-    fetchExchange(code, "ko")
-      .then((ex) => { if (alive) setRate({ code, text: `1 ${code} = ${formatRate(ex.rate, "ko")}원` }); })
+    fetchExchange(code)
+      .then((ex) => { if (alive) setRate({ code, text: `1 ${code} = ${formatRate(ex.rate)}원` }); })
       .catch(() => { if (alive) setRate({ code, text: "불러오지 못함" }); });
     return () => { alive = false; };
   }, [country.currencyCode]);

@@ -33,6 +33,9 @@ BUSINESS_MODEL.md
 # 개인 개발 참고 문서 (로컬 전용)
 HARNESS_ENGINEERING.md
 CLAUDE.local.md
+# AI 작업 지침 (폴더마다 있는 CLAUDE.md, Next가 만드는 AGENTS.md)
+CLAUDE.md
+AGENTS.md
 STUDY_GUIDE.md
 ADSENSE_GUIDE.md
 FREE_API_FEATURES.md

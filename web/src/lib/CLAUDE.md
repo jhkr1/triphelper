@@ -14,6 +14,12 @@
 - DB(jsonb)는 항목 순서를 바꾼다: 일정 내용 비교는 `stableJson()` (`trip-merge.ts`).
 - 멤버의 준비물은 `trip_checklists`(본인만 읽음)에 따로, 보기 권한 멤버는 일정을 저장하지 않는다.
 
+## 테스트
+- `trip-sync.ts`를 고치면 `trip-sync.test.ts`를 함께 고치고 돌린다. 가짜 Supabase(`test-supabase.ts`)가 메모리 표·로그인·권한(주인·멤버만 일정을 봄)을 흉내 낸다.
+  - 모듈 상태가 섞이지 않게 테스트마다 `vi.resetModules()` 후 다시 불러오고, 가짜 DB는 `reset()`한다 (vi.mock 모듈은 resetModules 뒤에도 남는다).
+  - 가짜 DB에 없는 질의(새 표·새 메서드)를 쓰게 되면 `test-supabase.ts`에 그만큼 더한다.
+- 버그를 고치면 그 버그를 다시 만드는 테스트를 먼저 넣는다 (예: "자동 저장을 켜지 않은 채 복제").
+
 ## 오류
 - lib 함수는 화면에 보여도 되는 안내만 한국어로 던진다 (`throw new Error(message(error))` 처럼 DB 오류를 한국어로 바꾼 뒤). DB 오류를 그대로 던지는 함수도 있으니, 화면에서는 항상 `friendlyError(e, "기본 문구")` (`errors.ts`)로 거른다.
 - DB의 `raise exception` 문구(예: "일정은 100개까지…")는 한국어라 그대로 보인다.

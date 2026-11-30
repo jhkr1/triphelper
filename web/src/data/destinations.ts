@@ -154,7 +154,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "japan",
@@ -278,6 +278,10 @@ export const destinations: Destination[] = [
         "description": "2026년 11월 1일부터 환급 방식으로 바뀌었습니다. 면세점에서도 소비세를 포함한 가격을 먼저 내고, 출국할 때 세관 확인을 받은 뒤 돌려받습니다. 같은 가게에서 하루 5,000엔 이상(세금 제외) 사면 대상이며, 구입일로부터 90일 안에 출국 공항에서 짐을 부치기 전에 산 물건을 모두 가지고 면세 수속 단말기에 여권을 대야 합니다. 세관 확인은 영수증 단위라서, 한 영수증에 든 물건 중 하나라도 없거나 일본에서 먹고 쓴 것이 있으면 그 영수증 전체가 환급되지 않습니다. 여행 중에 먹을 과자·음료나 쓸 화장품은 가져갈 물건과 따로 계산해 영수증을 나눠 두세요. 환급 방법(현금·카드 등)은 가게마다 다르니 살 때 확인하세요."
       },
       {
+        "title": "출국세(국제관광여객세)",
+        "description": "2026년 7월 1일부터 일본을 출국할 때마다 1인당 3,000엔(이전 1,000엔)의 국제관광여객세가 붙습니다. 보통 항공권 요금에 포함되어 함께 결제되므로 따로 낼 필요는 없습니다."
+      },
+      {
         "title": "여행자 보험",
         "description": "자연재해 및 의료 커버를 포함한 여행자 보험 가입을 권장합니다. 일본은 지진이 빈번하므로 보험 가입이 필수입니다."
       },
@@ -329,7 +333,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "left"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "france",
@@ -468,7 +472,7 @@ export const destinations: Destination[] = [
       },
       {
         "title": "EES 출입국 등록",
-        "description": "2026년 4월부터 솅겐 지역 출입국 시 여권 도장 대신 EES(출입국 시스템)에 얼굴 사진과 지문(만 12세 미만은 지문 제외)이 등록됩니다. 첫 입국 시 등록 절차로 대기 시간이 길어질 수 있습니다. ETIAS(유럽 사전 여행 허가)는 아직 시행되지 않았고 공식 시행일도 정해지지 않아 지금은 신청할 필요가 없습니다. 유료 대행 사이트에 주의하시고, 출발 전 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
+        "description": "2026년 4월부터 솅겐 지역 출입국 시 여권 도장 대신 EES(출입국 시스템)에 얼굴 사진과 지문(만 12세 미만은 지문 제외)이 등록됩니다. 첫 입국 시 등록 절차로 대기 시간이 길어질 수 있습니다. ETIAS(유럽 사전 여행 허가)는 아직 시행되지 않았고 공식 시행일도 정해지지 않아 지금은 신청할 필요가 없습니다. 시행되면 신청비는 20유로(18세 미만·70세 이상 면제)입니다. 유료 대행 사이트에 주의하시고, 출발 전 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
       }
     ],
     "cities": [
@@ -500,7 +504,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "spain",
@@ -639,7 +643,7 @@ export const destinations: Destination[] = [
       },
       {
         "title": "EES 출입국 등록",
-        "description": "2026년 4월부터 솅겐 지역 출입국 시 여권 도장 대신 EES(출입국 시스템)에 얼굴 사진과 지문(만 12세 미만은 지문 제외)이 등록됩니다. 첫 입국 시 등록 절차로 대기 시간이 길어질 수 있습니다. ETIAS(유럽 사전 여행 허가)는 아직 시행되지 않았고 공식 시행일도 정해지지 않아 지금은 신청할 필요가 없습니다. 유료 대행 사이트에 주의하시고, 출발 전 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
+        "description": "2026년 4월부터 솅겐 지역 출입국 시 여권 도장 대신 EES(출입국 시스템)에 얼굴 사진과 지문(만 12세 미만은 지문 제외)이 등록됩니다. 첫 입국 시 등록 절차로 대기 시간이 길어질 수 있습니다. ETIAS(유럽 사전 여행 허가)는 아직 시행되지 않았고 공식 시행일도 정해지지 않아 지금은 신청할 필요가 없습니다. 시행되면 신청비는 20유로(18세 미만·70세 이상 면제)입니다. 유료 대행 사이트에 주의하시고, 출발 전 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
       }
     ],
     "cities": [
@@ -671,7 +675,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "united-states",
@@ -806,7 +810,7 @@ export const destinations: Destination[] = [
       },
       {
         "title": "ESTA 신청 방법",
-        "description": "미국 국토안보부 공식 웹사이트(esta.cbp.dhs.gov)나 공식 앱에서 신청할 수 있습니다. 수수료는 약 40달러이며 물가에 따라 매년 조정되므로, 출발 전 공식 사이트에서 확인하세요. 대행 사이트는 추가 수수료를 받으니 주의하시기 바랍니다. 승인 여부는 이메일로 통보됩니다."
+        "description": "미국 국토안보부 공식 웹사이트(esta.cbp.dhs.gov)나 공식 앱에서 신청할 수 있습니다. 수수료는 40.62달러(2026년 10월 16일부터)이며 물가에 따라 매년 조정되므로, 출발 전 공식 사이트에서 확인하세요. 대행 사이트는 추가 수수료를 받으니 주의하시기 바랍니다. 승인 여부는 이메일로 통보됩니다."
       }
     ],
     "cities": [
@@ -838,7 +842,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "italy",
@@ -977,7 +981,7 @@ export const destinations: Destination[] = [
       },
       {
         "title": "EES 출입국 등록",
-        "description": "2026년 4월부터 솅겐 지역 출입국 시 여권 도장 대신 EES(출입국 시스템)에 얼굴 사진과 지문(만 12세 미만은 지문 제외)이 등록됩니다. 첫 입국 시 등록 절차로 대기 시간이 길어질 수 있습니다. ETIAS(유럽 사전 여행 허가)는 아직 시행되지 않았고 공식 시행일도 정해지지 않아 지금은 신청할 필요가 없습니다. 유료 대행 사이트에 주의하시고, 출발 전 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
+        "description": "2026년 4월부터 솅겐 지역 출입국 시 여권 도장 대신 EES(출입국 시스템)에 얼굴 사진과 지문(만 12세 미만은 지문 제외)이 등록됩니다. 첫 입국 시 등록 절차로 대기 시간이 길어질 수 있습니다. ETIAS(유럽 사전 여행 허가)는 아직 시행되지 않았고 공식 시행일도 정해지지 않아 지금은 신청할 필요가 없습니다. 시행되면 신청비는 20유로(18세 미만·70세 이상 면제)입니다. 유료 대행 사이트에 주의하시고, 출발 전 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
       }
     ],
     "cities": [
@@ -1009,7 +1013,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "turkey",
@@ -1173,7 +1177,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "mexico",
@@ -1293,6 +1297,10 @@ export const destinations: Destination[] = [
         "description": "멕시코시티 지하철은 종이 승차권이 폐지되어 충전식 통합교통카드(Tarjeta de Movilidad Integrada, MI)가 있어야 탈 수 있습니다. 역 매표소나 자동판매기에서 구매·충전할 수 있으며, 메트로버스, 경전철, 트롤리버스, 케이블카에서도 사용할 수 있습니다. 출퇴근 시간에는 매우 혼잡하니 소지품에 주의하시기 바랍니다."
       },
       {
+        "title": "칸쿤 관광세(VISITAX)",
+        "description": "칸쿤·툴룸 등 킨타나로오주를 여행하는 외국인 관광객은 주 관광세 비지택스(VISITAX)를 내야 합니다. 공식 사이트(visitax.gob.mx)에서 내고 영수증을 보관하세요. 비슷한 이름의 대행 사이트에 주의하세요."
+      },
+      {
         "title": "여행자 보험",
         "description": "의료, 도난, 자연재해 커버를 확인하는 여행자 보험 가입을 권장합니다. 멕시코는 의료비가 비싸므로 보험 가입이 필수입니다."
       }
@@ -1332,7 +1340,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "united-kingdom",
@@ -1467,7 +1475,7 @@ export const destinations: Destination[] = [
     "visa": [
       {
         "title": "ETA 필요",
-        "description": "한국인은 관광 목적으로 최대 6개월까지 비자 없이 체류할 수 있지만, 출국 전 반드시 전자여행허가(ETA)를 받아야 합니다. ETA는 영국 정부 공식 앱(UK ETA) 또는 gov.uk에서 신청하며 보통 3영업일 이내에 결과가 나옵니다. 수수료는 약 20파운드이며 변동될 수 있으니 출발 전 공식 사이트에서 확인하세요. 한 번 받으면 2년간(그 전에 여권이 만료되면 만료일까지) 여러 번 방문할 수 있습니다."
+        "description": "한국인은 관광 목적으로 최대 6개월까지 비자 없이 체류할 수 있지만, 출국 전 반드시 전자여행허가(ETA)를 받아야 합니다. ETA는 영국 정부 공식 앱(UK ETA) 또는 gov.uk에서 신청하며 보통 3영업일 이내에 결과가 나옵니다. 수수료는 20파운드(2026년 기준)이며 변동될 수 있으니 출발 전 공식 사이트에서 확인하세요. 2026년 2월 25일부터는 ETA가 없으면 항공사가 탑승을 거절합니다. 한 번 받으면 2년간(그 전에 여권이 만료되면 만료일까지) 여러 번 방문할 수 있습니다."
       },
       {
         "title": "여권·입국 서류",
@@ -1503,7 +1511,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "left"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "germany",
@@ -1611,7 +1619,7 @@ export const destinations: Destination[] = [
       },
       {
         "title": "교통카드",
-        "description": "베를린과 뮌헨 모두 1회권과 1일권을 BVG·MVV 앱이나 발매기에서 살 수 있으며, 베를린에서는 관광용 Berlin WelcomeCard도 있습니다. 발매기에서 산 종이 승차권은 승강장 개찰기에 각인해야 하는 경우가 있고, 검표가 수시로 이루어지므로 승차권을 항상 소지해야 합니다. 체류가 길다면 전국 근거리·지역 교통을 무제한 이용하는 월 구독형 도이칠란트티켓(약 63유로, 해지 신청 필요)도 고려해 보세요. 요금은 변동될 수 있으니 출발 전 공식 사이트에서 확인하세요."
+        "description": "베를린과 뮌헨 모두 1회권과 1일권을 BVG·MVV 앱이나 발매기에서 살 수 있으며, 베를린에서는 관광용 Berlin WelcomeCard도 있습니다. 발매기에서 산 종이 승차권은 승강장 개찰기에 각인해야 하는 경우가 있고, 검표가 수시로 이루어지므로 승차권을 항상 소지해야 합니다. 체류가 길다면 전국 근거리·지역 교통을 무제한 이용하는 월 구독형 도이칠란트티켓(2026년 월 63유로, 2027년 1월부터 월 66.80유로, 해지 신청 필요)도 고려해 보세요. 요금은 변동될 수 있으니 출발 전 공식 사이트에서 확인하세요."
       },
       {
         "title": "인터넷 연결",
@@ -1642,7 +1650,7 @@ export const destinations: Destination[] = [
       },
       {
         "title": "EES 출입국 등록",
-        "description": "2026년 4월부터 솅겐 지역 출입국 시 여권 도장 대신 EES(출입국 시스템)에 얼굴 사진과 지문(만 12세 미만은 지문 제외)이 등록됩니다. 첫 입국 시 등록 절차로 대기 시간이 길어질 수 있습니다. ETIAS(유럽 사전 여행 허가)는 아직 시행되지 않았고 공식 시행일도 정해지지 않아 지금은 신청할 필요가 없습니다. 유료 대행 사이트에 주의하시고, 출발 전 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
+        "description": "2026년 4월부터 솅겐 지역 출입국 시 여권 도장 대신 EES(출입국 시스템)에 얼굴 사진과 지문(만 12세 미만은 지문 제외)이 등록됩니다. 첫 입국 시 등록 절차로 대기 시간이 길어질 수 있습니다. ETIAS(유럽 사전 여행 허가)는 아직 시행되지 않았고 공식 시행일도 정해지지 않아 지금은 신청할 필요가 없습니다. 시행되면 신청비는 20유로(18세 미만·70세 이상 면제)입니다. 유료 대행 사이트에 주의하시고, 출발 전 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
       }
     ],
     "cities": [
@@ -1674,7 +1682,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "greece",
@@ -1798,6 +1806,10 @@ export const destinations: Destination[] = [
         "description": "섬 여행 시 방충제, 자외선 차단제, 모자가 필수입니다. 그리스의 섬은 햇빛이 강하고 모기가 많을 수 있습니다."
       },
       {
+        "title": "숙박 요금·크루즈 하선 요금",
+        "description": "그리스 숙소는 숙박비와 별도로 1박마다 기후위기 대응 요금(climate resilience fee)을 받으며, 금액은 숙소 등급과 계절에 따라 다릅니다. 크루즈로 섬에 내릴 때도 승객마다 하선 요금이 붙습니다."
+      },
+      {
         "title": "여행자 보험",
         "description": "페리 지연, 의료 보장을 포함한 여행자 보험 가입을 권장합니다. 그리스는 의료비가 비싸므로 보험 가입이 필수입니다."
       },
@@ -1813,7 +1825,7 @@ export const destinations: Destination[] = [
       },
       {
         "title": "EES 출입국 등록",
-        "description": "2026년 4월부터 솅겐 지역 출입국 시스템(EES)이 전면 시행되어, 처음 입국할 때 여권 정보와 얼굴 사진·지문을 등록합니다. 여권 도장 대신 전자 기록이 남으며, 첫 입국 때는 심사가 길어질 수 있으니 여유 있게 이동하시기 바랍니다. 사전 여행허가제(ETIAS)는 아직 시행되지 않았고 공식 시작일도 정해지지 않았습니다. ETIAS 신청을 유료로 대행한다는 사이트에 주의하시고, 출발 전 EU 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
+        "description": "2026년 4월부터 솅겐 지역 출입국 시스템(EES)이 전면 시행되어, 처음 입국할 때 여권 정보와 얼굴 사진·지문을 등록합니다. 여권 도장 대신 전자 기록이 남으며, 첫 입국 때는 심사가 길어질 수 있으니 여유 있게 이동하시기 바랍니다. 사전 여행허가제(ETIAS)는 아직 시행되지 않았고 공식 시작일도 정해지지 않았습니다. 시행되면 신청비는 20유로(18세 미만·70세 이상 면제)입니다. ETIAS 신청을 유료로 대행한다는 사이트에 주의하시고, 출발 전 EU 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
       }
     ],
     "cities": [
@@ -1845,7 +1857,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "austria",
@@ -1984,7 +1996,7 @@ export const destinations: Destination[] = [
       },
       {
         "title": "EES 출입국 등록",
-        "description": "2026년 4월부터 솅겐 지역 출입국 시스템(EES)이 전면 시행되어, 처음 입국할 때 여권 정보와 얼굴 사진·지문을 등록합니다. 여권 도장 대신 전자 기록이 남으며, 첫 입국 때는 심사가 길어질 수 있으니 여유 있게 이동하시기 바랍니다. 사전 여행허가제(ETIAS)는 아직 시행되지 않았고 공식 시작일도 정해지지 않았습니다. ETIAS 신청을 유료로 대행한다는 사이트에 주의하시고, 출발 전 EU 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
+        "description": "2026년 4월부터 솅겐 지역 출입국 시스템(EES)이 전면 시행되어, 처음 입국할 때 여권 정보와 얼굴 사진·지문을 등록합니다. 여권 도장 대신 전자 기록이 남으며, 첫 입국 때는 심사가 길어질 수 있으니 여유 있게 이동하시기 바랍니다. 사전 여행허가제(ETIAS)는 아직 시행되지 않았고 공식 시작일도 정해지지 않았습니다. 시행되면 신청비는 20유로(18세 미만·70세 이상 면제)입니다. ETIAS 신청을 유료로 대행한다는 사이트에 주의하시고, 출발 전 EU 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
       }
     ],
     "cities": [
@@ -2016,7 +2028,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "china",
@@ -2140,6 +2152,14 @@ export const destinations: Destination[] = [
         "description": "고속철(고속열차) 티켓은 출발 15일 전(당일 포함)부터 12306 앱이나 여행 예약 앱에서 여권으로 예매할 수 있습니다. 특히 명절이나 연휴 기간에는 예매가 어려울 수 있으니 미리 예약하시기 바랍니다."
       },
       {
+        "title": "부가세 환급",
+        "description": "같은 날 같은 환급 가맹점에서 200위안 이상 사면 출국할 때 부가세 환급을 받을 수 있고, 일부 가게는 산 자리에서 미리 돌려주는 '즉시 환급'을 합니다."
+      },
+      {
+        "title": "보조배터리 주의",
+        "description": "2025년 6월 28일부터 중국 국내선에는 중국 3C 인증 표시가 없는 보조배터리를 가지고 탈 수 없습니다. 한국에서 산 보조배터리는 대개 3C 표시가 없으니 중국 국내선을 탈 계획이라면 미리 확인하세요."
+      },
+      {
         "title": "여행자 보험",
         "description": "의료, 여행 지연, 비자 연장 비용을 포함한 여행자 보험 가입을 권장합니다. 중국은 의료비가 비싸므로 보험 가입이 필수입니다."
       },
@@ -2152,6 +2172,10 @@ export const destinations: Destination[] = [
       {
         "title": "무비자 입국",
         "description": "한국 일반여권 소지자는 관광·비즈니스·친지 방문·교류·경유 목적으로 최대 30일간 무비자로 중국에 입국할 수 있습니다. 이 조치는 현재 2026년 12월 31일까지 시행되며 연장 여부가 바뀔 수 있으니 출발 전 주한중국대사관 공지에서 확인하세요. 30일을 넘게 머물거나 유학·취업 등 다른 목적이라면 비자를 받아야 합니다."
+      },
+      {
+        "title": "온라인 입국카드",
+        "description": "2025년 11월 20일부터 중국 입국카드를 출발 전에 온라인으로 무료로 작성할 수 있습니다. 중국 국가이민관리국 공식 누리집이나 앱에서 작성하고, 미리 하지 못했다면 공항에서 작성하면 됩니다. 수수료를 받는 가짜 사이트에 주의하세요."
       }
     ],
     "cities": [
@@ -2183,7 +2207,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "canada",
@@ -2349,7 +2373,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "hungary",
@@ -2484,7 +2508,7 @@ export const destinations: Destination[] = [
       },
       {
         "title": "EES 출입국 등록",
-        "description": "2026년 4월부터 솅겐 지역 출입국 시스템(EES)이 전면 시행되어, 처음 입국할 때 여권 정보와 얼굴 사진·지문을 등록합니다. 여권 도장 대신 전자 기록이 남으며, 첫 입국 때는 심사가 길어질 수 있으니 여유 있게 이동하시기 바랍니다. 사전 여행허가제(ETIAS)는 아직 시행되지 않았고 공식 시작일도 정해지지 않았습니다. ETIAS 신청을 유료로 대행한다는 사이트에 주의하시고, 출발 전 EU 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
+        "description": "2026년 4월부터 솅겐 지역 출입국 시스템(EES)이 전면 시행되어, 처음 입국할 때 여권 정보와 얼굴 사진·지문을 등록합니다. 여권 도장 대신 전자 기록이 남으며, 첫 입국 때는 심사가 길어질 수 있으니 여유 있게 이동하시기 바랍니다. 사전 여행허가제(ETIAS)는 아직 시행되지 않았고 공식 시작일도 정해지지 않았습니다. 시행되면 신청비는 20유로(18세 미만·70세 이상 면제)입니다. ETIAS 신청을 유료로 대행한다는 사이트에 주의하시고, 출발 전 EU 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
       }
     ],
     "cities": [
@@ -2508,7 +2532,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "switzerland",
@@ -2646,7 +2670,7 @@ export const destinations: Destination[] = [
       },
       {
         "title": "EES 출입국 등록",
-        "description": "2026년 4월부터 솅겐 지역 출입국 시스템(EES)이 전면 시행되어, 처음 입국할 때 여권 정보와 얼굴 사진·지문을 등록합니다. 여권 도장 대신 전자 기록이 남으며, 첫 입국 때는 심사가 길어질 수 있으니 여유 있게 이동하시기 바랍니다. 사전 여행허가제(ETIAS)는 아직 시행되지 않았고 공식 시작일도 정해지지 않았습니다. ETIAS 신청을 유료로 대행한다는 사이트에 주의하시고, 출발 전 EU 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
+        "description": "2026년 4월부터 솅겐 지역 출입국 시스템(EES)이 전면 시행되어, 처음 입국할 때 여권 정보와 얼굴 사진·지문을 등록합니다. 여권 도장 대신 전자 기록이 남으며, 첫 입국 때는 심사가 길어질 수 있으니 여유 있게 이동하시기 바랍니다. 사전 여행허가제(ETIAS)는 아직 시행되지 않았고 공식 시작일도 정해지지 않았습니다. 시행되면 신청비는 20유로(18세 미만·70세 이상 면제)입니다. ETIAS 신청을 유료로 대행한다는 사이트에 주의하시고, 출발 전 EU 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
       }
     ],
     "cities": [
@@ -2684,7 +2708,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "netherlands",
@@ -2822,7 +2846,7 @@ export const destinations: Destination[] = [
       },
       {
         "title": "EES 출입국 등록",
-        "description": "2026년 4월부터 솅겐 지역 출입국 시 여권 도장 대신 EES(출입국 시스템)에 얼굴 사진과 지문(만 12세 미만은 지문 제외)이 등록됩니다. 첫 입국 시 등록 절차로 대기 시간이 길어질 수 있습니다. ETIAS(유럽 사전 여행 허가)는 아직 시행되지 않았고 공식 시행일도 정해지지 않아 지금은 신청할 필요가 없습니다. 유료 대행 사이트에 주의하시고, 출발 전 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
+        "description": "2026년 4월부터 솅겐 지역 출입국 시 여권 도장 대신 EES(출입국 시스템)에 얼굴 사진과 지문(만 12세 미만은 지문 제외)이 등록됩니다. 첫 입국 시 등록 절차로 대기 시간이 길어질 수 있습니다. ETIAS(유럽 사전 여행 허가)는 아직 시행되지 않았고 공식 시행일도 정해지지 않아 지금은 신청할 필요가 없습니다. 시행되면 신청비는 20유로(18세 미만·70세 이상 면제)입니다. 유료 대행 사이트에 주의하시고, 출발 전 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
       }
     ],
     "cities": [
@@ -2854,7 +2878,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "portugal",
@@ -2957,7 +2981,7 @@ export const destinations: Destination[] = [
     "essentials": [
       {
         "title": "전기 어댑터",
-        "description": "포르투갈는 콘센트 타입 C/F(230V, 50Hz)를 사용합니다. 한국과 같은 모양이라 한국 플러그를 그대로 쓸 수 있으며, 전압도 비슷해 별도의 어댑터나 변압기가 필요 없습니다."
+        "description": "포르투갈은 콘센트 타입 C/F(230V, 50Hz)를 사용합니다. 한국과 같은 모양이라 한국 플러그를 그대로 쓸 수 있으며, 전압도 비슷해 별도의 어댑터나 변압기가 필요 없습니다."
       },
       {
         "title": "교통카드",
@@ -2971,6 +2995,10 @@ export const destinations: Destination[] = [
         "title": "유럽 eSIM",
         "link": "https://link.coupang.com/a/c5Smk3",
         "iframe": "<iframe src=\"https://coupa.ng/ckJrKH\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
+      },
+      {
+        "title": "도시 관광세",
+        "description": "리스본은 1박에 4유로(13세 초과, 최대 7박), 포르투는 1박에 3유로(12세 이하 면제, 최대 7박)의 관광세를 숙소에서 숙박비와 따로 받습니다."
       },
       {
         "title": "여행자 보험",
@@ -2988,7 +3016,7 @@ export const destinations: Destination[] = [
       },
       {
         "title": "EES 출입국 등록",
-        "description": "2026년 4월부터 솅겐 지역 출입국 시스템(EES)이 전면 시행되어, 처음 입국할 때 여권 정보와 얼굴 사진·지문을 등록합니다. 여권 도장 대신 전자 기록이 남으며, 첫 입국 때는 심사가 길어질 수 있으니 여유 있게 이동하시기 바랍니다. 사전 여행허가제(ETIAS)는 아직 시행되지 않았고 공식 시작일도 정해지지 않았습니다. ETIAS 신청을 유료로 대행한다는 사이트에 주의하시고, 출발 전 EU 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
+        "description": "2026년 4월부터 솅겐 지역 출입국 시스템(EES)이 전면 시행되어, 처음 입국할 때 여권 정보와 얼굴 사진·지문을 등록합니다. 여권 도장 대신 전자 기록이 남으며, 첫 입국 때는 심사가 길어질 수 있으니 여유 있게 이동하시기 바랍니다. 사전 여행허가제(ETIAS)는 아직 시행되지 않았고 공식 시작일도 정해지지 않았습니다. 시행되면 신청비는 20유로(18세 미만·70세 이상 면제)입니다. ETIAS 신청을 유료로 대행한다는 사이트에 주의하시고, 출발 전 EU 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
       }
     ],
     "cities": [
@@ -3020,7 +3048,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "philippines",
@@ -3128,7 +3156,7 @@ export const destinations: Destination[] = [
       },
       {
         "title": "교통카드",
-        "description": "마닐라에서는 Beep 카드를 구매하여 지하철, 버스, 지하철을 이용할 수 있습니다. 편의점이나 역에서 구매 및 충전할 수 있습니다."
+        "description": "마닐라에서는 Beep 카드를 구매하여 LRT·MRT 등 도시철도와 일부 버스를 이용할 수 있습니다. 편의점이나 역에서 구매 및 충전할 수 있습니다."
       },
       {
         "title": "인터넷 연결",
@@ -3193,7 +3221,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "vietnam",
@@ -3248,6 +3276,10 @@ export const destinations: Destination[] = [
       {
         "title": "화장실 이용",
         "description": "쇼핑몰, 카페, 식당 화장실은 대부분 무료이며, 일부 관광지와 공원의 공중화장실은 소액을 받습니다. 휴지가 없는 곳도 있으니 휴지를 챙기시는 것이 좋고, 사용한 휴지는 휴지통에 버리는 곳이 많습니다."
+      },
+      {
+        "title": "전자담배 금지",
+        "description": "베트남은 2025년 1월부터 전자담배와 궐련형 전자담배(가열담배)의 판매·수입·보관·운반·사용을 모두 금지했습니다. 2025년 12월 31일부터는 사용만 해도 300만~500만 동의 벌금과 기기 폐기 처분을 받을 수 있으니 가져가지 마시기 바랍니다."
       }
     ],
     "souvenirs": [
@@ -3360,7 +3392,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "australia",
@@ -3523,7 +3555,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "left"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "thailand",
@@ -3693,7 +3725,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "left"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "taiwan",
@@ -3826,7 +3858,7 @@ export const destinations: Destination[] = [
       },
       {
         "title": "온라인 입국카드",
-        "description": "대만은 입국카드를 온라인(Taiwan Arrival Card)으로 미리 작성할 수 있어, 도착 후 종이 카드를 쓰지 않아도 됩니다. 출발 전 대만 이민서 공식 사이트에서 작성하세요."
+        "description": "2025년 10월 1일부터 종이 입국카드가 없어지고 온라인 입국카드(Taiwan Arrival Card) 작성이 필수가 되었습니다. 대만 도착 7일 전부터 대만 이민서 공식 사이트에서 무료로 작성할 수 있으며, 작성하지 않으면 입국 심사를 받을 수 없습니다."
       }
     ],
     "cities": [
@@ -3858,7 +3890,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "hong-kong",
@@ -3974,6 +4006,10 @@ export const destinations: Destination[] = [
         "description": "홍콩은 카드 결제가 일반적이지만, 소액 현금이 필요할 수 있습니다. 편의점 ATM 위치를 확인하거나, 공항에서 환전하는 것이 좋습니다."
       },
       {
+        "title": "전자담배 반입 금지",
+        "description": "홍콩은 전자담배·궐련형 전자담배·허브 담배를 양이나 개인 용도에 상관없이 가지고 들어올 수 없습니다. 2026년 4월 30일부터는 공공장소에서 가지고 있기만 해도 처벌받으니 가져가지 마세요."
+      },
+      {
         "title": "여행자 보험",
         "description": "의료비, 도난, 여행 지연 등을 보장하는 여행자 보험 가입을 권장합니다. 홍콩은 의료비가 비싸므로 보험 가입이 필수입니다."
       },
@@ -4019,7 +4055,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "left"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "singapore",
@@ -4068,7 +4104,7 @@ export const destinations: Destination[] = [
       },
       {
         "title": "전자담배 금지",
-        "description": "싱가포르에서는 전자담배의 소지·사용·반입이 모두 불법이며, 2026년부터 처벌이 크게 강화되었습니다. 외국인은 벌금과 함께 추방·재입국 금지 처분을 받을 수 있고, 마취제 성분이 든 전자담배(일명 K팟)는 마약 범죄로 다뤄집니다. 전자담배는 절대 가져가지 마시기 바랍니다."
+        "description": "싱가포르에서는 전자담배의 소지·사용·반입이 모두 불법입니다. 2025년 9월부터 처벌이 강화되었고 2026년 5월 새 법(TVCA)이 시행되어, 적발되면 전자담배를 압수당하고 최고 1만 싱가포르달러의 벌금을 물 수 있으며 다시 적발된 외국인은 재입국이 금지됩니다. 마취제(에토미데이트)가 든 전자담배(일명 K팟)는 최고 2만 싱가포르달러 벌금이나 10년 이하 징역에 처해지고, 외국인은 추방·재입국 금지 대상입니다. 전자담배는 절대 가져가지 마시기 바랍니다."
       },
       {
         "title": "껌 반입 금지",
@@ -4151,7 +4187,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "left"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "malaysia",
@@ -4316,7 +4352,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "left"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "indonesia",
@@ -4489,7 +4525,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "left"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "russia",
@@ -4659,7 +4695,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "new-zealand",
@@ -4695,7 +4731,7 @@ export const destinations: Destination[] = [
     "manners": [
       {
         "title": "엄격한 검역",
-        "description": "뉴질랜드는 동식물 검역이 매우 엄격합니다. 과일, 꿀, 육류 등 음식과 흙 묻은 등산화·캠핑 장비는 입국 신고서에 반드시 신고하세요. 신고하지 않으면 현장에서 벌금(NZ$400)을 낼 수 있습니다."
+        "description": "뉴질랜드는 동식물 검역이 매우 엄격합니다. 과일, 꿀, 육류 등 음식과 흙 묻은 등산화·캠핑 장비는 입국 신고서(NZ Traveller Declaration, 앱·누리집에서 무료로 출발 24시간 전부터 작성)에 반드시 신고하세요. 신고하지 않으면 현장에서 벌금(NZ$400)을 낼 수 있습니다."
       },
       {
         "title": "마오리 문화 존중",
@@ -4761,7 +4797,7 @@ export const destinations: Destination[] = [
     "essentials": [
       {
         "title": "NZeTA 신청",
-        "description": "무비자로 가더라도 출발 전에 전자여행허가(NZeTA)를 앱이나 이민국 누리집에서 신청하고, 관광세(IVL)를 함께 내야 합니다. 승인까지 며칠 걸릴 수 있으니 미리 신청하세요."
+        "description": "무비자로 가더라도 출발 전에 전자여행허가(NZeTA)를 앱이나 이민국 누리집에서 신청하고, 관광세(IVL) NZ$100을 함께 내야 합니다. NZeTA 수수료는 앱 NZ$17, 누리집 NZ$23입니다. 승인까지 최대 72시간이 걸릴 수 있으니 미리 신청하세요."
       },
       {
         "title": "전기 어댑터",
@@ -4827,7 +4863,7 @@ export const destinations: Destination[] = [
       ],
       "drivingSide": "left"
     },
-    "reviewedAt": "2026-11-19"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "guam",
@@ -4865,7 +4901,8 @@ export const destinations: Destination[] = [
       { "title": "자외선 차단", "description": "햇볕이 매우 강합니다. 선크림, 모자, 선글라스, 래시가드를 준비하세요." },
       { "title": "여행자 보험", "description": "미국령이라 병원비가 매우 비쌉니다. 의료비를 넉넉히 보장하는 여행자 보험을 꼭 들어 두세요." },
       { "title": "여행경보 확인", "description": "출발 전 외교부 해외안전여행 누리집(0404.go.kr)에서 최신 여행경보와 안전 정보를 확인하세요." },
-      { "title": "여행하기 좋은 시기", "description": "건기인 12월~6월이 날씨가 가장 좋습니다. 7월~11월은 우기이자 태풍이 오는 시기라 일정에 여유를 두고 기상 예보를 확인하세요." }
+      { "title": "여행하기 좋은 시기", "description": "건기인 12월~6월이 날씨가 가장 좋습니다. 7월~11월은 우기이자 태풍이 오는 시기라 일정에 여유를 두고 기상 예보를 확인하세요." },
+      { "title": "전자세관신고서", "description": "괌에 도착하는 모든 승객(가족은 대표 1명)은 괌 전자세관신고서(Guam EDF)를 영어로 작성해야 합니다. 도착 72시간 전부터 온라인으로 작성할 수 있습니다." }
     ],
     "visa": [
       { "title": "비자 없이 45일", "description": "한국인은 괌·북마리아나 제도 비자면제 프로그램으로 관광 목적이면 비자 없이 최대 45일까지 머물 수 있습니다. 2024년 11월부터는 이 제도로 입국하려면 출발 전에 공식 사이트(g-cnmi-eta.cbp.dhs.gov)에서 전자여행허가(G-CNMI ETA)를 받아야 합니다. 수수료는 없고, 출발 일주일쯤 전에 신청해 두면 안전합니다. 유료 대행 사이트에 주의하세요. 유효한 미국 ESTA가 있으면 ESTA로 입국해도 됩니다(최대 90일). 45일보다 오래 머물거나 미국 본토를 함께 들르면 ESTA나 비자가 필요합니다. 여권은 체류 기간 이상 유효해야 하고 돌아가는 항공권이 있어야 합니다. 입국 조건은 바뀔 수 있으니 출발 전 항공사와 주한미국대사관 안내를 확인하세요." }
@@ -4886,7 +4923,7 @@ export const destinations: Destination[] = [
       "languagesKo": ["영어", "차모로어"],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-24"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "mongolia",
@@ -4945,7 +4982,7 @@ export const destinations: Destination[] = [
       "languagesKo": ["몽골어"],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-24"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "czech-republic",
@@ -4981,12 +5018,12 @@ export const destinations: Destination[] = [
       { "title": "전기 어댑터", "description": "체코는 E 타입 콘센트(230V, 50Hz)를 씁니다. 대부분의 한국 플러그가 들어가지만 접지 핀 모양 때문에 안 맞는 경우가 있어 멀티 어댑터를 챙기면 안심입니다." },
       { "title": "대중교통 앱", "description": "프라하 대중교통 표는 공식 앱(PID Lítačka)으로 살 수 있어 편리합니다. 24시간·72시간 표가 있어 여행 일정에 맞춰 고르세요." },
       { "title": "편한 신발", "description": "구시가와 성 주변은 돌길과 오르막이 많습니다. 쿠션 좋은 운동화를 신으세요." },
-      { "title": "여행자 보험", "description": "쉥겐 지역 여행에는 의료비를 보장하는 여행자 보험을 권합니다." },
+      { "title": "여행자 보험", "description": "솅겐 지역 여행에는 의료비를 보장하는 여행자 보험을 권합니다." },
       { "title": "여행경보 확인", "description": "출발 전 외교부 해외안전여행 누리집(0404.go.kr)에서 최신 여행경보와 안전 정보를 확인하세요." },
       { "title": "여행하기 좋은 시기", "description": "5월~9월이 날씨가 좋고 해가 깁니다. 12월에는 크리스마스 마켓이 열려 겨울 여행으로도 인기가 많습니다." }
     ],
     "visa": [
-      { "title": "무비자 입국 (쉥겐 90일)", "description": "한국인은 관광 목적으로 쉥겐 지역 전체에서 180일 중 최대 90일까지 비자 없이 머물 수 있습니다. 여권은 쉥겐 지역을 떠나는 날로부터 3개월 이상 남아 있어야 하고 발급된 지 10년이 지나지 않아야 합니다. 유럽 출입국 시스템(EES)으로 입국 때 지문과 얼굴 사진을 등록할 수 있고, 사전 여행 허가(ETIAS)는 시행 전이므로 출발 전 시행 여부를 확인하세요." }
+      { "title": "무비자 입국 (솅겐 90일)", "description": "한국인은 관광 목적으로 솅겐 지역 전체에서 180일 중 최대 90일까지 비자 없이 머물 수 있습니다. 여권은 솅겐 지역을 떠나는 날로부터 3개월 이상 남아 있어야 하고 발급된 지 10년이 지나지 않아야 합니다. 입국 때 유럽 출입국 시스템(EES)에 지문과 얼굴 사진을 등록합니다. 사전 여행 허가(ETIAS)는 시행 전이며(시행되면 신청비 20유로, 18세 미만·70세 이상 면제) 출발 전 공식 사이트(travel-europe.europa.eu)에서 시행 여부를 확인하세요." }
     ],
     "cities": [
       { "name": "Prague", "nameKo": "프라하" },
@@ -5005,7 +5042,7 @@ export const destinations: Destination[] = [
       "languagesKo": ["체코어"],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-24"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "united-arab-emirates",
@@ -5042,7 +5079,7 @@ export const destinations: Destination[] = [
       { "title": "교통카드", "description": "두바이 지하철·버스는 놀(Nol) 카드로 탑니다. 지하철에는 여성·어린이 전용 칸과 프리미엄 칸이 있어 일반석 표로 타면 벌금을 낼 수 있습니다." },
       { "title": "더위 대비", "description": "여름(6월~9월)에는 낮 기온이 40도를 훌쩍 넘습니다. 야외 일정은 아침이나 해 질 녘에 잡고 물을 자주 마시세요. 실내는 냉방이 강해 얇은 겉옷이 필요합니다." },
       { "title": "여행자 보험", "description": "의료비가 비싼 편이라 의료비를 넉넉히 보장하는 여행자 보험을 권합니다." },
-      { "title": "여행경보 확인", "description": "중동 정세에 따라 안전 상황이 바뀔 수 있습니다. 출발 전 외교부 해외안전여행 누리집(0404.go.kr)에서 최신 여행경보와 안전 정보를 확인하세요." },
+      { "title": "여행경보 확인", "description": "외교부는 2026년 3월 8일 아랍에미리트 전 지역에 여행경보 3단계(출국권고)를 발령했습니다. 여행 예정이라면 취소하거나 미루도록 권고하는 단계입니다. 경보 단계는 수시로 바뀌니 출발 전 외교부 해외안전여행 누리집(0404.go.kr)에서 최신 단계를 꼭 확인하세요." },
       { "title": "여행하기 좋은 시기", "description": "11월~3월이 덥지 않아 여행하기 가장 좋습니다. 주말은 토·일요일이고, 금요일 낮에는 예배 시간 때문에 문을 늦게 여는 곳이 있습니다." }
     ],
     "visa": [
@@ -5064,7 +5101,7 @@ export const destinations: Destination[] = [
       "languagesKo": ["아랍어", "영어"],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-24"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "laos",
@@ -5105,7 +5142,8 @@ export const destinations: Destination[] = [
       { "title": "여행하기 좋은 시기", "description": "건기인 11월~2월이 선선하고 비가 적어 가장 여행하기 좋습니다. 3월~5월은 매우 덥고, 6월~10월은 우기입니다." }
     ],
     "visa": [
-      { "title": "무비자 입국", "description": "한국인은 관광 목적으로 최대 30일간 비자 없이 입국할 수 있습니다. 여권은 입국일 기준 6개월 이상 남아 있어야 합니다. 30일보다 오래 머물려면 비자가 필요하니 출발 전 주한 라오스 대사관이나 항공사 안내를 확인하세요." }
+      { "title": "무비자 입국", "description": "한국인은 관광 목적으로 최대 30일간 비자 없이 입국할 수 있습니다. 여권은 입국일 기준 6개월 이상 남아 있어야 합니다. 30일보다 오래 머물려면 비자가 필요하니 출발 전 주한 라오스 대사관이나 항공사 안내를 확인하세요." },
+      { "title": "입국 심사 강화", "description": "2026년 4월부터 라오스는 모든 국경 검문소에서 외국인 입국 심사를 강화했습니다. 무비자 관광객도 숙소 예약 확인서, 여행 일정표, 왕복(또는 라오스 출국) 항공권을 준비해야 하며, 소명이 부족하면 입국이나 출발 공항에서의 탑승권 발급이 거부될 수 있습니다. 카드를 받지 않는 곳이 많으니 현금을 넉넉히 준비하고, 출발 전 주라오스 대한민국 대사관 공지를 확인하세요." }
     ],
     "cities": [
       { "name": "Luang Prabang", "nameKo": "루앙프라방" },
@@ -5124,7 +5162,7 @@ export const destinations: Destination[] = [
       "languagesKo": ["라오어"],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-24"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "macau",
@@ -5162,10 +5200,11 @@ export const destinations: Destination[] = [
       { "title": "홍콩에서 이동", "description": "홍콩에서 페리로 약 1시간, 강주아오 대교 셔틀버스로 약 1시간 걸립니다. 국경을 넘는 것이라 여권이 필요합니다." },
       { "title": "여행자 보험", "description": "의료비, 도난, 항공 지연을 보장하는 여행자 보험을 권합니다." },
       { "title": "여행경보 확인", "description": "출발 전 외교부 해외안전여행 누리집(0404.go.kr)에서 최신 여행경보와 안전 정보를 확인하세요." },
-      { "title": "여행하기 좋은 시기", "description": "10월~12월이 선선하고 맑아 가장 좋습니다. 6월~9월은 덥고 습하며 태풍이 오는 시기라 기상 예보를 확인하세요." }
+      { "title": "여행하기 좋은 시기", "description": "10월~12월이 선선하고 맑아 가장 좋습니다. 6월~9월은 덥고 습하며 태풍이 오는 시기라 기상 예보를 확인하세요." },
+      { "title": "전자담배 반입 금지", "description": "마카오는 전자담배를 가지고 들어오거나 나갈 수 없으며, 어기면 4,000파타카의 벌금을 냅니다. 2027년 1월 1일부터는 이 벌금이 10,000파타카로 오르고, 2027년 7월 1일부터는 숙소 밖에서 전자담배를 가지고 있거나 피우기만 해도 1,500파타카의 벌금을 냅니다." }
     ],
     "visa": [
-      { "title": "무비자 입국", "description": "한국인은 관광 목적으로 최대 90일간 비자 없이 입국할 수 있습니다. 여권은 체류 기간 이상 남아 있어야 하며, 홍콩·중국 본토는 따로 입국 심사를 받습니다. 입국 조건은 바뀔 수 있으니 출발 전 외교부 해외안전여행 누리집에서 확인하세요." }
+      { "title": "무비자 입국", "description": "한국인은 관광 목적으로 최대 90일간 비자 없이 입국할 수 있습니다. 여권은 체류 예정 기간에 더해 90일 이상 남아 있어야 하며, 홍콩·중국 본토는 따로 입국 심사를 받습니다. 입국 조건은 바뀔 수 있으니 출발 전 외교부 해외안전여행 누리집에서 확인하세요." }
     ],
     "cities": [
       { "name": "Macau", "nameKo": "마카오" },
@@ -5183,7 +5222,7 @@ export const destinations: Destination[] = [
       "languagesKo": ["중국어(광둥어)", "포르투갈어"],
       "drivingSide": "left"
     },
-    "reviewedAt": "2026-11-25"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "saipan",
@@ -5242,7 +5281,7 @@ export const destinations: Destination[] = [
       "languagesKo": ["영어", "차모로어", "캐롤리니안어"],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-25"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "croatia",
@@ -5283,7 +5322,7 @@ export const destinations: Destination[] = [
       { "title": "여행하기 좋은 시기", "description": "5월~6월, 9월~10월이 덥지 않고 덜 붐벼 가장 좋습니다. 7~8월은 해수욕하기 좋지만 관광객이 많고 숙소가 비쌉니다. 겨울에는 해안 도시의 가게와 페리가 많이 쉽니다." }
     ],
     "visa": [
-      { "title": "무비자 입국 (솅겐 90일)", "description": "크로아티아는 2023년부터 솅겐 지역입니다. 한국인은 관광 목적으로 솅겐 지역 전체에서 180일 중 최대 90일까지 비자 없이 머물 수 있으며, 다른 솅겐 국가에서 머문 날도 함께 셉니다. 여권은 솅겐 지역을 떠나는 날로부터 3개월 이상 남아 있어야 하고 발급된 지 10년이 지나지 않아야 합니다. 입국 때 유럽 출입국 시스템(EES)에 지문과 얼굴 사진을 등록합니다. 사전 여행 허가(ETIAS)는 시행 전이므로 출발 전 공식 사이트(travel-europe.europa.eu)에서 시행 여부를 확인하세요." }
+      { "title": "무비자 입국 (솅겐 90일)", "description": "크로아티아는 2023년부터 솅겐 지역입니다. 한국인은 관광 목적으로 솅겐 지역 전체에서 180일 중 최대 90일까지 비자 없이 머물 수 있으며, 다른 솅겐 국가에서 머문 날도 함께 셉니다. 여권은 솅겐 지역을 떠나는 날로부터 3개월 이상 남아 있어야 하고 발급된 지 10년이 지나지 않아야 합니다. 입국 때 유럽 출입국 시스템(EES)에 지문과 얼굴 사진을 등록합니다. 사전 여행 허가(ETIAS)는 시행 전이며(시행되면 신청비 20유로, 18세 미만·70세 이상 면제) 출발 전 공식 사이트(travel-europe.europa.eu)에서 시행 여부를 확인하세요." }
     ],
     "cities": [
       { "name": "Zagreb", "nameKo": "자그레브" },
@@ -5302,7 +5341,7 @@ export const destinations: Destination[] = [
       "languagesKo": ["크로아티아어"],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-25"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "uzbekistan",
@@ -5362,7 +5401,7 @@ export const destinations: Destination[] = [
       "languagesKo": ["우즈베크어", "러시아어"],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-25"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "iceland",
@@ -5397,14 +5436,14 @@ export const destinations: Destination[] = [
     ],
     "essentials": [
       { "title": "전기 어댑터", "description": "아이슬란드는 C·F 타입 콘센트(230V, 50Hz)를 써서 한국 플러그를 그대로 쓸 수 있습니다." },
-      { "title": "렌터카와 도로 정보", "description": "대부분 렌터카로 다닙니다. 이름이 F로 시작하는 산악 도로는 사륜구동 차만 다닐 수 있고 여름에만 열립니다. 출발 전 도로 상황(umferdin.is)과 날씨(vedur.is)를 확인하세요." },
+      { "title": "렌터카와 도로 정보", "description": "대부분 렌터카로 다닙니다. 이름이 F로 시작하는 산악 도로는 사륜구동 차만 다닐 수 있고 여름에만 열립니다. 출발 전 도로 상황(umferdin.is)과 날씨(vedur.is)를 확인하세요. 2026년부터 모든 차량에 주행거리 요금(3.5톤 이하 차량 km당 6.95크로나)이 붙으니, 렌터카 요금에 포함되는지 계약할 때 확인하세요." },
       { "title": "방수·방풍 옷", "description": "여름에도 바람이 세고 비가 자주 와서 춥습니다. 방수 겉옷, 얇은 패딩, 모자와 장갑을 챙기고, 폭포 근처에서는 물보라에 젖으니 방수 신발이 좋습니다." },
       { "title": "여행자 보험", "description": "솅겐 지역 여행에는 의료비를 보장하는 여행자 보험을 권합니다. 렌터카는 자갈·모래 피해를 보장하는 보험도 함께 살펴보세요." },
       { "title": "여행경보 확인", "description": "출발 전 외교부 해외안전여행 누리집(0404.go.kr)에서 최신 여행경보와 안전 정보를 확인하세요. 현지 안전 정보와 화산 활동 소식은 safetravel.is에서 볼 수 있습니다." },
       { "title": "여행하기 좋은 시기", "description": "6월~8월은 해가 거의 지지 않아 하루를 길게 쓸 수 있고 산악 도로도 열립니다. 오로라는 밤이 긴 9월~3월에 맑은 날 볼 수 있지만, 겨울에는 눈보라로 도로가 자주 막히니 일정을 넉넉히 잡으세요." }
     ],
     "visa": [
-      { "title": "무비자 입국 (솅겐 90일)", "description": "아이슬란드는 EU 회원국은 아니지만 솅겐 지역입니다. 한국인은 관광 목적으로 솅겐 지역 전체에서 180일 중 최대 90일까지 비자 없이 머물 수 있으며, 다른 솅겐 국가에서 머문 날도 함께 셉니다. 여권은 솅겐 지역을 떠나는 날로부터 3개월 이상 남아 있어야 하고 발급된 지 10년이 지나지 않아야 합니다. 입국 때 유럽 출입국 시스템(EES)에 지문과 얼굴 사진을 등록합니다. 사전 여행 허가(ETIAS)는 시행 전이므로 출발 전 공식 사이트(travel-europe.europa.eu)에서 시행 여부를 확인하세요." }
+      { "title": "무비자 입국 (솅겐 90일)", "description": "아이슬란드는 EU 회원국은 아니지만 솅겐 지역입니다. 한국인은 관광 목적으로 솅겐 지역 전체에서 180일 중 최대 90일까지 비자 없이 머물 수 있으며, 다른 솅겐 국가에서 머문 날도 함께 셉니다. 여권은 솅겐 지역을 떠나는 날로부터 3개월 이상 남아 있어야 하고 발급된 지 10년이 지나지 않아야 합니다. 입국 때 유럽 출입국 시스템(EES)에 지문과 얼굴 사진을 등록합니다. 사전 여행 허가(ETIAS)는 시행 전이며(시행되면 신청비 20유로, 18세 미만·70세 이상 면제) 출발 전 공식 사이트(travel-europe.europa.eu)에서 시행 여부를 확인하세요." }
     ],
     "cities": [
       { "name": "Reykjavik", "nameKo": "레이캬비크" },
@@ -5423,7 +5462,7 @@ export const destinations: Destination[] = [
       "languagesKo": ["아이슬란드어"],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-27"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "belgium",
@@ -5466,7 +5505,7 @@ export const destinations: Destination[] = [
       { "title": "여행하기 좋은 시기", "description": "5월~9월이 낮이 길고 걷기 좋습니다. 12월에는 브뤼셀과 브뤼헤에 크리스마스 마켓이 열립니다. 겨울은 해가 짧고 흐린 날이 많습니다." }
     ],
     "visa": [
-      { "title": "무비자 입국 (솅겐 90일)", "description": "한국인은 관광 목적으로 솅겐 지역 전체에서 180일 중 최대 90일까지 비자 없이 머물 수 있으며, 다른 솅겐 국가에서 머문 날도 함께 셉니다. 여권은 솅겐 지역을 떠나는 날로부터 3개월 이상 남아 있어야 하고 발급된 지 10년이 지나지 않아야 합니다. 입국 때 유럽 출입국 시스템(EES)에 지문과 얼굴 사진을 등록합니다. 사전 여행 허가(ETIAS)는 시행 전이므로 출발 전 공식 사이트(travel-europe.europa.eu)에서 시행 여부를 확인하세요." }
+      { "title": "무비자 입국 (솅겐 90일)", "description": "한국인은 관광 목적으로 솅겐 지역 전체에서 180일 중 최대 90일까지 비자 없이 머물 수 있으며, 다른 솅겐 국가에서 머문 날도 함께 셉니다. 여권은 솅겐 지역을 떠나는 날로부터 3개월 이상 남아 있어야 하고 발급된 지 10년이 지나지 않아야 합니다. 입국 때 유럽 출입국 시스템(EES)에 지문과 얼굴 사진을 등록합니다. 사전 여행 허가(ETIAS)는 시행 전이며(시행되면 신청비 20유로, 18세 미만·70세 이상 면제) 출발 전 공식 사이트(travel-europe.europa.eu)에서 시행 여부를 확인하세요." }
     ],
     "cities": [
       { "name": "Brussels", "nameKo": "브뤼셀" },
@@ -5485,7 +5524,7 @@ export const destinations: Destination[] = [
       "languagesKo": ["네덜란드어", "프랑스어", "독일어"],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-27"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "finland",
@@ -5526,7 +5565,7 @@ export const destinations: Destination[] = [
       { "title": "여행하기 좋은 시기", "description": "6월~8월은 해가 거의 지지 않아 헬싱키와 호수 지방을 다니기 좋습니다. 라플란드의 눈과 오로라는 12월~3월이 좋고, 오로라는 9월부터 볼 수 있습니다." }
     ],
     "visa": [
-      { "title": "무비자 입국 (솅겐 90일)", "description": "한국인은 관광 목적으로 솅겐 지역 전체에서 180일 중 최대 90일까지 비자 없이 머물 수 있으며, 다른 솅겐 국가에서 머문 날도 함께 셉니다. 여권은 솅겐 지역을 떠나는 날로부터 3개월 이상 남아 있어야 하고 발급된 지 10년이 지나지 않아야 합니다. 입국 때 유럽 출입국 시스템(EES)에 지문과 얼굴 사진을 등록합니다. 사전 여행 허가(ETIAS)는 시행 전이므로 출발 전 공식 사이트(travel-europe.europa.eu)에서 시행 여부를 확인하세요." }
+      { "title": "무비자 입국 (솅겐 90일)", "description": "한국인은 관광 목적으로 솅겐 지역 전체에서 180일 중 최대 90일까지 비자 없이 머물 수 있으며, 다른 솅겐 국가에서 머문 날도 함께 셉니다. 여권은 솅겐 지역을 떠나는 날로부터 3개월 이상 남아 있어야 하고 발급된 지 10년이 지나지 않아야 합니다. 입국 때 유럽 출입국 시스템(EES)에 지문과 얼굴 사진을 등록합니다. 사전 여행 허가(ETIAS)는 시행 전이며(시행되면 신청비 20유로, 18세 미만·70세 이상 면제) 출발 전 공식 사이트(travel-europe.europa.eu)에서 시행 여부를 확인하세요." }
     ],
     "cities": [
       { "name": "Helsinki", "nameKo": "헬싱키" },
@@ -5545,7 +5584,7 @@ export const destinations: Destination[] = [
       "languagesKo": ["핀란드어", "스웨덴어"],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-27"
+    "reviewedAt": "2026-11-30"
   },
   {
     "slug": "slovenia",
@@ -5586,7 +5625,7 @@ export const destinations: Destination[] = [
       { "title": "여행하기 좋은 시기", "description": "5월~6월, 9월이 날씨가 좋고 덜 붐빕니다. 7~8월은 블레드 호수와 해안 마을에 사람이 많습니다. 12월에는 류블랴나에 크리스마스 장식과 장터가 열립니다." }
     ],
     "visa": [
-      { "title": "무비자 입국 (솅겐 90일)", "description": "한국인은 관광 목적으로 솅겐 지역 전체에서 180일 중 최대 90일까지 비자 없이 머물 수 있으며, 다른 솅겐 국가에서 머문 날도 함께 셉니다. 여권은 솅겐 지역을 떠나는 날로부터 3개월 이상 남아 있어야 하고 발급된 지 10년이 지나지 않아야 합니다. 입국 때 유럽 출입국 시스템(EES)에 지문과 얼굴 사진을 등록합니다. 사전 여행 허가(ETIAS)는 시행 전이므로 출발 전 공식 사이트(travel-europe.europa.eu)에서 시행 여부를 확인하세요." }
+      { "title": "무비자 입국 (솅겐 90일)", "description": "한국인은 관광 목적으로 솅겐 지역 전체에서 180일 중 최대 90일까지 비자 없이 머물 수 있으며, 다른 솅겐 국가에서 머문 날도 함께 셉니다. 여권은 솅겐 지역을 떠나는 날로부터 3개월 이상 남아 있어야 하고 발급된 지 10년이 지나지 않아야 합니다. 입국 때 유럽 출입국 시스템(EES)에 지문과 얼굴 사진을 등록합니다. 사전 여행 허가(ETIAS)는 시행 전이며(시행되면 신청비 20유로, 18세 미만·70세 이상 면제) 출발 전 공식 사이트(travel-europe.europa.eu)에서 시행 여부를 확인하세요." }
     ],
     "cities": [
       { "name": "Ljubljana", "nameKo": "류블랴나" },
@@ -5605,7 +5644,7 @@ export const destinations: Destination[] = [
       "languagesKo": ["슬로베니아어"],
       "drivingSide": "right"
     },
-    "reviewedAt": "2026-11-27"
+    "reviewedAt": "2026-11-30"
   }
 ];
 

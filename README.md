@@ -232,7 +232,7 @@ triphelper/
         │   ├── layout/          # 상단 바, 계정 메뉴, 푸터
         │   ├── providers/       # 앱 전역 상태 (useSyncExternalStore)
         │   └── ui/              # 선 아이콘, 기본 프로필 그림
-        ├── data/                # 42개국 정보, 회화, 관광지 (TypeScript 데이터)
+        ├── data/                # 42개국 정보(나라마다 countries/<slug>.ts), 회화, 관광지 (TypeScript 데이터)
         ├── lib/                 # 환율·날씨·장소 검색·지도 링크·일정 모델·저장·동기화·되돌리기·기록·동선 정리·Supabase
         └── types/               # 데이터 타입
 ```

@@ -42,3 +42,8 @@ next-env.d.ts
 
 # 빌드 전에 node_modules에서 복사되는 지도 worker (라이브러리 버전과 맞추기 위해 커밋하지 않음)
 /public/maplibre-gl-worker.mjs
+
+# Playwright 결과 (실패 화면·기록)
+/e2e/.results/
+/playwright-report/
+/test-results/

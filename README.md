@@ -266,7 +266,8 @@ cd web
 npm test           # 단위 테스트 (Vitest: 일정 합치기·되돌리기·기록 비교·지도 링크 읽기·게시글 만들기·날짜 계산 등)
 npx tsc --noEmit   # 타입 검사
 npm run lint
-npm run check:countries   # 나라 데이터 검사 (빈 칸 · 확인일 1년 경과 등, 빌드 전에도 자동 실행)
+npm run check:countries   # 나라 데이터 검사 (빈 칸 · 출처 형식 · 확인일 1년 경과 등, 빌드 전에도 자동 실행)
+npx playwright test       # 화면 흐름 스모크 테스트 (개발 서버 필요: 검색 → 나라 페이지, 플래너 장소 추가·되돌리기·메모·정리 미리보기 등)
 ```
 
 ### 빌드 · 배포

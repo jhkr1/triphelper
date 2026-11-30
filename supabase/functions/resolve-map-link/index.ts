@@ -14,12 +14,17 @@ const ALLOWED_ORIGINS = ["https://jhkr1.github.io", "http://localhost:3000"];
 const isShortLink = (u: URL) =>
   u.protocol === "https:" && (u.hostname === "maps.app.goo.gl" || (u.hostname === "goo.gl" && u.pathname.startsWith("/maps/")));
 
+/**
+ * 구글 도메인: google.com · google.<나라> · google.co.<나라> · google.com.<나라> (예: google.co.kr, google.com.au)
+ * 예전 검사(google.[a-z.]{2,6})는 google.ab.cd 처럼 구글이 아닌 주소도 통과시켰다
+ */
+const GOOGLE_HOST = /^(www\.|maps\.|consent\.)?google\.(com|[a-z]{2}|co\.[a-z]{2}|com\.[a-z]{2})$/;
+
 /** 따라가도 되는 넘김: 구글 주소만 */
-const isGoogle = (u: URL) =>
-  u.protocol === "https:" && (isShortLink(u) || /^(www\.|maps\.|consent\.)?google\.[a-z.]{2,6}$/.test(u.hostname));
+const isGoogle = (u: URL) => u.protocol === "https:" && (isShortLink(u) || GOOGLE_HOST.test(u.hostname));
 
 /** 구글 지도 주소에 닿았는지 (여기서 멈추고 돌려준다) */
-const isMapPage = (u: URL) => /(^|\.)google\.[a-z.]+$/.test(u.hostname) && u.hostname !== "consent.google.com" &&
+const isMapPage = (u: URL) => u.protocol === "https:" && GOOGLE_HOST.test(u.hostname) && u.hostname !== "consent.google.com" &&
   (u.pathname.startsWith("/maps") || u.hostname.startsWith("maps."));
 
 function cors(req: Request): Record<string, string> {

@@ -6,6 +6,7 @@ import type { Trip } from "@/types/trip";
  * 보기 전용 링크: 저장된 원본 일정에 공유 코드를 붙여, 받은 사람이 로그인 없이 지금의 일정을 본다.
  * 사본이 아니라서 주인이 고치면 링크로 보는 내용도 바뀐다. 주인만 만들고 끄거나 새 코드로 바꾼다.
  * 권한은 DB가 막는다 (supabase/migrations/20261120070000_trip_view_links.sql)
+ * 장소·숙소 메모는 주인이 켤 때만 보인다 (20261130000000_view_link_memo.sql)
  * DB에 저장되지 않은 일정은 예전처럼 일정 전체를 주소에 담는 링크(#z=)를 쓴다.
  */
 
@@ -36,6 +37,19 @@ export async function makeViewLink(tripId: string, renew = false): Promise<strin
   const { data, error } = await (await db()).rpc("trip_view_link", { t: tripId, renew });
   if (error) throw new Error(message(error, "링크를 만들지 못했어요. 잠시 뒤 다시 시도해 주세요."));
   return data as string;
+}
+
+/** 보기 링크로 장소·숙소 메모도 보여 주는지 (기본 꺼짐: 숙소 메모에 예약번호 등을 적는 경우가 있어서) */
+export async function getViewLinkMemo(tripId: string): Promise<boolean> {
+  const { data, error } = await (await db()).from("trip_view_links").select("show_memo").eq("trip_id", tripId).maybeSingle();
+  if (error) throw error;
+  return Boolean(data?.show_memo);
+}
+
+/** 메모 보여 주기 켜고 끄기. 주인만 (메모를 빼는 일은 DB의 get_shared_trip이 한다) */
+export async function setViewLinkMemo(tripId: string, show: boolean) {
+  const { error } = await (await db()).rpc("set_view_link_memo", { t: tripId, show });
+  if (error) throw new Error(message(error, "바꾸지 못했어요. 잠시 뒤 다시 시도해 주세요."));
 }
 
 /** 보기 링크 끄기. 주인만 */

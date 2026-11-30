@@ -477,6 +477,8 @@
 .planner .collab__invites,.planner .collab__people{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
 .planner .collab__invites li{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:8px 10px;border-radius:10px;background:var(--soft);font-size:.85rem}
 .planner .collab__invites li>span{margin-right:auto}
+.planner .collab__memo{display:flex;align-items:center;gap:6px;cursor:pointer}
+.planner .collab__memo small{color:var(--mute)}
 .planner .collab__people li{display:flex;align-items:center;gap:10px;padding:6px 0}
 .planner .collab__name{display:flex;align-items:center;gap:6px;margin-right:auto;min-width:0}
 .planner .collab__name small{font-size:.7rem;color:var(--mute);border:1px solid var(--line);border-radius:99px;padding:1px 6px}

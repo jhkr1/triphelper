@@ -9,7 +9,7 @@ import {
 } from "@/lib/trip-collab";
 import { friendlyError } from "@/lib/errors";
 import { markShared } from "@/lib/trip-sync";
-import { makeViewLink, removeViewLink, viewUrl } from "@/lib/trip-link";
+import { getViewLinkMemo, makeViewLink, removeViewLink, setViewLinkMemo, viewUrl } from "@/lib/trip-link";
 import type { Trip } from "@/types/trip";
 
 interface Props {
@@ -39,6 +39,15 @@ export function CollabDialog({ trip, meId, onClose, onLeft, toast, viewCode, onV
   const [err, setErr] = useState("");
   const [confirmLeave, setConfirmLeave] = useState(false);
   const boxRef = useRef<HTMLDivElement>(null);
+  // 보기 링크로 메모도 보여 주는지 (켜진 링크가 있을 때만 읽는다. undefined = 아직 모름)
+  const [viewMemo, setViewMemo] = useState<{ code: string; show: boolean } | null>(null);
+  const memoShown = viewCode && viewMemo?.code === viewCode ? viewMemo.show : undefined;
+  useEffect(() => {
+    if (!owner || !viewCode) return;
+    let alive = true;
+    getViewLinkMemo(tripId).then((show) => { if (alive) setViewMemo({ code: viewCode, show }); }, () => {});
+    return () => { alive = false; };
+  }, [owner, tripId, viewCode]);
 
   const refresh = useCallback(async () => {
     try {
@@ -127,7 +136,7 @@ export function CollabDialog({ trip, meId, onClose, onLeft, toast, viewCode, onV
         {owner && (
           <section className="collab__invite" aria-labelledby="collab-view">
             <h3 id="collab-view">보기 링크</h3>
-            <p className="pub__msg">링크를 받은 사람은 로그인하지 않아도 지금의 일정을 볼 수 있어요. 일정을 고치면 바로 반영되고, 준비물과 여행지 바구니는 보이지 않아요.</p>
+            <p className="pub__msg">링크를 받은 사람은 로그인하지 않아도 지금의 일정을 볼 수 있어요. 일정을 고치면 바로 반영되고, 준비물과 여행지 바구니는 보이지 않아요. 장소·숙소 메모는 켤 때만 보여요.</p>
             {viewCode === undefined ? (
               <p className="pub__msg">불러오는 중…</p>
             ) : viewCode ? (
@@ -142,6 +151,24 @@ export function CollabDialog({ trip, meId, onClose, onLeft, toast, viewCode, onV
                     onClick={() => run(async () => { await removeViewLink(tripId); onViewCode(null); toast("보기 링크를 껐어요 · 이제 링크로 열 수 없어요"); })}>
                     끄기
                   </button>
+                </li>
+                <li>
+                  <label className="collab__memo">
+                    <input
+                      type="checkbox"
+                      checked={Boolean(memoShown)}
+                      disabled={busy || memoShown === undefined}
+                      onChange={(e) => {
+                        const show = e.target.checked;
+                        run(async () => {
+                          await setViewLinkMemo(tripId, show);
+                          setViewMemo({ code: viewCode, show });
+                          toast(show ? "보기 링크에 메모도 보여요" : "보기 링크에서 메모를 숨겼어요");
+                        });
+                      }}
+                    />
+                    장소·숙소 메모도 보여 주기 <small>(숙소 메모의 예약번호 등도 보여요)</small>
+                  </label>
                 </li>
               </ul>
             ) : (

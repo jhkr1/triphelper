@@ -10,8 +10,7 @@ const MAX_LINES = 400;
  * 파일을 나눠 줄이면 여기서 지우거나 숫자를 낮춘다 (늘리지 않는다).
  */
 const OVERSIZED = {
-  "src/components/trip/Itinerary.tsx": 904,
-  "src/components/trip/TripPlanner.tsx": 651,
+  // (지금은 없음. 2026-12: TripPlanner 651→379, Itinerary 904→381로 나눔)
 };
 
 const eslintConfig = defineConfig([

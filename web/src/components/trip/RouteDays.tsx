@@ -3,7 +3,8 @@
 import { Fragment } from "react";
 import { Icon } from "@/components/ui/Icon";
 import { dayColor } from "@/components/trip/TripMap";
-import { Leg, PlacePhoto } from "@/components/trip/Itinerary";
+import { Leg } from "@/components/trip/Leg";
+import { PlacePhoto } from "@/components/trip/PlacePhoto";
 import { dayLabel, sameStay } from "@/lib/trip-model";
 import type { Place, TripDay } from "@/types/trip";
 

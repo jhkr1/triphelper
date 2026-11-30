@@ -88,15 +88,19 @@ function PlannerMain({ countries }: { countries: PlannerCountry[] }) {
       const invite = new URLSearchParams(window.location.search).get("invite");
       if (invite && auth.status === "in") {
         history.replaceState(null, "", window.location.pathname);
+        let id: string | null = null;
         try {
-          const id = await acceptInvite(invite);
+          id = await acceptInvite(invite);
           await flushSave();
           const t = await loadTrip(id, auth.me.id, countries);
           if (cancelled) return;
           tripStore.set(t);
           setNotice(`${tripName(t, countryOf(t.country)?.name ?? "")}에 함께하게 됐어요`);
         } catch (e) {
-          setNotice(e instanceof Error ? e.message : "초대 링크를 열지 못했어요");
+          if (cancelled) return;
+          // 초대 받기는 한국어 문구로 실패한다. 받은 뒤 일정 열기(loadTrip)는 DB 오류 원문(영어)이라 대신 안내한다
+          setNotice(id ? "함께하게 됐지만 일정을 열지 못했어요. [내 여행]에서 다시 열어 주세요."
+            : e instanceof Error ? e.message : "초대 링크를 열지 못했어요");
         }
         ready.current = true;
         return;

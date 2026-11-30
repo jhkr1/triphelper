@@ -248,7 +248,7 @@ export async function setPostSaved(postId: string, saved: boolean) {
   const { error } = saved
     ? await c.from("post_saves").insert({ post_id: postId })
     : await c.from("post_saves").delete().eq("post_id", postId);
-  if (error && error.code !== "23505") throw error;
+  if (error && error.code !== "23505") throw new Error(message(error)); // DB 오류 원문(영어)이 화면에 나가지 않게
 }
 
 /** 공유 코드로 글 한 건 (전체 공개·링크 공유, 또는 내 글). 없거나 볼 수 없으면 null */

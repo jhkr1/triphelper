@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, useSyncExternalStore, type FormEvent, type KeyboardEvent } from "react";
 import { UserAvatar } from "@/components/ui/UserAvatar";
+import { friendlyError } from "@/lib/errors";
 import { authEnabled, authStore, enabledProviders, PROVIDERS, signIn } from "@/lib/supabase";
 import { addComment, COMMENT_MAX, deleteComment, editComment, listComments, timeAgo, type Comment, type Post } from "@/lib/posts";
 
@@ -91,7 +92,7 @@ export function Comments({ post }: { post: Post }) {
       const { id, createdAt } = await addComment(post.id, draft);
       setItems((x) => [...x, { id, userId: me.id, body: draft.trim(), createdAt, editedAt: null, nickname: me.nickname, ...(me.avatar ? { avatar: me.avatar } : {}) }]);
       setDraft("");
-    } catch (e) { setErr(e instanceof Error ? e.message : "댓글을 올리지 못했어요"); } finally { setBusy(false); }
+    } catch (e) { setErr(friendlyError(e, "댓글을 올리지 못했어요")); } finally { setBusy(false); }
   }
 
   async function saveEdit() {
@@ -102,7 +103,7 @@ export function Comments({ post }: { post: Post }) {
       const { id, body } = editing;
       setItems((x) => x.map((c) => (c.id === id ? { ...c, body: body.trim(), editedAt } : c)));
       setEditing(null);
-    } catch (e) { setErr(e instanceof Error ? e.message : "고치지 못했어요"); } finally { setRowBusy(null); }
+    } catch (e) { setErr(friendlyError(e, "고치지 못했어요")); } finally { setRowBusy(null); }
   }
 
   async function remove(id: string) {
@@ -111,7 +112,7 @@ export function Comments({ post }: { post: Post }) {
       await deleteComment(id);
       setItems((x) => x.filter((c) => c.id !== id));
       setConfirmDel(null);
-    } catch (e) { setErr(e instanceof Error ? e.message : "지우지 못했어요"); } finally { setRowBusy(null); }
+    } catch (e) { setErr(friendlyError(e, "지우지 못했어요")); } finally { setRowBusy(null); }
   }
 
   const provider = PROVIDERS.find((p) => p.id === enabledProviders()[0]);

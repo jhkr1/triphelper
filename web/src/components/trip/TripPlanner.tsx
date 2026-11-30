@@ -6,6 +6,7 @@ import { TripMap } from "@/components/trip/TripMap";
 import { Itinerary } from "@/components/trip/Itinerary";
 import { ChecklistPanel } from "@/components/trip/ChecklistPanel";
 import { TripSetup, type SetupResult } from "@/components/trip/TripSetup";
+import { friendlyError } from "@/lib/errors";
 import { LOADING, normalizeTrip, tripStore } from "@/lib/trip-store";
 import { flushSave, loadTrip, noteActivity, startTripSync } from "@/lib/trip-sync";
 import { acceptInvite } from "@/lib/trip-collab";
@@ -100,7 +101,7 @@ function PlannerMain({ countries }: { countries: PlannerCountry[] }) {
           if (cancelled) return;
           // 초대 받기는 한국어 문구로 실패한다. 받은 뒤 일정 열기(loadTrip)는 DB 오류 원문(영어)이라 대신 안내한다
           setNotice(id ? "함께하게 됐지만 일정을 열지 못했어요. [내 여행]에서 다시 열어 주세요."
-            : e instanceof Error ? e.message : "초대 링크를 열지 못했어요");
+            : friendlyError(e, "초대 링크를 열지 못했어요"));
         }
         ready.current = true;
         return;
@@ -501,7 +502,7 @@ function PlannerBody({ trip: saved, countries, countryOf, notice, startSetup = f
         ? viewUrl(origin, viewCode)
         : makeViewLink(cloudId).then(
             (code) => { setViewLink({ tripId: cloudId, code }); return viewUrl(origin, code); },
-            (e: unknown) => { failed = e instanceof Error ? e.message : "링크를 만들지 못했어요"; throw e; },
+            (e: unknown) => { failed = friendlyError(e, "링크를 만들지 못했어요"); throw e; },
           );
       done = "보기 링크를 복사했습니다 · 일정을 고치면 받은 사람에게도 반영돼요";
     } else {

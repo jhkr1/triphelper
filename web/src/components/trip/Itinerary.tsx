@@ -12,6 +12,7 @@ import { dayColor } from "@/components/trip/TripMap";
 import { dayLabel, dateParts, forecastGap, newId, sortByTime, addDays, addHours, nextSlot, insertAt, setStay, setStayMemo, setStayLocation, sameStay } from "@/lib/trip-model";
 import { TimePicker } from "@/components/trip/TimePicker";
 import { fetchNearby, isConfident, searchPlace, type NearbyPlace, type PlaceCandidate } from "@/lib/places";
+import { friendlyError } from "@/lib/errors";
 import { isWikimediaImage, knownPhoto, placePhoto, type Photo } from "@/lib/photos";
 import { directionsUrl, distanceMeters, formatDistance, walkingMinutes, WALKABLE_METERS } from "@/lib/geo";
 import { readErrorText, readLocation } from "@/lib/map-link";
@@ -82,7 +83,7 @@ function loadNearby(place: Place, exclude: Set<string>, onDone: () => void) {
   nearCache.set(key, { status: "loading" });
   fetchNearby(place.location!, exclude)
     .then((items) => nearCache.set(key, { status: "done", items }))
-    .catch((err: unknown) => nearCache.set(key, { status: "error", why: err instanceof Error ? err.message : String(err) }))
+    .catch((err: unknown) => nearCache.set(key, { status: "error", why: friendlyError(err, "") }))
     .finally(onDone);
 }
 
@@ -90,7 +91,7 @@ const KIND_ICON: Record<NearbyPlace["kind"], IconName> = { landmark: "landmark",
 
 function NearbyPanel({ place, state, inTrip, onTake }: { place: Place; state: NearState | undefined; inTrip: Set<string>; onTake: (n: NearbyPlace) => void }) {
   if (!state || state.status === "loading") return <p className="near__msg">주변 1km의 장소를 찾는 중…</p>;
-  if (state.status === "error") return <p className="near__msg">추천을 불러오지 못했습니다. 다시 시도해 주세요. <small>({state.why})</small></p>;
+  if (state.status === "error") return <p className="near__msg">추천을 불러오지 못했습니다. 다시 시도해 주세요.{state.why && <> <small>({state.why})</small></>}</p>;
   if (!state.items.length) return <p className="near__msg">주변에서 추천할 곳을 찾지 못했습니다.</p>;
   return (
     <>

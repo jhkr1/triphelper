@@ -8,6 +8,7 @@ import { UserAvatar } from "@/components/ui/UserAvatar";
 import { Comments } from "@/components/board/Comments";
 import { TripMap } from "@/components/trip/TripMap";
 import { RouteDays } from "@/components/trip/RouteDays";
+import { friendlyError } from "@/lib/errors";
 import { flagUrl } from "@/lib/geo";
 import { authEnabled, authStore, enabledProviders, signIn } from "@/lib/supabase";
 import { LOADING, tripStore } from "@/lib/trip-store";
@@ -107,7 +108,7 @@ export function PostView({ countries }: { countries: PlannerCountry[] }) {
       await setPostSaved(p.id, next);
       setState({ status: "done", post: { ...p, saved: next, saveCount: Math.max(0, p.saveCount + (next ? 1 : -1)) } });
       toast(next ? "저장했어요 · 게시판의 '저장한 동선'에서 다시 볼 수 있어요" : "저장을 취소했어요");
-    } catch (e) { toast(e instanceof Error ? e.message : "저장하지 못했어요"); } finally { setSaving(false); }
+    } catch (e) { toast(friendlyError(e, "저장하지 못했어요")); } finally { setSaving(false); }
   }
 
   async function changeVisibility(v: Visibility) {
@@ -116,7 +117,7 @@ export function PostView({ countries }: { countries: PlannerCountry[] }) {
       await setPostVisibility(post!.id, v);
       setState({ status: "done", post: { ...post!, visibility: v } });
       toast(`'${VISIBILITY.find((x) => x.id === v)!.label}'로 바꿨어요`);
-    } catch (e) { toast(e instanceof Error ? e.message : "바꾸지 못했어요"); } finally { setBusy(false); }
+    } catch (e) { toast(friendlyError(e, "바꾸지 못했어요")); } finally { setBusy(false); }
   }
 
   async function remove() {
@@ -125,7 +126,7 @@ export function PostView({ countries }: { countries: PlannerCountry[] }) {
     try {
       await deletePost(post!.id);
       router.push(`/board/${post!.country ? `?country=${post!.country}` : ""}`);
-    } catch (e) { toast(e instanceof Error ? e.message : "삭제하지 못했어요"); setBusy(false); }
+    } catch (e) { toast(friendlyError(e, "삭제하지 못했어요")); setBusy(false); }
   }
 
   const when = post.data.start && post.data.end

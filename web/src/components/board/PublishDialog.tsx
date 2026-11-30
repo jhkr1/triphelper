@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { Icon } from "@/components/ui/Icon";
+import { friendlyError } from "@/lib/errors";
 import { LOADING, tripStore } from "@/lib/trip-store";
 import { flushSave } from "@/lib/trip-sync";
 import {
@@ -74,7 +75,7 @@ export function PublishDialog({ trip, countryName, onClose }: Props) {
       const code = await publishPost(latest, o, existing?.id);
       setStep({ s: "done", code, updated: Boolean(existing) });
     } catch (e2) {
-      setErr(e2 instanceof Error ? e2.message : "올리지 못했어요");
+      setErr(friendlyError(e2, "올리지 못했어요"));
       setStep({ s: "form", existing: step.existing });
     }
   }

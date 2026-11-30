@@ -7,6 +7,7 @@ import {
   createInvite, deleteInvite, inviteUrl, listInvites, listMembers, removeMember, ROLE_LABEL, setMemberRole,
   type Invite, type Member, type MemberRole,
 } from "@/lib/trip-collab";
+import { friendlyError } from "@/lib/errors";
 import { markShared } from "@/lib/trip-sync";
 import { makeViewLink, removeViewLink, viewUrl } from "@/lib/trip-link";
 import type { Trip } from "@/types/trip";
@@ -62,7 +63,7 @@ export function CollabDialog({ trip, meId, onClose, onLeft, toast, viewCode, onV
 
   async function run(fn: () => Promise<void>) {
     setBusy(true); setErr("");
-    try { await fn(); } catch (e) { setErr(e instanceof Error ? e.message : "잠시 뒤 다시 시도해 주세요."); } finally { setBusy(false); }
+    try { await fn(); } catch (e) { setErr(friendlyError(e, "잠시 뒤 다시 시도해 주세요.")); } finally { setBusy(false); }
   }
 
   const copy = (code: string) =>

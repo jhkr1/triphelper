@@ -29,12 +29,6 @@ interface Chapter {
 
 const pad = (n: number) => String(n).padStart(2, "0");
 
-/** 한국어 기본값 + 영어 값(…En)이 있으면 영어 화면에서 사용 */
-function pick<K extends "manners" | "souvenirs" | "market" | "essentials" | "visa">(d: Destination, key: K, lang: Lang) {
-  const en = d[`${key}En` as const] as Destination[K] | undefined;
-  return (lang === "en" && en?.length ? en : d[key]) as Destination[K];
-}
-
 /** 상품 링크가 붙은 필수템은 추천 상품(현재 숨김)으로 분리 */
 const isProduct = (item: EssentialItem) => Boolean(item.link || item.iframe);
 
@@ -66,9 +60,9 @@ export function DestinationView({ destination: d, phrases, attractions, no, tota
   const [activeKey, setActiveKey] = useState<string>("");
   const en = lang === "en";
 
-  const manners = pick(d, "manners", lang);
-  const visa = pick(d, "visa", lang);
-  const essentials = pick(d, "essentials", lang).filter((x) => !isProduct(x));
+  const manners = d.manners;
+  const visa = d.visa;
+  const essentials = d.essentials.filter((x) => !isProduct(x));
   const p = d.profile;
   const facts: { label: MessageKey; value: string }[] = [
     { label: "quickInfo.capital", value: en ? p.capital : p.capitalKo },
@@ -124,8 +118,8 @@ export function DestinationView({ destination: d, phrases, attractions, no, tota
     });
   }
   const lists: [string, MessageKey, (InfoItem | EssentialItem)[]][] = [
-    ["souvenirs", "sections.souvenirs", pick(d, "souvenirs", lang)],
-    ["market", "sections.market", pick(d, "market", lang)],
+    ["souvenirs", "sections.souvenirs", d.souvenirs],
+    ["market", "sections.market", d.market],
     ["essentials", "sections.essentials", essentials],
     ["visa", "sections.visa", visa],
   ];
@@ -166,7 +160,7 @@ export function DestinationView({ destination: d, phrases, attractions, no, tota
           <img className="fl" src={flagUrl(d.countryCode, 80)} alt="" />
           {en ? d.nameEn : d.name}
         </h1>
-        <p className="ed__lede reveal">{en ? d.summaryEn : d.summary}</p>
+        <p className="ed__lede reveal">{d.summary}</p>
         <dl className="meta reveal">
           <div>
             <dt>{t("quickInfo.currency")}</dt>

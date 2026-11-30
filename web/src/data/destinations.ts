@@ -21,7 +21,6 @@ export const destinations: Destination[] = [
     "flag": "🇰🇷",
     "languageCode": "ko-KR",
     "summary": "현대적인 도시와 전통이 공존하는 한국 여행을 위한 핵심 가이드.",
-    "summaryEn": "Essential guide for traveling to South Korea, where modern cities and tradition coexist.",
     "currency": {
       "code": "KRW",
       "name": "대한민국 원",
@@ -120,116 +119,10 @@ export const destinations: Destination[] = [
         "description": "한국은 봄(4~5월)과 가을(9~10월)이 가장 여행하기 좋은 시기입니다. 봄에는 벚꽃이 피고, 가을에는 단풍이 아름답습니다. 여름(6~8월)은 장마와 무더위가 있고, 겨울(12~2월)은 추우나 스키를 즐기기에 좋습니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Public Transportation Etiquette",
-        "description": "On subways and buses, it's best to avoid phone calls or loud noises. Always keep priority seats empty for those who need them. During rush hours, carrying your bag in front of you is safer and more considerate."
-      },
-      {
-        "title": "Restaurant Culture",
-        "description": "Tipping is not customary in South Korea. Payment is usually made upfront at the counter, or you can call for the bill at your table by saying 'gyesanhaejuseyo' (please calculate). Water is typically provided free of charge."
-      },
-      {
-        "title": "Greeting Etiquette",
-        "description": "It's polite to bow slightly when greeting elders. Using both hands when giving or receiving items shows respect. This is especially important when exchanging business cards or money."
-      },
-      {
-        "title": "Waste Disposal",
-        "description": "Public trash cans are scarce in Korea, so it's advisable to carry small bags or tissues to collect your personal waste. Recycling separation is strictly enforced, so be mindful of proper disposal."
-      },
-      {
-        "title": "Photography Rules",
-        "description": "Photography may be restricted in some areas such as temples, military zones, and museums. Always check signage before taking photos and respect any restrictions in place."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Public restrooms in South Korea are mostly free and can be easily found at subway stations, parks, and large supermarkets. Since 2018, public restroom stalls no longer have trash bins, so flush toilet paper down the toilet. Some restrooms may not have toilet paper, so it's good to carry small tissues or wet wipes."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Traditional Crafts",
-        "description": "Hanji (Korean paper) fans, knot accessories, and traditional pattern items are popular souvenirs that represent Korean culture. You can find them at traditional craft shops in Insadong or Myeongdong, where you'll discover authentic Korean craftsmanship."
-      },
-      {
-        "title": "K-Beauty Products",
-        "description": "Korean skincare brand mask packs, ampoule sets, and sunscreens are representative souvenirs. You can find a wide variety of brands and price ranges at drugstores like Olive Young, and budget options at Daiso, both easy to find throughout the country."
-      },
-      {
-        "title": "Regional Specialties",
-        "description": "Regional food items like Jeonju bibimbap sauce, Boseong green tea, Jeju tangerine chocolate, and Busan fish cakes make great gifts. These are available at regional specialty stores and can also be purchased at airport duty-free shops."
-      },
-      {
-        "title": "K-Pop Merchandise",
-        "description": "K-pop related goods like idol albums, light sticks, keyrings, and photo cards are popular worldwide. You can purchase them at merchandise shops in Myeongdong and Hongdae, where you'll find a wide selection of items from various K-pop groups."
-      },
-      {
-        "title": "Duty-Free Favorites",
-        "description": "Premium seaweed sets, ginseng candy, and traditional liquors are popular at duty-free shops. Incheon Airport has one of the world's largest duty-free shopping areas, and you can pre-order items online for convenient pickup before departure."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Convenience Store Items",
-        "description": "At convenience stores like CU, GS25, and 7-Eleven, you can buy instant triangle kimbap, cup noodles, banana milk, tteokbokki, and sundae at affordable prices. These stores are open 24 hours and can be found throughout the country."
-      },
-      {
-        "title": "Supermarket Products",
-        "description": "PB (private brand) products from large supermarkets like E-mart and Homeplus, such as kimchi, ramen, instant tteokbokki sauce, soy sauce, and doenjang, are great value-for-money gift items. Bulk purchases offer even better deals."
-      },
-      {
-        "title": "Pharmacy Essentials",
-        "description": "Popular pharmacy items include coin patches (for muscle pain relief), Fucidin (an antibiotic ointment for cuts and skin infections), and Cheong Kwan Jang red ginseng sticks. They are available without a prescription, and pharmacists can advise you on how to use them."
-      },
-      {
-        "title": "Beauty Drugstore Items",
-        "description": "At drugstores like Olive Young, you can purchase bandages, multivitamins, mask packs, and sunscreens. There's a wide variety of brands and price ranges available, and discount events are frequent."
-      },
-      {
-        "title": "Daily Necessities",
-        "description": "Practical daily items like traditional patches, mosquito bite roll-on products, and athlete's foot treatments are available at pharmacies and drugstores. These stores make it easy to find small items you might need during your trip."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "South Korea uses Type C and F plugs (220V, 60Hz), the round two-pin European style, so US travelers need a plug adapter. Most modern electronics support 110V~240V, so a voltage converter may not be necessary. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "You can pre-purchase an LTE/5G unlimited eSIM or rent a pocket WiFi at the airport. Major carriers are KT, SKT, and LG U+, and you can purchase directly at the airport. Booking online in advance often offers better rates."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "You can purchase a T-money or Cashbee transportation card at airport convenience stores or subway stations. These cards work on buses, subways, and taxis, and can be easily recharged at convenience stores or subway stations."
-      },
-      {
-        "title": "Payment Methods",
-        "description": "Bring a card with no foreign transaction fees; Visa and Mastercard are accepted at most stores. Korean pay apps are limited for tourists: Kakao Pay generally requires a Korean phone number, and Naver Pay offers only partial access via passport verification. Some small businesses may only accept cash, so carry some small bills. Check the official app sites before you go."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's highly recommended to purchase travel insurance that covers medical expenses, flight delays, trip cancellations, and lost items. Medical costs in Korea can be expensive, so insurance is essential. Purchase it before your trip begins."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "South Korea is best visited in spring (April-May) and autumn (September-October). Spring features cherry blossoms, and autumn offers beautiful fall foliage. Summer (June-August) has monsoon season and heat, while winter (December-February) is cold but great for skiing."
-      }
-    ],
     "visa": [
       {
         "title": "비자 불필요",
         "description": "한국인은 한국 입국 시 비자가 필요하지 않습니다."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa-Free Entry",
-        "description": "US citizens can visit South Korea visa-free for up to 90 days for tourism. Your passport must be valid for your entire stay (Korea sets no 6-month minimum, but some airlines may apply their own rules)."
-      },
-      {
-        "title": "K-ETA and e-Arrival Card",
-        "description": "US citizens are temporarily exempt from the K-ETA (Korea Electronic Travel Authorization) until December 31, 2026; during the exemption, fill in the online e-Arrival Card before landing. From January 1, 2027, you will need an approved K-ETA before departure (apply at least 72 hours ahead on the official site k-eta.go.kr). Exemption dates can change, so check the official site before you go."
       }
     ],
     "cities": [
@@ -282,7 +175,6 @@ export const destinations: Destination[] = [
     "flag": "🇯🇵",
     "languageCode": "ja-JP",
     "summary": "섬세한 서비스와 다양한 지역 문화를 즐길 수 있는 일본 여행 체크리스트.",
-    "summaryEn": "Travel checklist for Japan, where you can enjoy meticulous service and diverse regional cultures.",
     "currency": {
       "code": "JPY",
       "name": "일본 엔",
@@ -370,7 +262,6 @@ export const destinations: Destination[] = [
       },
       {
         "title": "일본 eSIM",
-        "titleEn": "Japan eSIM",
         "link": "https://link.coupang.com/a/c5SfTd",
         "iframe": "<iframe src=\"https://coupa.ng/ckJrwJ\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
       },
@@ -395,106 +286,6 @@ export const destinations: Destination[] = [
         "description": "일본은 봄(3~5월)과 가을(9~11월)이 가장 여행하기 좋은 시기입니다. 봄에는 벚꽃이 만개하고, 가을에는 단풍이 아름답습니다. 여름(6~8월)은 장마와 무더위가 있고, 겨울(12~2월)은 스키를 즐기기에 좋습니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Public Transportation Etiquette",
-        "description": "Phone calls are prohibited on subways, and it's best to keep your phone on silent mode. During rush hours, carrying your bag in front of you is considered polite."
-      },
-      {
-        "title": "Restaurant Culture",
-        "description": "Tipping is not practiced in Japan. At most restaurants you pay after your meal at the register near the exit, while many ramen and rice-bowl shops use a ticket machine where you pay first."
-      },
-      {
-        "title": "Home Visit Etiquette",
-        "description": "It's good to bring a small gift when visiting homes. You must remove your shoes when entering indoors, and arrange them neatly at the entrance."
-      },
-      {
-        "title": "Waste Disposal",
-        "description": "Waste separation is common, and public trash cans are scarce. Use trash cans at convenience stores or subway stations, or take your personal waste back to your hotel."
-      },
-      {
-        "title": "Shrine/Temple Visits",
-        "description": "At Shinto shrines, it's customary to bow twice, clap twice, then bow once more. At Buddhist temples, don't clap; simply put your hands together and bow quietly. There's also a purification ritual of washing your hands before worship."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Japanese restrooms are very clean and often feature advanced functions. Dispose of toilet paper in the toilet, as trash cans are rarely provided. Public restrooms are mostly free and can be easily found at subway stations, convenience stores, and department stores."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Snacks and Confectionery",
-        "description": "Tokyo Banana, Shiroi Koibito, and regional KitKat limited editions are popular souvenirs. Each region has unique confectionery items that make great gifts."
-      },
-      {
-        "title": "Traditional Crafts",
-        "description": "Yuzen handkerchiefs, hashi (chopsticks), and ceramics are popular traditional crafts. You can find them in regions famous for traditional crafts like Kyoto and Kanazawa."
-      },
-      {
-        "title": "Traditional Sweets and Alcohol",
-        "description": "Traditional wagashi sweets and regional sake and whisky make great gifts. Each region offers a variety of local specialty alcoholic beverages."
-      },
-      {
-        "title": "Beauty Products",
-        "description": "You can purchase Japanese beauty brand products like Shiseido, Orbis, and Rohto Pharmaceutical at drugstores. Mask packs, sunscreens, and eye creams are particularly popular."
-      },
-      {
-        "title": "Duty-Free Items",
-        "description": "Airport-exclusive sweets and Japanese whisky and sake are popular at airport duty-free shops. They're convenient for picking up last-minute gifts before departure."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Drugstore Essentials",
-        "description": "Pain patches such as Salonpas and Roihi-tsuboko, and Ota-isan stomach medicine are popular at pharmacies and drugstores. These are over-the-counter medicines available without a prescription."
-      },
-      {
-        "title": "Convenience Store Recommendations",
-        "description": "You can purchase onsen eggs, onigiri, and premium coffee at convenience stores. These stores are open 24 hours and can be found throughout the country."
-      },
-      {
-        "title": "Daily Items",
-        "description": "Nintendo character stationery and MUJI organization products are popular. You can find practical and well-designed daily items unique to Japan."
-      },
-      {
-        "title": "Kitchen Items",
-        "description": "Japanese kitchen knives from famous makers in Sakai or Seki, and Kyoto matcha powder make great gifts. Knives are not allowed in carry-on bags, so pack them in checked baggage."
-      },
-      {
-        "title": "Beauty Items",
-        "description": "Beauty products like Saborino morning face masks are available at drugstores. There's a wide variety of brands and price ranges."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "Japan uses Type A and B plugs (100V, 50/60Hz). US plugs fit, but some outlets lack the third (ground) hole, so a simple adapter can help. The voltage is slightly lower than in the US, which most chargers handle fine. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Internet and Transportation Pass",
-        "description": "It's good to pre-purchase an eSIM. The JR Pass is only for foreign visitors entering Japan as 'Temporary Visitors'; buy it online, then collect the physical pass at a JR station with your passport. Prices have risen significantly, so regional passes may be cheaper. Check the official site before you go."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "Buy a physical Suica or PASMO card at station ticket machines, or on iPhone add one to Apple Wallet or use JR East's Welcome Suica Mobile app. These cards work on buses, subways, and at convenience stores."
-      },
-      {
-        "title": "Cash Preparation",
-        "description": "Japan is still largely a cash-based society, so small cash is needed. Overseas cards work at Seven Bank ATMs in 7-Eleven stores (Korean screens available; up to ¥100,000 per withdrawal, ¥30,000 for magnetic-stripe cards) and at Japan Post Bank ATMs (up to ¥50,000 per withdrawal; ¥220 per withdrawal for some cards). From December 16, 2026, AEON Bank ATMs (in AEON malls and elsewhere) charge ¥880 (tax included) per withdrawal with overseas-issued Visa, Mastercard and UnionPay cards, so they are best avoided. Seven Bank fees vary by card brand, and at any ATM your card issuer may charge its own fee, so check with your card company before you leave."
-      },
-      {
-        "title": "Tax-Free Shopping",
-        "description": "Since November 1, 2026, Japan uses a refund method. You pay the tax-inclusive price at tax-free shops and get the tax back after customs confirms the goods leave Japan. Purchases of ¥5,000 or more (before tax) per shop per day qualify. Within 90 days of purchase, at your departure airport and before checking your bags, present your passport at a tax-free procedure terminal with all the goods on hand. Customs confirms each receipt as a whole: if even one item on a receipt is missing or was used in Japan, nothing on that receipt is refunded. Pay separately for snacks, drinks or cosmetics you will use during the trip so they are on a different receipt from the goods you take home. How the refund is paid (cash, card, etc.) differs by shop, so ask when you buy."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that includes natural disaster and medical coverage. Earthquakes are frequent in Japan, so insurance is essential."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "Japan is best visited in spring (March-May) and autumn (September-November). Spring features full cherry blossoms, and autumn offers beautiful fall foliage. Summer (June-August) has rainy season and heat, while winter (December-February) is great for skiing."
-      }
-    ],
     "visa": [
       {
         "title": "무비자 입국",
@@ -507,20 +298,6 @@ export const destinations: Destination[] = [
       {
         "title": "Visit Japan Web·JESTA",
         "description": "입국 전 'Visit Japan Web'에 입국·세관 정보를 등록하면 QR 코드로 빠르게 수속할 수 있습니다. 일본의 전자여행허가(JESTA)는 2028년도 이후 도입 예정으로 현재는 필요하지 않습니다. 도입 시기는 바뀔 수 있으니 출발 전 공식 사이트에서 확인하세요."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa-Free Entry",
-        "description": "US citizens can visit Japan visa-free for up to 90 days for tourism. Your passport must be valid for your entire stay (Japan has no 6-month rule, though some airlines apply their own), and you should hold a return or onward ticket."
-      },
-      {
-        "title": "Required Documents",
-        "description": "Bring a valid passport and a return or onward ticket. An accommodation confirmation isn't a formal requirement, but immigration may ask for your address in Japan, travel purpose, and length of stay, so keep your hotel details handy."
-      },
-      {
-        "title": "Visit Japan Web & JESTA",
-        "description": "Register your immigration and customs details on Visit Japan Web before arrival to get QR codes for faster processing. Japan's planned electronic travel authorization (JESTA) is expected from fiscal 2028 at the earliest and is not required yet. Timing may change, so check the official site before you go."
       }
     ],
     "cities": [
@@ -573,7 +350,6 @@ export const destinations: Destination[] = [
     "flag": "🇫🇷",
     "languageCode": "fr-FR",
     "summary": "예술과 미식의 나라 프랑스를 여유 있게 즐기기 위한 실용 정보.",
-    "summaryEn": "Practical information for enjoying France, the country of art and gastronomy, at your own pace.",
     "currency": {
       "code": "EUR",
       "name": "유로",
@@ -661,7 +437,6 @@ export const destinations: Destination[] = [
       },
       {
         "title": "유럽 eSIM",
-        "titleEn": "Europe eSIM",
         "link": "https://link.coupang.com/a/c5Smk3",
         "iframe": "<iframe src=\"https://coupa.ng/ckJrKH\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
       },
@@ -682,102 +457,6 @@ export const destinations: Destination[] = [
         "description": "프랑스는 봄(4~6월)과 가을(9~10월)이 가장 여행하기 좋은 시기입니다. 날씨가 온화하고 관광객이 상대적으로 적습니다. 여름(7~8월)은 성수기로 관광객이 많고 비싸지만, 날씨가 좋아 야외 활동에 적합합니다. 겨울(12~2월)은 추우나 크리스마스 마켓과 스키를 즐기기에 좋습니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Tipping Culture",
-        "description": "Tipping is not mandatory in France, and service charges are often already included in the bill. If the receipt shows 'service compris' or 'service inclus', no additional tip is needed. If you're satisfied with the service, you can leave 5-10% of the total amount. For hotel bellboys, 1 euro per bag and 1-2 euros per day for housekeeping are typical. For taxis, rounding up the fare or adding 1 euro for short distances is common."
-      },
-      {
-        "title": "Greeting Etiquette",
-        "description": "Always greet shop staff with 'Bonjour' first when entering. It's also polite to say 'Au revoir' when leaving."
-      },
-      {
-        "title": "Public Transportation",
-        "description": "Ticket inspections are frequent on public transportation, so always carry your ticket. Fines for fare evasion are high, so be careful."
-      },
-      {
-        "title": "Photography Rules",
-        "description": "Flash photography is prohibited in museums and cathedrals; some places ban photography entirely. Always check signage before taking photos."
-      },
-      {
-        "title": "Public Place Etiquette",
-        "description": "Avoid loud phone calls or shouting in public places. French people prefer quiet conversations."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Paris street toilets (sanisettes) and park toilets are mostly free. Métro stations rarely have toilets, and toilets in major train stations are often paid. Café and restaurant toilets are generally for customers, so order something first."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Confectionery and Food",
-        "description": "Ladurée macarons, Bonne Maman biscuits and jam, madeleines, and Guérande salt are popular souvenirs. These make great gifts representing French gastronomic culture."
-      },
-      {
-        "title": "Perfumes and Cosmetics",
-        "description": "Grasse perfumes, diffusers, and niche perfume brand sample sets are popular. France is the birthplace of perfumery, and you can find a wide variety of high-end perfumes."
-      },
-      {
-        "title": "Design Items",
-        "description": "Eiffel Tower and Louvre-related design items make great gifts. There are various products featuring Paris's iconic landmarks as motifs."
-      },
-      {
-        "title": "Souvenirs",
-        "description": "French eco-bags and Paris illustration postcards are popular. You can find practical souvenirs that capture the atmosphere of Paris."
-      },
-      {
-        "title": "Duty-Free Items",
-        "description": "Premium wines and Dior/Chanel limited edition perfumes are popular at duty-free shops. You can purchase them at lower prices at airport duty-free shops."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Supermarket Recommendations",
-        "description": "Échiré butter, Bordier butter, and madeleines are popular at French supermarkets. You can purchase high-quality French ingredients at affordable prices."
-      },
-      {
-        "title": "Pharmacy Bestsellers",
-        "description": "Bioderma cleansing water, Nuxe oil, and Avène sensitive skin line are popular at pharmacies. French pharmacies often sell cosmetics as well."
-      },
-      {
-        "title": "Pharmacy Essentials",
-        "description": "Over-the-counter medicines such as cold remedies, painkillers and patches are sold only in pharmacies (look for the green cross). Describe your symptoms and the pharmacist can recommend non-prescription products."
-      },
-      {
-        "title": "Gourmet Gift Items",
-        "description": "Wine, jams, chocolate and Dijon mustard make great gourmet gifts. Cured meats like saucisson are restricted by US customs, so check the rules before buying meat products to bring home."
-      },
-      {
-        "title": "Supermarket Treats",
-        "description": "Supermarkets such as Monoprix and Carrefour sell French biscuits, madeleines and jams at low prices."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "France uses Type C/E plugs (230V, 50Hz). You'll need a European-style plug. Most modern electronics support 110V~240V, so a voltage converter may not be necessary. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "It's good to pre-purchase an eSIM or local carrier prepaid SIM (Orange, SFR). You can also purchase at the airport, but buying online in advance is often cheaper."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "Paris has phased out paper tickets; load tickets onto a Navigo Easy card or your smartphone. They work on the metro, buses, trams and RER. Always tap the validator when boarding, or you may be fined for fare evasion. Contactless bank-card payment is being introduced gradually, starting with some lines."
-      },
-      {
-        "title": "Security Items",
-        "description": "For accommodations without safes, it's good to prepare a portable wire lock and travel padlock. This is especially essential for budget or shared accommodations."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that includes lost items and medical coverage. Medical costs in France can be expensive, so insurance is essential."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "France is best visited in spring (April-June) and autumn (September-October). The weather is mild and there are fewer tourists. Summer (July-August) is peak season with many tourists and higher prices, but the weather is great for outdoor activities. Winter (December-February) is cold but great for Christmas markets and skiing."
-      }
-    ],
     "visa": [
       {
         "title": "무비자 입국",
@@ -790,20 +469,6 @@ export const destinations: Destination[] = [
       {
         "title": "EES 출입국 등록",
         "description": "2026년 4월부터 솅겐 지역 출입국 시 여권 도장 대신 EES(출입국 시스템)에 얼굴 사진과 지문(만 12세 미만은 지문 제외)이 등록됩니다. 첫 입국 시 등록 절차로 대기 시간이 길어질 수 있습니다. ETIAS(유럽 사전 여행 허가)는 아직 시행되지 않았고 공식 시행일도 정해지지 않아 지금은 신청할 필요가 없습니다. 유료 대행 사이트에 주의하시고, 출발 전 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa-Free Entry",
-        "description": "US citizens can stay in the Schengen area (including France) visa-free for up to 90 days in any 180-day period. Your passport must be valid for at least 3 months beyond your planned departure from the Schengen area and issued within the last 10 years (6 months' validity is recommended). Border officers may ask for a return or onward ticket, accommodation details and proof of sufficient funds."
-      },
-      {
-        "title": "Required Documents",
-        "description": "Carry a valid passport, a return or onward ticket, accommodation confirmation and proof of sufficient funds. Travel insurance is not mandatory for visa-free visitors but is strongly recommended. Immigration may ask about your travel purpose and length of stay."
-      },
-      {
-        "title": "EES Border Registration",
-        "description": "Since April 2026, the Entry/Exit System (EES) records your face and fingerprints (no fingerprints for children under 12) instead of stamping your passport. Expect longer lines on your first entry. ETIAS (the EU travel authorization) has not launched and has no official start date, so you do not need it yet. Avoid paid third-party sites and check the official site (travel-europe.europa.eu) before you go."
       }
     ],
     "cities": [
@@ -856,7 +521,6 @@ export const destinations: Destination[] = [
     "flag": "🇪🇸",
     "languageCode": "es-ES",
     "summary": "정열과 예술이 살아 있는 스페인을 즐겁게 여행하기 위한 체크리스트.",
-    "summaryEn": "Checklist for enjoying Spain, where passion and art come alive.",
     "currency": {
       "code": "EUR",
       "name": "유로",
@@ -952,7 +616,6 @@ export const destinations: Destination[] = [
       },
       {
         "title": "유럽 eSIM",
-        "titleEn": "Europe eSIM",
         "link": "https://link.coupang.com/a/c5Smk3",
         "iframe": "<iframe src=\"https://coupa.ng/ckJrKH\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
       },
@@ -969,106 +632,6 @@ export const destinations: Destination[] = [
         "description": "스페인은 봄(4~6월)과 가을(9~10월)이 가장 여행하기 좋은 시기입니다. 날씨가 온화하고 관광객이 상대적으로 적습니다. 여름(7~8월)은 매우 덥지만 해변 지역을 즐기기에 좋고, 겨울(12~2월)은 남부 지역이 온화하여 여행하기 좋습니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Tipping Culture",
-        "description": "Tipping is not mandatory in Spain, and service charges are often already included in the bill. In restaurants, leaving a small tip (1-2 euros) is common if you're satisfied with the service. In cafes and bars, leaving small change or less than 1 euro per drink is typical. For taxis, rounding up the fare or adding 1 euro for short distances is common. For hotel bellboys, 1 euro per bag and 1 euro per day for housekeeping are typical."
-      },
-      {
-        "title": "Pickpocketing Prevention",
-        "description": "In city centers like Barcelona, carry bags in front to prevent pickpocketing. Be especially careful at tourist spots and on public transportation."
-      },
-      {
-        "title": "Cathedral/Building Visits",
-        "description": "Sleeveless tops and short bottoms may be restricted when visiting cathedrals/Gaudi buildings. It's good to prepare a thin cardigan or scarf."
-      },
-      {
-        "title": "Restaurant Usage",
-        "description": "Bottled water is usually charged. By law, Spanish bars and restaurants must provide tap water (agua del grifo) free of charge on request."
-      },
-      {
-        "title": "Meal Times",
-        "description": "Dinner starts late (usually after 8 PM), so popular restaurants should be reserved in advance. Lunch starts around 2 PM."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Street public toilets are scarce in Spain, and most metro stations have none. Cafés, department stores and malls are the usual options; café toilets are generally for paying customers."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Food Souvenirs",
-        "description": "Extra virgin olive oil, turrón and saffron are popular souvenirs. Cured meats like jamón and Iberico salami are restricted by US customs, so enjoy them in Spain rather than packing them home."
-      },
-      {
-        "title": "Flamenco Items",
-        "description": "Flamenco-related items like castanets, hand fans, and dress accessories are popular. You can find them in the Andalusia region."
-      },
-      {
-        "title": "Traditional Crafts",
-        "description": "Spanish ceramics, Toledo damascene (gold- and silver-inlaid steel) crafts, and Majorica pearls make great gifts. You can find unique crafts from different regions."
-      },
-      {
-        "title": "Regional Wines",
-        "description": "Regional wines like Rioja and Cava sparkling wine are popular. Spain is a world-renowned wine-producing country, and you can purchase a wide variety of wines."
-      },
-      {
-        "title": "Duty-Free Items",
-        "description": "Marqués de Riscal wine and Loewe perfume are popular at duty-free shops. You can purchase them at lower prices at airport duty-free shops."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Mercadona Recommendations",
-        "description": "Tortilla, gambas al ajillo meal kit, and horchata are popular at Mercadona supermarkets. You can purchase representative Spanish ingredients at affordable prices."
-      },
-      {
-        "title": "El Corte Inglés Gourmet",
-        "description": "You can purchase truffle salt and jam from the El Corte Inglés Gourmet section. You can find high-quality ingredients there."
-      },
-      {
-        "title": "Pharmacy Essentials",
-        "description": "Almax (antacid), ibuprofen or paracetamol painkillers, and after-sun gel are available at pharmacies without a prescription. Nolotil (metamizole) requires a prescription in Spain and is not recommended for visitors because of the risk of serious side effects."
-      },
-      {
-        "title": "Cooking Ingredients",
-        "description": "Paella kits, saffron and smoked paprika (pimentón) make great gifts. You can purchase ingredients to recreate Spanish dishes at home."
-      },
-      {
-        "title": "Local Brands",
-        "description": "Local chocolate brand Valor hot chocolate mix is popular. You can find traditional Spanish pastries and chocolates."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "Spain uses Type C/F plugs (230V, 50Hz). You'll need a European-style plug. Most modern electronics support 110V~240V, so a voltage converter may not be necessary. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Transportation Booking",
-        "description": "It's good to save the Renfe train booking app and mobile tickets. Booking online in advance can get you discounts."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "In Barcelona, use the single-person 10-trip T-Casual (loaded on a T-Mobilitat card) or tap a contactless bank card on the metro; the airport line (L9 Sud) has a separate fare. Since June 2026, all Madrid Metro gates accept contactless bank cards and phones, and the Tarjeta Multi card also works. Always validate when boarding, or you may be fined. Fares change, so check the official site before you go."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "It's good to pre-purchase Orange/Movistar eSIM or Holafly unlimited European data. If you plan to travel to multiple European countries, Holafly is advantageous."
-      },
-      {
-        "title": "Attraction Booking",
-        "description": "Booking city center attractions online in advance can save waiting time. Especially for popular attractions, advance booking is essential."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that includes theft and medical coverage. Pickpocketing is frequent in Spain, so insurance is important."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "Spain is best visited in spring (April-June) and autumn (September-October). The weather is mild and there are fewer tourists. Summer (July-August) is very hot but great for beach regions, while winter (December-February) is mild in southern regions, making it good for travel."
-      }
-    ],
     "visa": [
       {
         "title": "무비자 입국",
@@ -1077,16 +640,6 @@ export const destinations: Destination[] = [
       {
         "title": "EES 출입국 등록",
         "description": "2026년 4월부터 솅겐 지역 출입국 시 여권 도장 대신 EES(출입국 시스템)에 얼굴 사진과 지문(만 12세 미만은 지문 제외)이 등록됩니다. 첫 입국 시 등록 절차로 대기 시간이 길어질 수 있습니다. ETIAS(유럽 사전 여행 허가)는 아직 시행되지 않았고 공식 시행일도 정해지지 않아 지금은 신청할 필요가 없습니다. 유료 대행 사이트에 주의하시고, 출발 전 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa-Free Entry",
-        "description": "US citizens can stay in the Schengen area (including Spain) visa-free for up to 90 days in any 180-day period. Your passport must be valid for at least 3 months beyond your planned departure from the Schengen area and issued within the last 10 years (6 months' validity is recommended). Border officers may ask for a return or onward ticket, accommodation details and proof of sufficient funds."
-      },
-      {
-        "title": "EES Border Registration",
-        "description": "Since April 2026, the Entry/Exit System (EES) records your face and fingerprints (no fingerprints for children under 12) instead of stamping your passport. Expect longer lines on your first entry. ETIAS (the EU travel authorization) has not launched and has no official start date, so you do not need it yet. Avoid paid third-party sites and check the official site (travel-europe.europa.eu) before you go."
       }
     ],
     "cities": [
@@ -1139,7 +692,6 @@ export const destinations: Destination[] = [
     "flag": "🇺🇸",
     "languageCode": "en-US",
     "summary": "넓은 대륙 여행에 대비한 미국 여행 필수 준비 사항.",
-    "summaryEn": "Essential preparations for traveling across the vast continent of the United States.",
     "currency": {
       "code": "USD",
       "name": "미국 달러",
@@ -1235,7 +787,6 @@ export const destinations: Destination[] = [
       },
       {
         "title": "미국/캐나다/멕시코 eSIM",
-        "titleEn": "USA/Canada/Mexico eSIM",
         "link": "https://link.coupang.com/a/c5Skau",
         "iframe": "<iframe src=\"https://coupa.ng/ckJrHa\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
       },
@@ -1248,102 +799,6 @@ export const destinations: Destination[] = [
         "description": "미국은 지역별로 기후가 다르지만, 일반적으로 봄(4~6월)과 가을(9~10월)이 가장 여행하기 좋은 시기입니다. 뉴욕, 시카고 등 동부는 봄과 가을이 온화하고, 캘리포니아는 연중 온화합니다. 여름(6~8월)은 전국적으로 덥지만 야외 활동에 좋고, 겨울(12~2월)은 북부 지역이 춥지만 스키를 즐기기에 좋습니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Tipping Culture",
-        "description": "15-20% tipping is standard in restaurants and taxis. Service charges are often not included, so preparing tips is essential."
-      },
-      {
-        "title": "Customs Declaration",
-        "description": "Declare agricultural products, meat, and cash over $10,000 at customs. Failure to declare may result in fines, so be careful."
-      },
-      {
-        "title": "Transportation",
-        "description": "Car travel is more common than public transportation, so familiarize yourself with traffic rules. Traffic regulations may vary by state, so be careful."
-      },
-      {
-        "title": "Photography",
-        "description": "Avoid photography of private homes and military facilities without permission. Check signage for photography restrictions."
-      },
-      {
-        "title": "Alcohol Purchase",
-        "description": "ID verification is required for alcohol purchases, so always carry your passport. Only those 21 and older can purchase alcohol."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Public restrooms are less common than you might expect, and café and fast-food restrooms are usually for customers only (Starbucks has required a purchase since 2025). Malls, large stores, parks, museums, and highway rest areas usually have free restrooms."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Alcohol and Food",
-        "description": "Regional specialty whisky, craft beer, and maple syrup are popular souvenirs. You can purchase unique alcoholic beverages and foods from each state."
-      },
-      {
-        "title": "Outdoor Brands",
-        "description": "Made in USA outdoor brand goods (Patagonia, REI, etc.) are popular. You can find high-quality outdoor products from the United States."
-      },
-      {
-        "title": "Souvenirs",
-        "description": "National park souvenirs, state postcards, and magnets make great gifts. You can purchase unique souvenirs from each state and national park."
-      },
-      {
-        "title": "Electronics",
-        "description": "Latest electronics from Apple, Microsoft, etc. are popular. You can purchase the latest products released in the United States at lower prices."
-      },
-      {
-        "title": "Duty-Free Items",
-        "description": "Famous cosmetics sets and designer outlet limited editions are popular at duty-free shops. You can purchase them at airport duty-free shops or outlets."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Trader Joe's Recommendations",
-        "description": "Everything Bagel seasoning and frozen dumplings are popular at Trader Joe's. You can purchase unique food items at affordable prices."
-      },
-      {
-        "title": "Whole Foods",
-        "description": "You can purchase organic snacks and Kombucha drinks at Whole Foods. You can find healthy food items there."
-      },
-      {
-        "title": "Pharmacy Essentials",
-        "description": "Tylenol and Nature Made vitamins are popular at pharmacies (CVS, Walgreens). These are over-the-counter medicines available without a prescription."
-      },
-      {
-        "title": "Costco Products",
-        "description": "You can purchase electric blankets, multivitamins, and protein bars at Costco. Bulk purchases offer even better deals."
-      },
-      {
-        "title": "Target Products",
-        "description": "You can purchase travel toiletries and mini first aid kits at Target. You can find practical travel items there."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "The United States uses Type A/B plugs (120V, 60Hz). A voltage converter may be necessary due to voltage differences, so check your device's voltage range before traveling."
-      },
-      {
-        "title": "Entry Documents",
-        "description": "Check ESTA or visa and passport validity in advance. ESTA can be applied for online, and approval may take time."
-      },
-      {
-        "title": "Carry-on Regulations",
-        "description": "Prepare liquids 100ml or less in ziplock bags per TSA regulations. You will be subject to separate inspection when carrying them on board."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "You can purchase local SIM/eSIM or T-Mobile, AT&T at the airport. Buying online in advance is often cheaper."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase insurance with high coverage due to expensive medical costs. Medical costs in the United States are very expensive, so insurance is essential."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "The United States varies by region, but generally spring (April-June) and autumn (September-October) are the best times to visit. The East Coast (New York, Chicago) has mild spring and autumn, while California is mild year-round. Summer (June-August) is hot nationwide but great for outdoor activities, while winter (December-February) is cold in northern regions but great for skiing."
-      }
-    ],
     "visa": [
       {
         "title": "ESTA 신청 필요",
@@ -1352,12 +807,6 @@ export const destinations: Destination[] = [
       {
         "title": "ESTA 신청 방법",
         "description": "미국 국토안보부 공식 웹사이트(esta.cbp.dhs.gov)나 공식 앱에서 신청할 수 있습니다. 수수료는 약 40달러이며 물가에 따라 매년 조정되므로, 출발 전 공식 사이트에서 확인하세요. 대행 사이트는 추가 수수료를 받으니 주의하시기 바랍니다. 승인 여부는 이메일로 통보됩니다."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "No Visa Required",
-        "description": "US citizens do not need a visa to enter the United States."
       }
     ],
     "cities": [
@@ -1410,7 +859,6 @@ export const destinations: Destination[] = [
     "flag": "🇮🇹",
     "languageCode": "it-IT",
     "summary": "역사와 미식이 가득한 이탈리아 여행을 수월하게 도와줄 가이드.",
-    "summaryEn": "Guide to help you travel through Italy, full of history and gastronomy.",
     "currency": {
       "code": "EUR",
       "name": "유로",
@@ -1506,7 +954,6 @@ export const destinations: Destination[] = [
       },
       {
         "title": "유럽 eSIM",
-        "titleEn": "Europe eSIM",
         "link": "https://link.coupang.com/a/c5Smk3",
         "iframe": "<iframe src=\"https://coupa.ng/ckJrKH\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
       },
@@ -1523,106 +970,6 @@ export const destinations: Destination[] = [
         "description": "이탈리아는 봄(4~6월)과 가을(9~10월)이 가장 여행하기 좋은 시기입니다. 날씨가 온화하고 관광객이 상대적으로 적습니다. 여름(7~8월)은 매우 덥고 관광객이 많지만 해변 지역을 즐기기에 좋고, 겨울(12~2월)은 추우나 크리스마스와 스키를 즐기기에 좋습니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Coperto (Cover Charge)",
-        "description": "Restaurants may include a 1-2 euro coperto (cover charge). This is often charged separately as a table service fee."
-      },
-      {
-        "title": "Tipping Culture",
-        "description": "In Italy, if the bill includes 'coperto' (cover charge) or 'servizio' (service charge), no additional tip is needed. If you're satisfied with the service, leaving a small tip (a few euros) is common but not mandatory. For taxis, rounding up the fare or adding 1 euro for short distances is common. For hotel bellboys, 1 euro per bag and 1 euro per day for housekeeping are typical."
-      },
-      {
-        "title": "Cathedral Visits",
-        "description": "Short bottoms and sleeveless tops are restricted when visiting cathedrals, so bring a light cardigan. Some cathedrals also rent cardigans."
-      },
-      {
-        "title": "Pickpocketing Prevention",
-        "description": "Be cautious of pickpocketing in city tourist areas, and carry bags in front. Be especially careful in large cities like Rome, Milan, and Naples."
-      },
-      {
-        "title": "Public Transportation",
-        "description": "Validate paper tickets at the metro gate, or on board immediately after boarding buses and trams. If you pay by contactless card, tap the same card. Unvalidated tickets count as fare evasion and can lead to high fines."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Most public restrooms in Italy are paid, and you often need to order a drink or snack to use restrooms in cafes or restaurants. Restrooms at subway stations are usually paid as well."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Food Souvenirs",
-        "description": "Modena balsamic vinegar, truffle oil, and olive oil are popular souvenirs. These make great gifts representing Italian gastronomic culture."
-      },
-      {
-        "title": "Traditional Crafts",
-        "description": "Venetian Murano glass and leather artisan products are popular. You can find traditional Italian craftsmanship."
-      },
-      {
-        "title": "Coffee Products",
-        "description": "Espresso coffee and Caffè Borbone capsules make great gifts. You can enjoy Italian coffee culture at home."
-      },
-      {
-        "title": "Pasta and Cheese",
-        "description": "Pasta, pesto sauce, and Grana Padano cheese are popular. You can purchase ingredients to recreate Italian dishes at home."
-      },
-      {
-        "title": "Duty-Free Items",
-        "description": "Italian luxury brands like Gucci and Prada are popular at duty-free shops. You can purchase them at airport duty-free shops or outlets."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Market Recommendations",
-        "description": "Pasta and tiramisu ingredients from Coop/Esselunga markets are popular. You can purchase representative Italian ingredients at affordable prices."
-      },
-      {
-        "title": "Eataly Products",
-        "description": "You can purchase pasta sauce, basil pesto, and desserts from Eataly. You can find high-quality Italian ingredients there."
-      },
-      {
-        "title": "Pharmacy Essentials",
-        "description": "Tachipirina (pain reliever) and multivitamins are popular at pharmacies. These are over-the-counter medicines available without a prescription."
-      },
-      {
-        "title": "Cheese and Ham",
-        "description": "Enjoy Parmigiano Reggiano and prosciutto locally. Meat products are restricted by US customs, so check the rules before packing cured meats; pasta, balsamic vinegar and pesto are safer gift choices."
-      },
-      {
-        "title": "Natural Cosmetics",
-        "description": "L'Erbolario natural cosmetics and hand cream are popular. You can find Italian natural cosmetic brands."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "Italy uses Type C/F/L plugs (230V, 50Hz). A Type L multi-adapter is recommended. Most modern electronics support 110V~240V, so a voltage converter may not be necessary. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Transportation Booking",
-        "description": "It's good to save Trenitalia and Italo train mobile tickets. Booking online in advance can get you discounts."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "In Rome you can buy a 100-minute BIT ticket or day passes, and in both Rome and Milan you can tap a contactless bank card or phone at metro gates and on buses (tap&go). Validate paper tickets at the metro gate, or on board immediately after boarding buses and trams; unvalidated tickets can lead to high fines. Fares change, so check the official site before you go."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "It's good to pre-purchase TIM or Vodafone Italy SIM/eSIM. You can also purchase at the airport, but buying online in advance is often cheaper."
-      },
-      {
-        "title": "City Tax Preparation",
-        "description": "City Tax may require cash payment, so it's good to prepare small euros. Some hotels also accept card payments."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that includes medical services and theft coverage. Pickpocketing is frequent in Italy, so insurance is important."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "Italy is best visited in spring (April-June) and autumn (September-October). The weather is mild and there are fewer tourists. Summer (July-August) is very hot and crowded but great for beach regions, while winter (December-February) is cold but great for Christmas and skiing."
-      }
-    ],
     "visa": [
       {
         "title": "무비자 입국",
@@ -1631,16 +978,6 @@ export const destinations: Destination[] = [
       {
         "title": "EES 출입국 등록",
         "description": "2026년 4월부터 솅겐 지역 출입국 시 여권 도장 대신 EES(출입국 시스템)에 얼굴 사진과 지문(만 12세 미만은 지문 제외)이 등록됩니다. 첫 입국 시 등록 절차로 대기 시간이 길어질 수 있습니다. ETIAS(유럽 사전 여행 허가)는 아직 시행되지 않았고 공식 시행일도 정해지지 않아 지금은 신청할 필요가 없습니다. 유료 대행 사이트에 주의하시고, 출발 전 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa-Free Entry",
-        "description": "US citizens can stay in the Schengen area (including Italy) visa-free for up to 90 days in any 180-day period. Your passport must be valid for at least 3 months beyond your planned departure from the Schengen area and issued within the last 10 years (6 months' validity is recommended). Border officers may ask for a return or onward ticket, accommodation details and proof of sufficient funds."
-      },
-      {
-        "title": "EES Border Registration",
-        "description": "Since April 2026, the Entry/Exit System (EES) records your face and fingerprints (no fingerprints for children under 12) instead of stamping your passport. Expect longer lines on your first entry. ETIAS (the EU travel authorization) has not launched and has no official start date, so you do not need it yet. Avoid paid third-party sites and check the official site (travel-europe.europa.eu) before you go."
       }
     ],
     "cities": [
@@ -1694,7 +1031,6 @@ export const destinations: Destination[] = [
     "flag": "🇹🇷",
     "languageCode": "tr-TR",
     "summary": "동서양이 만나는 튀르키예를 깊이 있게 즐기기 위한 핵심 정보.",
-    "summaryEn": "Essential information for deeply enjoying Türkiye, where East meets West.",
     "currency": {
       "code": "TRY",
       "name": "튀르키예 리라",
@@ -1786,7 +1122,6 @@ export const destinations: Destination[] = [
       },
       {
         "title": "튀르키예 eSIM",
-        "titleEn": "Türkiye eSIM",
         "link": "https://link.coupang.com/a/c5SyVT",
         "iframe": "<iframe src=\"https://coupa.ng/ckJr2R\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
       },
@@ -1803,112 +1138,10 @@ export const destinations: Destination[] = [
         "description": "튀르키예는 봄(4~6월)과 가을(9~10월)이 가장 여행하기 좋은 시기입니다. 날씨가 온화하고 관광객이 상대적으로 적습니다. 여름(7~8월)은 매우 덥지만 해변과 튀르키예 리비에라를 즐기기에 좋고, 겨울(12~2월)은 추우나 이스탄불 등 도시 관광에는 적합합니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Mosque Visits",
-        "description": "Cover shoulders and knees when entering mosques; women should cover their heads with a scarf. Some mosques also provide rental scarves."
-      },
-      {
-        "title": "Tipping Culture",
-        "description": "In Türkiye, 5–10% is a common tip at restaurants and for guides. Rounding up is enough for taxis. For hotel porters and housekeeping, the lira equivalent of about US$1–2 per bag or per day is typical; lira amounts change quickly with inflation, so adjust to local prices."
-      },
-      {
-        "title": "Tea (Çay) Culture",
-        "description": "It's considered polite to share a cup when welcomed with tea (çay). This is a representative hospitality culture of Türkiye."
-      },
-      {
-        "title": "Market Bargaining",
-        "description": "Bargaining is standard in markets, but negotiate politely. It's good to negotiate with a smile."
-      },
-      {
-        "title": "Photography",
-        "description": "It's good to ask for permission before taking photos of people. Especially when taking photos of locals, always get permission."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Most public restrooms in Türkiye are paid, and you often need to order a drink or snack to use restrooms in cafes or restaurants. Some public restrooms may not have toilet paper, so it's good to prepare tissues."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Sweets and Food",
-        "description": "Turkish Delight (lokum), baklava, and pistachio sweets are popular souvenirs. You can find representative Turkish sweets."
-      },
-      {
-        "title": "Traditional Crafts",
-        "description": "Nazar boncuk, Turkish tiles, and traditional carpets/kilims are popular. You can find traditional Turkish craftsmanship."
-      },
-      {
-        "title": "Spices",
-        "description": "Spice sets from Grand Bazaar and saffron make great gifts. You can purchase a variety of Turkish spices."
-      },
-      {
-        "title": "Coffee Set",
-        "description": "Turkish coffee set and coffee pot (cezve) are popular. You can enjoy traditional Turkish coffee culture at home."
-      },
-      {
-        "title": "Duty-Free Items",
-        "description": "Rosewater perfume and Atelier Rebul products are popular at duty-free shops. You can purchase them at airport duty-free shops."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Migros Market Recommendations",
-        "description": "Homemade halva, soup mix, and dried fruit are popular at Migros markets. You can purchase representative Turkish ingredients at affordable prices."
-      },
-      {
-        "title": "Spice Bazaar",
-        "description": "You can purchase spices, herbal tea, and pomegranate concentrate from Spice Bazaar. You can find a variety of Turkish spices and herbs."
-      },
-      {
-        "title": "Pharmacy Recommendations",
-        "description": "Bepanthol cream and Arko Nem moisturizer are popular at pharmacies. You can purchase popular Turkish skincare products."
-      },
-      {
-        "title": "Traditional Sweets",
-        "description": "Traditional sweet gift sets from Lokumcu make great gifts. You can purchase Turkish traditional sweets in gift-wrapped sets."
-      },
-      {
-        "title": "Daily Items",
-        "description": "Derby razors and Eyüp Sabri Tuncer cologne are popular. You can find traditional Turkish daily items."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "Türkiye uses Type C/F plugs (230V, 50Hz). You'll need a European-style plug. Most modern electronics support 110V~240V, so a voltage converter may not be necessary. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "It's good to charge the Istanbulkart transportation card at the airport. This card works on buses, subways, and ferries."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "It's good to pre-register Turkcell or Vodafone eSIM/SIM. You can also purchase at the airport, but buying online in advance is often cheaper."
-      },
-      {
-        "title": "Tour Booking",
-        "description": "Popular tours like Cappadocia hot air balloon must be booked in advance. Especially during peak season, booking may be difficult, so book in advance."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that includes medical services and activity accident coverage. If you plan to enjoy activities like hot air balloon tours, insurance is essential."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "Türkiye is best visited in spring (April-June) and autumn (September-October). The weather is mild and there are fewer tourists. Summer (July-August) is very hot but great for beaches and the Turkish Riviera, while winter (December-February) is cold but suitable for city tours like Istanbul."
-      }
-    ],
     "visa": [
       {
         "title": "무비자 입국",
         "description": "한국인은 관광 목적으로 180일 중 최대 90일간 무비자로 머물 수 있습니다. 여권은 입국일 기준 6개월 이상 남아 있는 것이 안전하며(튀르키예 규정상 최소 체류 기간+60일), 입국 심사에서 귀국 항공권을 요구받을 수 있습니다."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa-Free Entry",
-        "description": "US citizens can enter Türkiye visa-free for up to 90 days for tourism purposes. Your passport must be valid for at least 6 months, and you must have a return ticket."
       }
     ],
     "cities": [
@@ -1961,7 +1194,6 @@ export const destinations: Destination[] = [
     "flag": "🇲🇽",
     "languageCode": "es-MX",
     "summary": "다채로운 음식과 문화가 매력인 멕시코 여행 준비 가이드.",
-    "summaryEn": "Preparation guide for traveling to Mexico, where diverse food and culture are the charm.",
     "currency": {
       "code": "MXN",
       "name": "멕시코 페소",
@@ -2053,7 +1285,6 @@ export const destinations: Destination[] = [
       },
       {
         "title": "미국/캐나다/멕시코 eSIM",
-        "titleEn": "USA/Canada/Mexico eSIM",
         "link": "https://link.coupang.com/a/c5Skau",
         "iframe": "<iframe src=\"https://coupa.ng/ckJrHa\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
       },
@@ -2066,112 +1297,10 @@ export const destinations: Destination[] = [
         "description": "의료, 도난, 자연재해 커버를 확인하는 여행자 보험 가입을 권장합니다. 멕시코는 의료비가 비싸므로 보험 가입이 필수입니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Tipping Culture",
-        "description": "In Mexico, 10-15% tipping is common in restaurants; check if tip can be entered when paying by card. It's polite to leave additional tips if the service was good. Rounding up for taxis is sufficient. For hotel bellboys, 20~50 pesos per bag and 20~50 pesos per day for housekeeping are typical."
-      },
-      {
-        "title": "Taxi and Tour Tips",
-        "description": "Prepare small peso tips for taxi or tour drivers. Usually 10-20 pesos is appropriate."
-      },
-      {
-        "title": "Tap Water Caution",
-        "description": "Don't drink tap water directly; buy bottled water or use a water purifier. Tap water in Mexico may not be safe for foreigners."
-      },
-      {
-        "title": "Night Safety",
-        "description": "Avoid deserted alleys at night, and use ride-sharing (Uber, Didi, etc.) instead of public taxis for safety."
-      },
-      {
-        "title": "Market Bargaining",
-        "description": "When bargaining in markets, negotiate prices politely with a smile. Bargaining is part of Mexican market culture."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Most public restrooms in Mexico are paid, and you often need to order a drink or snack to use restrooms in cafes or restaurants. Some public restrooms may not have toilet paper, so it's good to prepare tissues."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Alcohol and Food",
-        "description": "Tequila, mezcal, and Mexican chocolate are popular souvenirs. You can find representative Mexican alcoholic beverages and foods."
-      },
-      {
-        "title": "Traditional Crafts",
-        "description": "Oaxaca woven products and traditional Talavera ceramics are popular. You can find traditional Mexican craftsmanship."
-      },
-      {
-        "title": "Art Prints",
-        "description": "Frida Kahlo and Diego Rivera art prints make great gifts. You can purchase works by representative Mexican artists."
-      },
-      {
-        "title": "Spices and Sauces",
-        "description": "Chipotle sauce, salsa, and taco seasoning are popular. You can purchase ingredients to recreate Mexican dishes at home."
-      },
-      {
-        "title": "Duty-Free Items",
-        "description": "Spice sets and tropical rum are popular at duty-free shops. You can purchase them at airport duty-free shops."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Market Recommendations",
-        "description": "Tortilla chips, salsa, and masa harina from Soriana/La Comer markets are popular. You can purchase representative Mexican ingredients at affordable prices."
-      },
-      {
-        "title": "Pharmacy Recommendations",
-        "description": "Vick VapoRub and Next cold medicine are popular at pharmacies. These are over-the-counter medicines available without a prescription."
-      },
-      {
-        "title": "Local Popular Snacks",
-        "description": "Duvalin, Pulparindo, and Lucas snacks are popular. You can find representative Mexican snacks."
-      },
-      {
-        "title": "Tropical Fruits and Spices",
-        "description": "Tropical fruit dried chips and spice mix from Chedraui make great gifts. You can purchase a variety of Mexican tropical fruits and spices."
-      },
-      {
-        "title": "Convenience Store Products",
-        "description": "Coffee, energy drinks, and travel snacks from Oxxo convenience stores are popular. These stores are open 24 hours and can be found throughout the country."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "Mexico uses Type A/B plugs (127V, 60Hz). It uses the same plugs as the United States. Most modern electronics support 110V~240V, so a voltage converter may not be necessary. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Entry Documents",
-        "description": "If you arrive by air, the paper FMM tourist card has been replaced by a passport stamp or digital FMM (FMMD) showing your permitted stay. Download the digital FMM from the INM (immigration) website and keep it for departure. Land arrivals still need to complete an FMM. Procedures change often, so check the official site before you go."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "It's good to pre-prepare Telcel or AT&T Mexico eSIM/SIM. You can also purchase at the airport, but buying online in advance is often cheaper."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "Mexico City's Metro no longer uses paper tickets; you need the rechargeable Integrated Mobility Card (Tarjeta MI), sold and topped up at station booths and machines. It also works on Metrobús, light rail, trolleybuses, and Cablebús. Rush hours are very crowded, so watch your belongings."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that covers medical, theft, and natural disaster. Medical costs in Mexico can be expensive, so insurance is essential."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "Mexico is best visited during the dry season (November-April). This period has less rain and pleasant weather. The rainy season (May-October) has more rain and high humidity, but resort areas are good for travel year-round. December-February is the most pleasant time during the dry season."
-      }
-    ],
     "visa": [
       {
         "title": "무비자 입국",
         "description": "한국인은 관광 목적으로 최대 180일까지 무비자로 머물 수 있습니다. 다만 실제 체류 가능 일수는 입국 심사관이 정해 여권 도장이나 디지털 입국 기록에 적어 주며, 180일보다 짧게 허가되는 경우도 많습니다. 여권은 체류 기간 내내 유효해야 하며, 항공사 탑승 문제를 피하려면 6개월 이상 남겨 두는 것이 안전합니다. 돌아가는 항공권과 숙소 예약 내역을 준비하시기 바랍니다."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa-Free Entry",
-        "description": "US citizens can visit Mexico visa-free for tourism for up to 180 days, but the immigration officer decides the actual number of days and records it at entry; it is often fewer than 180. Your passport must be valid for your whole stay (6+ months is recommended to avoid airline issues). Have a return or onward ticket and accommodation details ready."
       }
     ],
     "cities": [
@@ -2224,7 +1353,6 @@ export const destinations: Destination[] = [
     "flag": "🇬🇧",
     "languageCode": "en-GB",
     "summary": "역사적 명소와 현대 문화가 공존하는 영국 여행을 위한 실전 팁.",
-    "summaryEn": "Practical tips for traveling to the UK, where historical landmarks and modern culture coexist.",
     "currency": {
       "code": "GBP",
       "name": "영국 파운드",
@@ -2320,7 +1448,6 @@ export const destinations: Destination[] = [
       },
       {
         "title": "유럽 eSIM",
-        "titleEn": "Europe eSIM",
         "link": "https://link.coupang.com/a/c5Smk3",
         "iframe": "<iframe src=\"https://coupa.ng/ckJrKH\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
       },
@@ -2337,106 +1464,6 @@ export const destinations: Destination[] = [
         "description": "영국은 봄(4~6월)과 여름(7~8월)이 가장 여행하기 좋은 시기입니다. 봄에는 날씨가 온화하고 꽃이 피며, 여름에는 가장 따뜻하고 일조량이 많습니다. 가을(9~10월)도 비교적 온화하지만 비가 자주 옵니다. 겨울(12~2월)은 춥고 비가 많지만 크리스마스 마켓을 즐기기에 좋습니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Queuing Culture",
-        "description": "Queuing culture is strong, so always maintain order and be courteous. British people take queuing very seriously."
-      },
-      {
-        "title": "Pub Culture",
-        "description": "In pubs, order and pay at the bar. Tipping at the bar is not expected; consider a tip only if you receive table service."
-      },
-      {
-        "title": "Tipping Culture",
-        "description": "In the UK, if service charge is not included in the bill, leaving 10-15% of the total amount as a tip is common. If service charge is included, additional tips are optional. For taxis, around 10% of the fare is typical. For hotel bellboys, £1 per bag and £1 per day for housekeeping are typical."
-      },
-      {
-        "title": "Escalator Etiquette",
-        "description": "On subway escalators, stand on the right, leave the left clear. The left side is for people in a hurry."
-      },
-      {
-        "title": "Photography Rules",
-        "description": "Check photography restrictions (museums, theaters, etc.). Some places may prohibit flash photography or photography entirely."
-      },
-      {
-        "title": "Night Safety",
-        "description": "Use licensed taxis instead of public transport in dark alleys or late at night. Especially in London, using black cabs (licensed taxis) is safe."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Toilets at major railway stations, museums and department stores are often free. Some public toilets charge a small fee, and many London Underground stations have no toilets, so plan ahead."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Tea and Black Tea",
-        "description": "Harrods department store tea and Fortnum & Mason black tea are popular souvenirs. You can find representative British tea brands."
-      },
-      {
-        "title": "British Brands",
-        "description": "Burberry and Barbour British brand accessories are popular. You can purchase traditional British brand products."
-      },
-      {
-        "title": "Design Items",
-        "description": "London Eye and Tower Bridge design items make great gifts. There are various products featuring London's iconic landmarks as motifs."
-      },
-      {
-        "title": "Sweets and Chocolate",
-        "description": "Cadbury chocolate and shortbread cookies are popular. You can find representative British sweets and chocolates."
-      },
-      {
-        "title": "Duty-Free Items",
-        "description": "Molton Brown and Jo Malone perfume are popular at duty-free shops. You can purchase them at airport duty-free shops."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Marks & Spencer",
-        "description": "Tea, biscuits, and premium jam from Marks & Spencer are popular. You can purchase representative British ingredients at affordable prices."
-      },
-      {
-        "title": "Boots Pharmacy",
-        "description": "Boots' own brands No7 and Soap & Glory are popular beauty products. You can purchase popular British skincare products."
-      },
-      {
-        "title": "Tesco Products",
-        "description": "Tesco Finest series, crisps, and English mustard make great gifts. You can find representative British ingredients."
-      },
-      {
-        "title": "Pret a Manger",
-        "description": "Pret a Manger sandwiches and cold-pressed juice are popular. This is a representative British snack chain."
-      },
-      {
-        "title": "Health Supplements",
-        "description": "Holland & Barrett health supplements and vitamins are popular. This is a representative British health food store."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "The UK uses Type G plugs (230V, 50Hz). You'll need a UK-specific plug. Most modern electronics support 110V~240V, so a voltage converter may not be necessary. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "In London you can tap a contactless bank card or phone with no top-up needed, and the same daily fare caps as Oyster apply. Buses don't accept cash, so a card is essential."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "It's good to prepare EE, Vodafone, or Three eSIM or SIM. You can also purchase at the airport, but buying online in advance is often cheaper."
-      },
-      {
-        "title": "Weather Preparation",
-        "description": "It's good to prepare a waterproof jacket and portable umbrella for rainy weather. The UK has unpredictable weather, and sudden rain is possible."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that includes medical services and flight delay coverage. Medical costs in the UK can be expensive, so insurance is essential."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "The UK is best visited in spring (April-June) and summer (July-August). Spring has mild weather and flowers, while summer is the warmest with the most sunshine. Autumn (September-October) is also relatively mild but often rainy. Winter (December-February) is cold and rainy but great for Christmas markets."
-      }
-    ],
     "visa": [
       {
         "title": "ETA 필요",
@@ -2445,16 +1472,6 @@ export const destinations: Destination[] = [
       {
         "title": "여권·입국 서류",
         "description": "영국은 여권이 체류 기간 내내 유효하면 입국할 수 있습니다. 귀국 항공권 등 체류 후 출국 계획과 체류 경비를 증명할 자료를 준비하시기 바랍니다. 여권을 새로 발급받으면 ETA도 다시 신청해야 하며, 추가 수수료를 받는 대행 사이트에 주의하세요."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "ETA Required",
-        "description": "US citizens can visit the UK visa-free for up to 6 months, but must get an Electronic Travel Authorisation (ETA) before travelling. Apply on the official UK ETA app or gov.uk; decisions usually take up to 3 working days. The fee is about £20 and may change, so check the official site before you go. An ETA lasts 2 years (or until your passport expires) and covers multiple trips."
-      },
-      {
-        "title": "Passport & Documents",
-        "description": "Your passport must be valid for your whole stay in the UK. Be ready to show a return or onward ticket and proof of funds. If you get a new passport, you need a new ETA. Avoid unofficial sites that charge extra fees."
       }
     ],
     "cities": [
@@ -2507,7 +1524,6 @@ export const destinations: Destination[] = [
     "flag": "🇩🇪",
     "languageCode": "de-DE",
     "summary": "탄탄한 교통과 규범이 돋보이는 독일 여행 필수 팁 모음.",
-    "summaryEn": "Essential tips for traveling to Germany, where solid transportation and norms stand out.",
     "currency": {
       "code": "EUR",
       "name": "유로",
@@ -2603,7 +1619,6 @@ export const destinations: Destination[] = [
       },
       {
         "title": "유럽 eSIM",
-        "titleEn": "Europe eSIM",
         "link": "https://link.coupang.com/a/c5Smk3",
         "iframe": "<iframe src=\"https://coupa.ng/ckJrKH\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
       },
@@ -2620,106 +1635,6 @@ export const destinations: Destination[] = [
         "description": "독일은 봄(4~6월)과 가을(9~10월)이 가장 여행하기 좋은 시기입니다. 날씨가 온화하고 관광객이 상대적으로 적습니다. 여름(7~8월)은 따뜻하지만 관광객이 많고, 겨울(12~2월)은 추우나 크리스마스 마켓과 스키를 즐기기에 좋습니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Time Commitment",
-        "description": "Keep time commitments strictly; contact in advance if running late. Germans take time commitments very seriously."
-      },
-      {
-        "title": "Tipping Culture",
-        "description": "In Germany, restaurant tips are 5-10%, given in cash or added to card payment. It's polite to leave additional tips if the service was good. Rounding up for taxis is sufficient. For hotel bellboys, 1~2 euros per bag and 1~2 euros per day for housekeeping are typical."
-      },
-      {
-        "title": "Waste Separation",
-        "description": "Waste separation rules are strict, so check labels. Germany is very strict about environmental protection."
-      },
-      {
-        "title": "Public Transportation",
-        "description": "Subway ticket checks are frequent, so always carry your ticket. Fines for fare evasion are high, so be careful."
-      },
-      {
-        "title": "Personal Space",
-        "description": "Respect personal space and speak in a quiet tone. Germans prefer quiet conversations."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Public and train-station toilets in Germany are usually paid (about €0.50–1.50), and U-Bahn stations rarely have toilets. Café and restaurant toilets are generally for customers, so order something first."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Food and Alcohol",
-        "description": "Ritter Sport chocolate, Lebkuchen gingerbread and German beer are popular souvenirs. You can find representative German foods and alcoholic beverages."
-      },
-      {
-        "title": "Traditional Crafts",
-        "description": "Erzgebirge nutcrackers and incense smokers (Räuchermännchen) and traditional beer steins are popular German crafts."
-      },
-      {
-        "title": "Christmas Market Items",
-        "description": "Christmas market Glühwein cups and ornaments make great gifts. You can find representative German Christmas market items."
-      },
-      {
-        "title": "German Brands",
-        "description": "Porsche/Mercedes miniatures and German kitchenware are popular. You can purchase representative German brand products."
-      },
-      {
-        "title": "Duty-Free Items",
-        "description": "4711 Eau de Cologne and Nivea sets are popular at duty-free shops. You can purchase them at airport duty-free shops."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "DM Drugstore",
-        "description": "Vaseline lip balm, Balea cosmetics, and vitamins are popular at DM drugstores. This is a representative German drugstore."
-      },
-      {
-        "title": "Market Products",
-        "description": "REWE and Edeka sell mustard, pretzel snacks and Teekanne teas at low prices. Sausages and other meat products are restricted by US customs, so check the rules before packing them."
-      },
-      {
-        "title": "Pharmacy Recommendations",
-        "description": "Kytta Salbe and Voltaren gel are popular at pharmacies. These are over-the-counter medicines available without a prescription."
-      },
-      {
-        "title": "Sweets and Chocolate",
-        "description": "Ritter Sport chocolate and Haribo gummies are popular. You can find representative German sweets and chocolates."
-      },
-      {
-        "title": "Natural Cosmetics",
-        "description": "dm's Alverde and Rossmann's Alterra natural cosmetics are affordable and popular. You can find German natural cosmetic brands."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "Germany uses Type C/F plugs (230V, 50Hz). You'll need a European-style plug. Most modern electronics support 110V~240V, so a voltage converter may not be necessary. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Transportation Booking",
-        "description": "It's good to save the German Railway DB Navigator app and QR tickets. Booking online in advance can get you discounts."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "In Berlin and Munich, buy single or day tickets from the BVG/MVV apps or machines; Berlin also offers the Berlin WelcomeCard for visitors. Paper tickets from machines may need validating at platform stamping machines, and checks are frequent, so always carry your ticket. For longer stays, consider the Deutschlandticket (about €63/month, a subscription you must cancel), valid on all local and regional transport nationwide. Fares change, so check the official site before you go."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "It's good to prepare European eSIM or Telekom, Vodafone SIM. You can also purchase at the airport, but buying online in advance is often cheaper."
-      },
-      {
-        "title": "Sunday Closures",
-        "description": "Most stores are closed on Sundays, so it's good to prepare groceries in advance. Some convenience stores or train station shops are open, but most stores are closed."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that includes medical, flight delay, and baggage coverage. Medical costs in Germany can be expensive, so insurance is essential."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "Germany is best visited in spring (April-June) and autumn (September-October). The weather is mild and there are fewer tourists. Summer (July-August) is warm but crowded with tourists, while winter (December-February) is cold but great for Christmas markets and skiing."
-      }
-    ],
     "visa": [
       {
         "title": "무비자 입국",
@@ -2728,16 +1643,6 @@ export const destinations: Destination[] = [
       {
         "title": "EES 출입국 등록",
         "description": "2026년 4월부터 솅겐 지역 출입국 시 여권 도장 대신 EES(출입국 시스템)에 얼굴 사진과 지문(만 12세 미만은 지문 제외)이 등록됩니다. 첫 입국 시 등록 절차로 대기 시간이 길어질 수 있습니다. ETIAS(유럽 사전 여행 허가)는 아직 시행되지 않았고 공식 시행일도 정해지지 않아 지금은 신청할 필요가 없습니다. 유료 대행 사이트에 주의하시고, 출발 전 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa-Free Entry",
-        "description": "US citizens can stay in the Schengen area (including Germany) visa-free for up to 90 days in any 180-day period. Your passport must be valid for at least 3 months beyond your planned departure from the Schengen area and issued within the last 10 years (6 months' validity is recommended). Border officers may ask for a return or onward ticket, accommodation details and proof of sufficient funds."
-      },
-      {
-        "title": "EES Border Registration",
-        "description": "Since April 2026, the Entry/Exit System (EES) records your face and fingerprints (no fingerprints for children under 12) instead of stamping your passport. Expect longer lines on your first entry. ETIAS (the EU travel authorization) has not launched and has no official start date, so you do not need it yet. Avoid paid third-party sites and check the official site (travel-europe.europa.eu) before you go."
       }
     ],
     "cities": [
@@ -2790,7 +1695,6 @@ export const destinations: Destination[] = [
     "flag": "🇬🇷",
     "languageCode": "el-GR",
     "summary": "지중해의 햇살을 만끽할 수 있는 그리스 여행 핵심 가이드.",
-    "summaryEn": "Essential guide for traveling to Greece, where you can enjoy the Mediterranean sunshine.",
     "currency": {
       "code": "EUR",
       "name": "유로",
@@ -2886,7 +1790,6 @@ export const destinations: Destination[] = [
       },
       {
         "title": "유럽 eSIM",
-        "titleEn": "Europe eSIM",
         "link": "https://link.coupang.com/a/c5Smk3",
         "iframe": "<iframe src=\"https://coupa.ng/ckJrKH\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
       },
@@ -2903,106 +1806,6 @@ export const destinations: Destination[] = [
         "description": "그리스는 봄(4~6월)과 가을(9~10월)이 가장 여행하기 좋은 시기입니다. 날씨가 온화하고 관광객이 상대적으로 적습니다. 여름(7~8월)은 매우 덥지만 해변과 섬 여행에 최적이며, 겨울(12~2월)은 비가 많지만 아테네 등 도시 관광에는 적합합니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Tipping Culture",
-        "description": "In Greece, restaurant tips are typically 5-10%, usually left in cash. It's polite to leave additional tips if the service was good. Rounding up for taxis is sufficient. For hotel bellboys, 1 euro per bag and 1 euro per day for housekeeping are typical."
-      },
-      {
-        "title": "Church/Monastery Visits",
-        "description": "Prepare clothing that covers shoulders and knees when visiting churches or monasteries. Some places also rent cardigans or scarves."
-      },
-      {
-        "title": "Cash Preparation",
-        "description": "Cash is frequently used in island areas, so it's good to prepare small change. Especially on small islands, card payments may be difficult."
-      },
-      {
-        "title": "Public Transportation",
-        "description": "Public transportation tickets must be purchased in advance and validated at machines. Failure to validate may result in fines for fare evasion."
-      },
-      {
-        "title": "Photography",
-        "description": "It's polite to ask locals for permission before taking photos. Especially when taking photos of people, always get permission."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Public toilets are scarce in Greece and are often paid at tourist hotspots, transport hubs, and major archaeological sites such as the Acropolis. Cafe and restaurant restrooms are usually for customers. Because the pipes are narrow, put used toilet paper in the bin next to the toilet rather than flushing it, and carry tissues since some toilets have none."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Food Souvenirs",
-        "description": "Olive oil, honey, and pistachios are popular souvenirs. You can find representative Greek foods."
-      },
-      {
-        "title": "Desserts",
-        "description": "Greek yogurt powder and halva dessert make great gifts. You can purchase traditional Greek desserts."
-      },
-      {
-        "title": "Traditional Crafts",
-        "description": "Santorini blue and white ceramics and icon images are popular. You can find traditional Greek crafts."
-      },
-      {
-        "title": "Alcohol",
-        "description": "Corinthian wine and ouzo (anise liquor) are popular. You can purchase representative Greek alcoholic beverages."
-      },
-      {
-        "title": "Duty-Free Items",
-        "description": "Korres natural cosmetics sets are popular at duty-free shops. You can purchase them at airport duty-free shops."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Market Recommendations",
-        "description": "Olives, cheese, and herbs from AB Vasilopoulos markets are popular. You can purchase representative Greek ingredients at affordable prices."
-      },
-      {
-        "title": "Pharmacy Recommendations",
-        "description": "Korres and Apivita skincare are popular at pharmacies. You can purchase popular Greek skincare products."
-      },
-      {
-        "title": "Local Bakeries",
-        "description": "You can purchase spanakopita and baklava from local bakeries. You can find traditional Greek breads and desserts."
-      },
-      {
-        "title": "Agora Market",
-        "description": "Herbal tea and spice mix from Agora market make great gifts. You can purchase a variety of Greek herbs and spices."
-      },
-      {
-        "title": "Mastiha Products",
-        "description": "Mastiha-based gum and skincare products are popular. You can find products using Mastiha, a Greek specialty."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "Greece uses Type C/F plugs (230V, 50Hz). You'll need a European-style plug. Most modern electronics support 110V~240V, so a voltage converter may not be necessary. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Ferry Booking",
-        "description": "It's good to book ferry tickets online in advance and store mobile tickets. Especially during peak season, booking may be difficult, so book in advance."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "In Athens, you can purchase an Ath.ena Card or daily tickets. These work on subways, buses, and trams. Tickets must be validated at the machine before boarding. Failure to validate may result in fines for fare evasion."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "It's good to prepare Cosmote or Vodafone eSIM/SIM. You can also purchase at the airport, but buying online in advance is often cheaper."
-      },
-      {
-        "title": "Island Travel Preparation",
-        "description": "Insect repellent, sunscreen, and hat are essential for island travel. Greek islands have strong sunlight and may have many mosquitoes."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that includes ferry delay and medical coverage. Medical costs in Greece can be expensive, so insurance is essential."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "Greece is best visited in spring (April-June) and autumn (September-October). The weather is mild and there are fewer tourists. Summer (July-August) is very hot but optimal for beaches and island travel, while winter (December-February) is rainy but suitable for city tours like Athens."
-      }
-    ],
     "visa": [
       {
         "title": "무비자 입국",
@@ -3011,16 +1814,6 @@ export const destinations: Destination[] = [
       {
         "title": "EES 출입국 등록",
         "description": "2026년 4월부터 솅겐 지역 출입국 시스템(EES)이 전면 시행되어, 처음 입국할 때 여권 정보와 얼굴 사진·지문을 등록합니다. 여권 도장 대신 전자 기록이 남으며, 첫 입국 때는 심사가 길어질 수 있으니 여유 있게 이동하시기 바랍니다. 사전 여행허가제(ETIAS)는 아직 시행되지 않았고 공식 시작일도 정해지지 않았습니다. ETIAS 신청을 유료로 대행한다는 사이트에 주의하시고, 출발 전 EU 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa-Free Entry",
-        "description": "US citizens can stay in the Schengen area (including Greece) visa-free for up to 90 days in any 180-day period for tourism. Your passport must be valid for at least 3 months beyond your planned departure from the Schengen area and must have been issued within the last 10 years. Border officers may ask to see a return or onward ticket."
-      },
-      {
-        "title": "EES Border Registration",
-        "description": "Since April 2026, the Schengen Entry/Exit System (EES) records your passport details, facial image, and fingerprints at your first entry, replacing passport stamps. Allow extra time at the border on your first trip. The ETIAS travel authorization has not launched yet and has no official start date, so be wary of sites charging for ETIAS applications. Check the official EU site (travel-europe.europa.eu) before you go."
       }
     ],
     "cities": [
@@ -3073,7 +1866,6 @@ export const destinations: Destination[] = [
     "flag": "🇦🇹",
     "languageCode": "de-AT",
     "summary": "음악과 자연이 어우러진 오스트리아 여행을 위한 준비 리스트.",
-    "summaryEn": "Preparation list for traveling to Austria, where music and nature blend together.",
     "currency": {
       "code": "EUR",
       "name": "유로",
@@ -3169,7 +1961,6 @@ export const destinations: Destination[] = [
       },
       {
         "title": "유럽 eSIM",
-        "titleEn": "Europe eSIM",
         "link": "https://link.coupang.com/a/c5Smk3",
         "iframe": "<iframe src=\"https://coupa.ng/ckJrKH\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
       },
@@ -3186,106 +1977,6 @@ export const destinations: Destination[] = [
         "description": "오스트리아는 봄(4~6월)과 가을(9~10월)이 가장 여행하기 좋은 시기입니다. 날씨가 온화하고 관광객이 상대적으로 적습니다. 여름(7~8월)은 따뜻하고 음악 축제가 많으며, 겨울(12~2월)은 추우나 알프스 스키와 크리스마스 마켓을 즐기기에 좋습니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Greeting Etiquette",
-        "description": "When greeting, shake hands and make eye contact, using 'Grüß Gott' greeting. This is a traditional Austrian greeting."
-      },
-      {
-        "title": "Tipping Culture",
-        "description": "In Austria, restaurant tips are 5-10%; verbally state the amount when paying by card. It's polite to leave additional tips if the service was good. Rounding up for taxis is sufficient. For hotel bellboys, 1~2 euros per bag and 1~2 euros per day for housekeeping are typical."
-      },
-      {
-        "title": "Public Transportation",
-        "description": "Public transportation ticket checks are strict, so validate your ticket before boarding. Fines for fare evasion are high, so be careful."
-      },
-      {
-        "title": "Concert/Opera Viewing",
-        "description": "Dress code is required for concerts or opera viewing. Some upscale venues may require formal attire."
-      },
-      {
-        "title": "Noise Caution",
-        "description": "Reduce noise after 10 PM in quiet residential areas. Austrians value quiet residential environments."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Most public restrooms in Austria are paid, and you often need to order a drink or snack to use restrooms in cafes or restaurants. Restrooms at subway stations are usually paid as well."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Chocolate and Merchandise",
-        "description": "Mozart chocolate and Sound of Music merchandise are popular souvenirs. You can find representative Austrian cultural products."
-      },
-      {
-        "title": "Traditional Crafts",
-        "description": "Vienna porcelain and Swarovski crystal are popular. You can find traditional Austrian craftsmanship."
-      },
-      {
-        "title": "Food",
-        "description": "Alpine herbal tea and coffee from Vienna's Julius Meinl make great gifts. You can purchase representative Austrian foods."
-      },
-      {
-        "title": "Alcohol",
-        "description": "Austrian wine and schnapps are popular. You can find representative Austrian alcoholic beverages."
-      },
-      {
-        "title": "Duty-Free Items",
-        "description": "Bio hyaluronic cream is popular at duty-free shops. You can purchase it at airport duty-free shops."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Market Recommendations",
-        "description": "Alpine honey, chocolate, and herbal tea from supermarkets like Spar Gourmet are popular. Enjoy sausages and other meat products locally: many countries, including the US and Korea, ban bringing them home. Check your home country's customs rules before you go."
-      },
-      {
-        "title": "Billa Market",
-        "description": "You can purchase sourdough bread and chocolate from Billa markets. You can find representative Austrian breads and chocolates."
-      },
-      {
-        "title": "Pharmacy Recommendations",
-        "description": "Em-eukal candy and Perskindol gel are popular at pharmacies. These are over-the-counter medicines available without a prescription."
-      },
-      {
-        "title": "Sweets and Chocolate",
-        "description": "Manner wafers and Zotter chocolate are popular. You can find representative Austrian sweets and chocolates."
-      },
-      {
-        "title": "Drugstore Products",
-        "description": "Natural cosmetics and vitamins from DM drugstores are popular. This is a representative Austrian drugstore."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "Austria uses Type C/F plugs (230V, 50Hz). You'll need a European-style plug. Most modern electronics support 110V~240V, so a voltage converter may not be necessary. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Transportation Booking",
-        "description": "It's good to book train tickets and seats through the ÖBB app. Booking online in advance can get you discounts."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "It's good to prepare A1 or Magenta eSIM/SIM. You can also purchase at the airport, but buying online in advance is often cheaper."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "In Vienna, you can buy a Vienna City Card (24/48/72 hours) or day tickets for the U-Bahn, trams, and buses. Paper tickets must be validated before boarding. Ticket checks are frequent, so always carry your ticket."
-      },
-      {
-        "title": "Alps Travel Preparation",
-        "description": "It's good to prepare warm clothing and non-slip shoes for Alps region travel. This is especially essential in winter."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that checks winter sports activity coverage. If you plan to enjoy skiing or snowboarding, insurance is essential."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "Austria is best visited in spring (April-June) and autumn (September-October). The weather is mild and there are fewer tourists. Summer (July-August) is warm with many music festivals, while winter (December-February) is cold but great for Alpine skiing and Christmas markets."
-      }
-    ],
     "visa": [
       {
         "title": "무비자 입국",
@@ -3294,16 +1985,6 @@ export const destinations: Destination[] = [
       {
         "title": "EES 출입국 등록",
         "description": "2026년 4월부터 솅겐 지역 출입국 시스템(EES)이 전면 시행되어, 처음 입국할 때 여권 정보와 얼굴 사진·지문을 등록합니다. 여권 도장 대신 전자 기록이 남으며, 첫 입국 때는 심사가 길어질 수 있으니 여유 있게 이동하시기 바랍니다. 사전 여행허가제(ETIAS)는 아직 시행되지 않았고 공식 시작일도 정해지지 않았습니다. ETIAS 신청을 유료로 대행한다는 사이트에 주의하시고, 출발 전 EU 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa-Free Entry",
-        "description": "US citizens can stay in the Schengen area (including Austria) visa-free for up to 90 days in any 180-day period for tourism. Your passport must be valid for at least 3 months beyond your planned departure from the Schengen area and must have been issued within the last 10 years. Border officers may ask to see a return or onward ticket."
-      },
-      {
-        "title": "EES Border Registration",
-        "description": "Since April 2026, the Schengen Entry/Exit System (EES) records your passport details, facial image, and fingerprints at your first entry, replacing passport stamps. Allow extra time at the border on your first trip. The ETIAS travel authorization has not launched yet and has no official start date, so be wary of sites charging for ETIAS applications. Check the official EU site (travel-europe.europa.eu) before you go."
       }
     ],
     "cities": [
@@ -3356,7 +2037,6 @@ export const destinations: Destination[] = [
     "flag": "🇨🇳",
     "languageCode": "zh-CN",
     "summary": "광활한 대륙을 여행하며 필요한 중국 여행 핵심 팁.",
-    "summaryEn": "Essential tips for traveling across the vast continent of China.",
     "currency": {
       "code": "CNY",
       "name": "중국 위안",
@@ -3452,7 +2132,6 @@ export const destinations: Destination[] = [
       },
       {
         "title": "중국/홍콩 eSIM",
-        "titleEn": "China/Hong Kong eSIM",
         "link": "https://link.coupang.com/a/c5SqEI",
         "iframe": "<iframe src=\"https://coupa.ng/ckJrSV\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
       },
@@ -3469,120 +2148,10 @@ export const destinations: Destination[] = [
         "description": "중국은 봄(4~5월)과 가을(9~10월)이 가장 여행하기 좋은 시기입니다. 날씨가 온화하고 관광객이 상대적으로 적습니다. 여름(6~8월)은 매우 덥고 습하지만, 겨울(12~2월)은 북부 지역이 춥지만 남부 지역은 비교적 온화합니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Tipping Culture",
-        "description": "Tipping culture is mostly absent, but it's good to give small tips in luxury hotels/tours. Tips are not required at regular restaurants."
-      },
-      {
-        "title": "Public Place Etiquette",
-        "description": "Be careful not to make loud phone calls or push in public places. Chinese people prefer quiet public spaces."
-      },
-      {
-        "title": "Security Checks",
-        "description": "Security checks at airports and train stations are strict, so allow extra time. International airports are especially strict."
-      },
-      {
-        "title": "Photography Rules",
-        "description": "Photography is prohibited at some government facilities and military zones. Check signage before visiting."
-      },
-      {
-        "title": "Internet Access",
-        "description": "Many foreign apps and sites (Google, YouTube, Instagram, WhatsApp) are blocked in China. Using a VPN that isn't government-approved is technically illegal, so be careful; consider setting up roaming or a travel eSIM before departure."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Most public restrooms in China are free, but some are paid. Toilet paper is often not provided, so it's good to prepare tissues. Squat toilets are more common than Western-style toilets."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Tea and Tea Sets",
-        "description": "Tea (Pu'er, jasmine) and traditional tea sets are popular souvenirs. You can find representative Chinese tea culture."
-      },
-      {
-        "title": "Traditional Crafts",
-        "description": "Chinese silk scarves and embroidery items are popular. You can find traditional Chinese craftsmanship."
-      },
-      {
-        "title": "Spices and Sauces",
-        "description": "Chengdu mala spices and hot pot sauce make great gifts. You can purchase ingredients to recreate Chinese dishes at home."
-      },
-      {
-        "title": "Ceramics and Calligraphy Tools",
-        "description": "Ceramics and Chinese calligraphy tools are popular. You can find traditional Chinese arts."
-      },
-      {
-        "title": "Duty-Free Items",
-        "description": "Chinese baijiu and traditional Chinese medicine health products are popular at duty-free shops. You can purchase them at airport duty-free shops."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Market Recommendations",
-        "description": "Dim sum meal kits and hot pot ingredients from Hema and Ole markets are popular. You can purchase representative Chinese ingredients at affordable prices."
-      },
-      {
-        "title": "Pharmacy Products",
-        "description": "Traditional Chinese medicines such as Yunnan Baiyao powder and spray are popular at pharmacies. Read the instructions and ask the pharmacist before use."
-      },
-      {
-        "title": "Social Commerce",
-        "description": "Snacks and dried fruit from local social commerce make great gifts. You can find a variety of Chinese snacks."
-      },
-      {
-        "title": "Pharmacy Recommendations",
-        "description": "Cold remedies such as Ganmaoling granules and Banlangen, along with Tiger Balm, are popular at pharmacies. They are over-the-counter, but ingredients may differ from medicines at home, so check with the pharmacist."
-      },
-      {
-        "title": "Tea Brands",
-        "description": "Milk-tea chains like Chayan Yuese, which started in Changsha, are popular. Besides fresh drinks, they sell packaged tea leaves and tea powder that make good gifts."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "China uses Type A/C/I plugs (220V, 50Hz). It's good to prepare a multi-adapter. Most modern electronics support 110V~240V, so a voltage converter may not be necessary. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Payment System",
-        "description": "It's good to prepare Alipay and WeChat Pay real-name verification and foreign card linking. Mobile payments are more common than cash in China."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "The easiest option is a travel eSIM or roaming plan set up before departure; these work well in China. Local China Unicom or China Mobile SIM cards are sold at airports and stores and require passport registration."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "In major cities like Beijing and Shanghai, you can purchase transportation cards or use mobile payments (Alipay, WeChat Pay) for public transportation. These work on subways and buses. In some areas, payment is made by scanning QR codes."
-      },
-      {
-        "title": "High-Speed Rail Booking",
-        "description": "High-speed rail tickets go on sale 15 days before departure (including the travel day) on the 12306 app or travel booking apps, using your passport. Especially during holidays or peak periods, booking may be difficult, so book early."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that includes medical, travel delay, and visa extension costs. Medical costs in China can be expensive, so insurance is essential."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "China is best visited in spring (April-May) and autumn (September-October). The weather is mild and there are fewer tourists. Summer (June-August) is very hot and humid, while winter (December-February) is cold in northern regions but relatively mild in southern regions."
-      }
-    ],
     "visa": [
       {
         "title": "무비자 입국",
         "description": "한국 일반여권 소지자는 관광·비즈니스·친지 방문·교류·경유 목적으로 최대 30일간 무비자로 중국에 입국할 수 있습니다. 이 조치는 현재 2026년 12월 31일까지 시행되며 연장 여부가 바뀔 수 있으니 출발 전 주한중국대사관 공지에서 확인하세요. 30일을 넘게 머물거나 유학·취업 등 다른 목적이라면 비자를 받아야 합니다."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa Required",
-        "description": "US citizens need a visa for a round-trip visit to China. Tourist (L) visas for Americans are usually issued as 10-year multiple-entry visas, with stays of up to 60 days per entry. Apply through a Chinese Visa Application Service Center; fees change, so check the official site before you go."
-      },
-      {
-        "title": "240-Hour Visa-Free Transit",
-        "description": "If you are traveling on to a third country or region (not back to the US), you may enter China without a visa for up to 240 hours (10 days) through designated ports. You need a confirmed onward ticket. Eligible ports and regions change, so check the official site before you go."
       }
     ],
     "cities": [
@@ -3636,7 +2205,6 @@ export const destinations: Destination[] = [
     "flag": "🇨🇦",
     "languageCode": "en-CA",
     "summary": "다채로운 자연과 다문화가 공존하는 캐나다 여행 준비 가이드.",
-    "summaryEn": "Preparation guide for traveling to Canada, where diverse nature and multiculturalism coexist.",
     "currency": {
       "code": "CAD",
       "name": "캐나다 달러",
@@ -3728,7 +2296,6 @@ export const destinations: Destination[] = [
       },
       {
         "title": "미국/캐나다/멕시코 eSIM",
-        "titleEn": "USA/Canada/Mexico eSIM",
         "link": "https://link.coupang.com/a/c5Skau",
         "iframe": "<iframe src=\"https://coupa.ng/ckJrHa\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
       },
@@ -3745,112 +2312,10 @@ export const destinations: Destination[] = [
         "description": "캐나다는 여름(6~8월)과 가을(9~10월)이 가장 여행하기 좋은 시기입니다. 여름에는 날씨가 따뜻하고 야외 활동에 최적이며, 가을에는 단풍이 아름답습니다. 봄(4~5월)은 눈이 녹고 꽃이 피는 시기이며, 겨울(12~2월)은 매우 춥지만 스키를 즐기기에 좋습니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Tipping Culture",
-        "description": "In Canada, 15-20% tipping is common in restaurants. Check if tip is included in the bill, and if not, leave an appropriate tip. For taxis, 10-15% of the fare is typical. For hotel bellboys, CA$1-2 per bag and CA$2-5 per day for housekeeping are typical."
-      },
-      {
-        "title": "Queuing Culture",
-        "description": "Queuing culture is strong, so always maintain order and be courteous. Canadians take queuing very seriously."
-      },
-      {
-        "title": "Public Place Etiquette",
-        "description": "Avoid making loud phone calls or shouting in public places. Quiet conversation is preferred."
-      },
-      {
-        "title": "Environmental Protection",
-        "description": "Canada is sensitive to environmental protection, so be thorough with waste separation. This is especially strict in western regions like Vancouver."
-      },
-      {
-        "title": "Night Safety",
-        "description": "Avoid deserted alleys at night, and use public transportation or ride-sharing (Uber, Lyft, etc.) for safety."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Most public restrooms in Canada are free and easy to find in shopping malls, parks, and transit stations. Flush toilet paper, but put wet wipes and sanitary products in the bin."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Maple Syrup",
-        "description": "Maple syrup, Canada's representative souvenir, is popular. You can purchase it in various grades and sizes."
-      },
-      {
-        "title": "Ice Wine",
-        "description": "Ice wine produced in Ontario and British Columbia is popular. This is a Canadian specialty."
-      },
-      {
-        "title": "Traditional Crafts",
-        "description": "Indigenous crafts and Inuit carvings make great gifts. You can find unique Canadian culture."
-      },
-      {
-        "title": "Canadian Honey",
-        "description": "Canadian honey and honey products are popular. Clover honey is especially famous."
-      },
-      {
-        "title": "Duty-Free Items",
-        "description": "Canadian whiskey and maple syrup sets are popular at duty-free shops. You can purchase them at airport duty-free shops."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Market Recommendations",
-        "description": "Maple syrup, Canadian cheese, and salmon from Loblaws and Metro markets are popular. You can purchase representative Canadian ingredients at affordable prices."
-      },
-      {
-        "title": "Pharmacy Products",
-        "description": "Tylenol, Advil pain relievers, and Buckley's cold medicine are popular at pharmacies. These are over-the-counter medicines available without a prescription."
-      },
-      {
-        "title": "Local Brands",
-        "description": "Tim Hortons coffee and Canadian chocolate are popular. You can find representative Canadian brands."
-      },
-      {
-        "title": "Health Foods",
-        "description": "Canadian berries and nuts make great gifts. You can purchase a variety of Canadian health foods."
-      },
-      {
-        "title": "Convenience Store Products",
-        "description": "Convenience store coffee, energy drinks, and travel snacks are popular. Many convenience stores are open 24 hours."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "Canada uses Type A/B plugs (120V, 60Hz). It uses the same plugs as the United States. Most modern electronics support 110V~240V, so a voltage converter may not be necessary. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Entry Documents",
-        "description": "Korean nationals must apply for an Electronic Travel Authorization (eTA) before entering Canada. The official fee is approximately CA$7, and you can apply on the official Canadian government website."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "It's good to pre-prepare Rogers, Bell, or Telus eSIM/SIM. You can also purchase at the airport, but buying online in advance is often cheaper."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "Toronto uses PRESTO and Vancouver uses Compass, but both accept contactless credit cards and mobile wallets at the adult fare, so short-stay visitors don't need to buy a card."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that covers medical, theft, and travel delay. Medical costs in Canada can be expensive, so insurance is essential."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "Canada is best visited in summer (June-August) and autumn (September-October). Summer has warm weather and is optimal for outdoor activities, while autumn features beautiful fall foliage. Spring (April-May) is when snow melts and flowers bloom, while winter (December-February) is very cold but great for skiing."
-      }
-    ],
     "visa": [
       {
         "title": "eTA 신청 필요",
         "description": "한국인은 캐나다 입국 시 eTA(전자여행허가) 신청이 필요합니다. 관광 목적으로 6개월간 체류 가능하며, 온라인으로 신청할 수 있습니다. 수수료는 약 CA$7이며, 승인까지 보통 몇 분에서 몇 시간 소요됩니다."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "No Visa Required",
-        "description": "US citizens do not need a visa to enter Canada. You can stay for up to 6 months for tourism purposes."
       }
     ],
     "cities": [
@@ -3905,7 +2370,6 @@ export const destinations: Destination[] = [
     "flag": "🇭🇺",
     "languageCode": "hu-HU",
     "summary": "다뉴브 강과 역사가 흐르는 헝가리 여행 준비 가이드.",
-    "summaryEn": "Preparation guide for traveling to Hungary, where the Danube River and history flow.",
     "currency": {
       "code": "HUF",
       "name": "포린트",
@@ -4001,7 +2465,6 @@ export const destinations: Destination[] = [
       },
       {
         "title": "유럽 eSIM",
-        "titleEn": "Europe eSIM",
         "link": "https://link.coupang.com/a/c5Smk3",
         "iframe": "<iframe src=\"https://coupa.ng/ckJrKH\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
       },
@@ -4014,102 +2477,6 @@ export const destinations: Destination[] = [
         "description": "헝가리는 봄(4~6월)과 가을(9~10월)이 가장 여행하기 좋은 시기입니다. 날씨가 온화하고 관광객이 상대적으로 적습니다. 여름(7~8월)은 덥지만 다뉴브 강 유람을 즐기기에 좋고, 겨울(12~2월)은 추우나 크리스마스 마켓을 즐기기에 좋습니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Tipping Culture",
-        "description": "In Hungary, around 10% tipping is common in restaurants. Check if service charge is included in the bill, and if not, leave a tip. For taxis, rounding up the fare is common. For hotel bellboys, 500-1000 forints per bag and 500-1000 forints per day for housekeeping are typical."
-      },
-      {
-        "title": "Greeting Etiquette",
-        "description": "When greeting, shake hands and make eye contact. It's polite to greet in Hungarian with 'Jó napot' (Hello)."
-      },
-      {
-        "title": "Public Transportation",
-        "description": "Always validate your ticket at the machine before boarding public transportation. Failure to validate may result in a high fine for fare evasion."
-      },
-      {
-        "title": "Public Place Etiquette",
-        "description": "Avoid making loud phone calls or shouting in public places. Quiet conversation is preferred."
-      },
-      {
-        "title": "Photography Rules",
-        "description": "Flash photography is prohibited in some museums or castle interiors, and some places completely prohibit photography. Check signage."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Most public restrooms in Hungary are paid, and you often need to order a drink or snack to use restrooms in cafes or restaurants. Restrooms at subway stations are usually paid as well."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Wine",
-        "description": "Tokaji wine and Egri Bikavér, representative Hungarian wines, are popular. Hungary is a world-renowned wine-producing country."
-      },
-      {
-        "title": "Paprika",
-        "description": "Hungarian paprika powder and paprika paste are popular souvenirs. These are essential ingredients in Hungarian cuisine."
-      },
-      {
-        "title": "Hungarian Pottery",
-        "description": "Hungarian traditional ceramics and handicrafts make great gifts. You can find traditional Hungarian craftsmanship."
-      },
-      {
-        "title": "Hungarian Chocolate",
-        "description": "Hungarian chocolate and sweets are popular. You can especially purchase them at traditional confectioneries in Budapest."
-      },
-      {
-        "title": "Duty-Free Items",
-        "description": "Hungarian wine and paprika sets are popular at duty-free shops. You can purchase them at airport duty-free shops."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Market Recommendations",
-        "description": "Paprika powder, honey, and wine from Tesco and Spar supermarkets are popular. Enjoy salami and other meat products locally: many countries, including the US and Korea, ban bringing them home. Check your home country's customs rules before you go."
-      },
-      {
-        "title": "Pharmacy Products",
-        "description": "There are over-the-counter medicines available at Hungarian pharmacies. You can find products available without a prescription."
-      },
-      {
-        "title": "Local Bakeries",
-        "description": "Traditional breads and sweets from local bakeries are popular. You can find traditional Hungarian bread culture."
-      },
-      {
-        "title": "Market Products",
-        "description": "Paprika, honey, and wine purchased at Budapest's Central Market make great gifts. You can purchase a variety of Hungarian specialties."
-      },
-      {
-        "title": "Convenience Store Products",
-        "description": "Convenience store coffee, energy drinks, and travel snacks are popular. Many convenience stores are open 24 hours."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "Hungary uses Type C/F plugs (230V, 50Hz). You'll need a European-style plug. Most modern electronics support 110V~240V, so a voltage converter may not be necessary. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Transportation Booking",
-        "description": "It's good to save the Hungarian Railway MÁV app and mobile tickets. Booking online in advance can get you discounts."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "In Budapest, you can purchase a Budapest Card or BKK daily/multi-trip tickets. These work on subways, buses, and trams. The Budapest Card also offers discounts at major tourist attractions. Tickets must be validated at the machine before boarding."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "It's good to prepare a European eSIM or a SIM from a Hungarian carrier such as Telekom, Yettel, or One (formerly Vodafone). You can also buy one at the airport, but buying online in advance is often cheaper."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that covers medical, theft, and travel delay. Medical costs in Hungary can be expensive, so insurance is essential."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "Hungary is best visited in spring (April-June) and autumn (September-October). The weather is mild and there are fewer tourists. Summer (July-August) is hot but great for Danube River cruises, while winter (December-February) is cold but great for Christmas markets."
-      }
-    ],
     "visa": [
       {
         "title": "무비자 입국",
@@ -4118,16 +2485,6 @@ export const destinations: Destination[] = [
       {
         "title": "EES 출입국 등록",
         "description": "2026년 4월부터 솅겐 지역 출입국 시스템(EES)이 전면 시행되어, 처음 입국할 때 여권 정보와 얼굴 사진·지문을 등록합니다. 여권 도장 대신 전자 기록이 남으며, 첫 입국 때는 심사가 길어질 수 있으니 여유 있게 이동하시기 바랍니다. 사전 여행허가제(ETIAS)는 아직 시행되지 않았고 공식 시작일도 정해지지 않았습니다. ETIAS 신청을 유료로 대행한다는 사이트에 주의하시고, 출발 전 EU 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa-Free Entry",
-        "description": "US citizens can stay in the Schengen area (including Hungary) visa-free for up to 90 days in any 180-day period for tourism. Your passport must be valid for at least 3 months beyond your planned departure from the Schengen area and must have been issued within the last 10 years. Border officers may ask to see a return or onward ticket."
-      },
-      {
-        "title": "EES Border Registration",
-        "description": "Since April 2026, the Schengen Entry/Exit System (EES) records your passport details, facial image, and fingerprints at your first entry, replacing passport stamps. Allow extra time at the border on your first trip. The ETIAS travel authorization has not launched yet and has no official start date, so be wary of sites charging for ETIAS applications. Check the official EU site (travel-europe.europa.eu) before you go."
       }
     ],
     "cities": [
@@ -4175,7 +2532,6 @@ export const destinations: Destination[] = [
     "flag": "🇨🇭",
     "languageCode": "de-CH",
     "summary": "알프스와 호수가 어우러진 스위스 여행 준비 가이드.",
-    "summaryEn": "Preparation guide for traveling to Switzerland, where the Alps and lakes blend together.",
     "currency": {
       "code": "CHF",
       "name": "스위스 프랑",
@@ -4271,7 +2627,6 @@ export const destinations: Destination[] = [
       },
       {
         "title": "유럽 eSIM",
-        "titleEn": "Europe eSIM",
         "link": "https://link.coupang.com/a/c5Smk3",
         "iframe": "<iframe src=\"https://coupa.ng/ckJrKH\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
       },
@@ -4284,102 +2639,6 @@ export const destinations: Destination[] = [
         "description": "스위스는 여름(6~8월)과 겨울(12~2월)이 가장 여행하기 좋은 시기입니다. 여름에는 날씨가 따뜻하고 하이킹, 호수 수영 등 야외 활동에 최적이며, 겨울에는 알프스 스키 리조트가 세계적으로 유명합니다. 봄(4~6월)과 가을(9~10월)도 온화하고 단풍이 아름다워 여행하기 좋습니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Tipping Culture",
-        "description": "In Switzerland, service charges are included in the bill, so tipping is not mandatory. If you're satisfied with the service, leaving a small tip (5-10%) is common. For taxis, rounding up the fare is typical. For hotel bellboys, 2-5 francs per bag and 2-5 francs per day for housekeeping are typical."
-      },
-      {
-        "title": "Punctuality",
-        "description": "Swiss people take punctuality very seriously. Be careful not to be late for appointments."
-      },
-      {
-        "title": "Public Place Etiquette",
-        "description": "Avoid making loud phone calls or shouting in public places. Quiet conversation is preferred, and people are sensitive to noise."
-      },
-      {
-        "title": "Public Transportation",
-        "description": "Ticket checks are frequent on public transportation, so always carry your ticket. Fines for fare evasion are high, so be careful."
-      },
-      {
-        "title": "Environmental Protection",
-        "description": "Switzerland is very sensitive to environmental protection, so be thorough with waste separation. Recycling is well developed."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Most public restrooms in Switzerland are paid, and you often need to order a drink or snack to use restrooms in cafes or restaurants. Restrooms at subway stations are usually paid as well."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Swiss Chocolate",
-        "description": "Swiss chocolates such as Lindt, Cailler, Frey, and Läderach are popular souvenirs. Supermarkets also carry many brands and flavors at lower prices."
-      },
-      {
-        "title": "Swiss Watches",
-        "description": "Swiss watches like Rolex, Omega, and Swatch are popular. Switzerland is a world-renowned watchmaking country."
-      },
-      {
-        "title": "Swiss Cheese",
-        "description": "Swiss cheeses like Gruyère, Emmental, and Appenzeller make great gifts. These are representative Swiss specialties."
-      },
-      {
-        "title": "Swiss Army Knife",
-        "description": "Victorinox Swiss Army knives are popular: practical, high quality, and some shops offer engraving. Knives can't go in carry-on luggage, so pack them in checked baggage."
-      },
-      {
-        "title": "Duty-Free Items",
-        "description": "Swiss chocolate sets and watches are popular at duty-free shops. You can purchase them at airport duty-free shops."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Market Recommendations",
-        "description": "Swiss cheese, chocolate, and yogurt from Coop and Migros markets are popular. You can purchase representative Swiss ingredients at affordable prices."
-      },
-      {
-        "title": "Pharmacy Products",
-        "description": "There are over-the-counter medicines available at Swiss pharmacies. You can find products available without a prescription."
-      },
-      {
-        "title": "Local Bakeries",
-        "description": "Traditional breads and sweets from local bakeries are popular. You can find traditional Swiss bread culture."
-      },
-      {
-        "title": "Market Products",
-        "description": "Cheese, honey, and wine purchased at local markets make great gifts. You can purchase a variety of Swiss specialties."
-      },
-      {
-        "title": "Convenience Store Products",
-        "description": "Convenience stores sell coffee, drinks, and snacks. Swiss shop hours are short and most shops close on Sundays, so use station stores like Coop Pronto, Migrolino, or Avec in the evening or on Sundays."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "Switzerland uses Type J sockets (230V, 50Hz). Slim two-pin Europlugs (Type C) usually fit, but standard European Schuko (Type F) plugs and US plugs do not, so bring a Swiss Type J adapter. Most modern electronics support 110–240V; check your device before traveling."
-      },
-      {
-        "title": "Transportation Booking",
-        "description": "It's good to save the Swiss Railway SBB app and mobile tickets. Booking online in advance can get you discounts."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "A Swiss Travel Pass gives unlimited travel on trains, buses, and boats for a set period, and cities also sell day tickets. Buy your ticket in the SBB app or at a machine before boarding. No validation is needed, but riding without a ticket results in a fine."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "It's good to prepare European eSIM or Swisscom, Sunrise eSIM/SIM. You can also purchase at the airport, but buying online in advance is often cheaper."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that covers medical, theft, and travel delay. Medical costs in Switzerland are very expensive, so insurance is essential."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "Switzerland is best visited in summer (June-August) and winter (December-February). Summer has warm weather and is optimal for hiking, lake swimming, and other outdoor activities, while winter features world-famous Alpine ski resorts. Spring (April-June) and autumn (September-October) are also mild with beautiful fall foliage, making them great for travel."
-      }
-    ],
     "visa": [
       {
         "title": "무비자 입국",
@@ -4388,16 +2647,6 @@ export const destinations: Destination[] = [
       {
         "title": "EES 출입국 등록",
         "description": "2026년 4월부터 솅겐 지역 출입국 시스템(EES)이 전면 시행되어, 처음 입국할 때 여권 정보와 얼굴 사진·지문을 등록합니다. 여권 도장 대신 전자 기록이 남으며, 첫 입국 때는 심사가 길어질 수 있으니 여유 있게 이동하시기 바랍니다. 사전 여행허가제(ETIAS)는 아직 시행되지 않았고 공식 시작일도 정해지지 않았습니다. ETIAS 신청을 유료로 대행한다는 사이트에 주의하시고, 출발 전 EU 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa-Free Entry",
-        "description": "US citizens can stay in the Schengen area (including Switzerland) visa-free for up to 90 days in any 180-day period for tourism. Your passport must be valid for at least 3 months beyond your planned departure from the Schengen area and must have been issued within the last 10 years. Border officers may ask to see a return or onward ticket."
-      },
-      {
-        "title": "EES Border Registration",
-        "description": "Since April 2026, the Schengen Entry/Exit System (EES) records your passport details, facial image, and fingerprints at your first entry, replacing passport stamps. Allow extra time at the border on your first trip. The ETIAS travel authorization has not launched yet and has no official start date, so be wary of sites charging for ETIAS applications. Check the official EU site (travel-europe.europa.eu) before you go."
       }
     ],
     "cities": [
@@ -4459,7 +2708,6 @@ export const destinations: Destination[] = [
     "flag": "🇳🇱",
     "languageCode": "nl-NL",
     "summary": "운하와 튤립이 아름다운 네덜란드 여행을 위한 실용 가이드.",
-    "summaryEn": "Practical guide for traveling to the Netherlands, beautiful with canals and tulips.",
     "currency": {
       "code": "EUR",
       "name": "유로",
@@ -4551,7 +2799,6 @@ export const destinations: Destination[] = [
       },
       {
         "title": "유럽 eSIM",
-        "titleEn": "Europe eSIM",
         "link": "https://link.coupang.com/a/c5Smk3",
         "iframe": "<iframe src=\"https://coupa.ng/ckJrKH\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
       },
@@ -4568,102 +2815,6 @@ export const destinations: Destination[] = [
         "description": "네덜란드는 봄(4~5월)과 여름(6~8월)이 가장 여행하기 좋은 시기입니다. 봄에는 튤립 축제가 열리고, 여름에는 날씨가 따뜻하여 야외 활동을 즐기기 좋습니다. 가을(9~10월)과 겨울(12~2월)은 비가 많고 날씨가 흐리지만, 실내 관광지가 많아 여행하기 좋습니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Direct Communication Style",
-        "description": "Dutch people prefer very direct and honest conversations. This is not rudeness but a cultural characteristic. Understand that they communicate politely but directly."
-      },
-      {
-        "title": "Tipping Culture",
-        "description": "In the Netherlands, service charges are included in the bill, so tipping is not mandatory. If you're satisfied with the service, leaving a small tip (5~10%) is common. At cafes, rounding up is sufficient."
-      },
-      {
-        "title": "Bicycle Culture",
-        "description": "The Netherlands is a cycling paradise. Respect bicycle lanes and be careful not to encroach on bicycle paths. If you rent a bicycle, make sure to understand traffic rules."
-      },
-      {
-        "title": "Public Place Etiquette",
-        "description": "Avoid making phone calls or shouting loudly in public places. They prefer quiet conversations, especially on public transportation."
-      },
-      {
-        "title": "Punctuality",
-        "description": "Dutch people value time very highly. It's important to arrive exactly on time for appointments, and it's good to contact in advance if you're going to be late."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Public and train-station toilets in the Netherlands are usually paid, and metro stations rarely have toilets. Café and restaurant toilets are generally for customers, so order something first."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Delft Blue Pottery",
-        "description": "Delft Blue, the representative pottery of the Netherlands, is a popular souvenir. Traditional blue-patterned pottery products make great gifts."
-      },
-      {
-        "title": "Tulip Bulbs",
-        "description": "Tulip bulbs, a symbol of the Netherlands, are popular. You can purchase them at the airport, but check quarantine regulations when importing to Korea."
-      },
-      {
-        "title": "Cheese",
-        "description": "Dutch cheeses like Gouda and Edam are representative souvenirs. You can find various types and flavors."
-      },
-      {
-        "title": "Clogs (Wooden Shoes)",
-        "description": "Traditional Dutch wooden shoes called clogs are popular. You can purchase both decorative and practical products."
-      },
-      {
-        "title": "Stroopwafels",
-        "description": "Stroopwafels, a representative Dutch cookie, make great gifts. They're sold in various flavors and packaging."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Albert Heijn Market",
-        "description": "You can purchase cheese, dairy products, and stroopwafels at affordable prices at Albert Heijn, a large Dutch supermarket."
-      },
-      {
-        "title": "Pharmacy Products",
-        "description": "There are over-the-counter medicines available at Dutch pharmacies. You can find products available without a prescription."
-      },
-      {
-        "title": "Local Bakeries",
-        "description": "Traditional breads and sweets from local bakeries are popular. You can experience traditional Dutch bread culture."
-      },
-      {
-        "title": "Cheese Shops",
-        "description": "You can purchase various Dutch cheeses at specialty cheese shops. It's great because you can try before buying."
-      },
-      {
-        "title": "Convenience Store Products",
-        "description": "Convenience store coffee, energy drinks, and travel snacks are popular. Dutch convenience stores sell a variety of products."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "The Netherlands uses Type C/F plugs (230V, 50Hz). You'll need a European-style plug. Most modern electronics support 110V~240V, so a voltage converter may not be necessary. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "You can tap a contactless bank card or phone (OVpay) on trains, metros, trams and buses across the Netherlands. Always check in and check out with the same card. An anonymous OV-chipkaart is still sold at station machines, but it costs an extra card fee."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "You can pre-purchase a European eSIM or buy a local SIM at the airport. The Netherlands has well-developed WiFi, so you can use free WiFi in many places."
-      },
-      {
-        "title": "Bicycle Rental",
-        "description": "It's good to rent a bicycle when traveling in the Netherlands. Many cities offer bicycle rental services, allowing you to travel like locals."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that covers medical, theft, and travel delay. Medical costs in the Netherlands are expensive, so insurance is important."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "The Netherlands is best visited in spring (April-May) and summer (June-August). Spring features tulip festivals, and summer has warm weather perfect for outdoor activities. Autumn (September-October) and winter (December-February) are rainy and cloudy, but there are many indoor attractions making it good for travel."
-      }
-    ],
     "visa": [
       {
         "title": "무비자 입국",
@@ -4672,16 +2823,6 @@ export const destinations: Destination[] = [
       {
         "title": "EES 출입국 등록",
         "description": "2026년 4월부터 솅겐 지역 출입국 시 여권 도장 대신 EES(출입국 시스템)에 얼굴 사진과 지문(만 12세 미만은 지문 제외)이 등록됩니다. 첫 입국 시 등록 절차로 대기 시간이 길어질 수 있습니다. ETIAS(유럽 사전 여행 허가)는 아직 시행되지 않았고 공식 시행일도 정해지지 않아 지금은 신청할 필요가 없습니다. 유료 대행 사이트에 주의하시고, 출발 전 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa-Free Entry",
-        "description": "US citizens can stay in the Schengen area (including the Netherlands) visa-free for up to 90 days in any 180-day period. Your passport must be valid for at least 3 months beyond your planned departure from the Schengen area and issued within the last 10 years (6 months' validity is recommended). Border officers may ask for a return or onward ticket, accommodation details and proof of sufficient funds."
-      },
-      {
-        "title": "EES Border Registration",
-        "description": "Since April 2026, the Entry/Exit System (EES) records your face and fingerprints (no fingerprints for children under 12) instead of stamping your passport. Expect longer lines on your first entry. ETIAS (the EU travel authorization) has not launched and has no official start date, so you do not need it yet. Avoid paid third-party sites and check the official site (travel-europe.europa.eu) before you go."
       }
     ],
     "cities": [
@@ -4737,7 +2878,6 @@ export const destinations: Destination[] = [
     "flag": "🇵🇹",
     "languageCode": "pt-PT",
     "summary": "태양과 해안이 아름다운 포르투갈 여행을 위한 가이드.",
-    "summaryEn": "Guide for traveling to Portugal, beautiful with sun and coastline.",
     "currency": {
       "code": "EUR",
       "name": "유로",
@@ -4829,7 +2969,6 @@ export const destinations: Destination[] = [
       },
       {
         "title": "유럽 eSIM",
-        "titleEn": "Europe eSIM",
         "link": "https://link.coupang.com/a/c5Smk3",
         "iframe": "<iframe src=\"https://coupa.ng/ckJrKH\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
       },
@@ -4842,98 +2981,6 @@ export const destinations: Destination[] = [
         "description": "포르투갈은 봄(4~6월)과 가을(9~10월)이 가장 여행하기 좋은 시기입니다. 날씨가 온화하고 관광객이 적어 편안하게 여행할 수 있습니다. 여름(7~8월)은 덥지만 해변을 즐기기 좋고, 겨울(12~2월)은 온화하지만 비가 많을 수 있습니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Tipping Culture",
-        "description": "Tipping is optional in Portugal. A service charge (serviço) is not usually added, so if you were happy, leaving 5–10% or rounding up is enough; at cafes, rounding up is sufficient. Bread and starters placed on the table (couvert) are charged if you eat them, so send them back if you don't want them."
-      },
-      {
-        "title": "Meal Times",
-        "description": "Portuguese meal times are later than in Korea. Lunch is usually around 1-2 PM, and dinner starts around 8-9 PM. Restaurants usually open after 7:30 PM."
-      },
-      {
-        "title": "Greeting Etiquette",
-        "description": "Portuguese people prefer warm and friendly greetings. A handshake is standard for first meetings and formal settings; among acquaintances, a light kiss on each cheek (beijinho) is common."
-      },
-      {
-        "title": "Public Place Etiquette",
-        "description": "Avoid making phone calls or shouting loudly in public places. They prefer quiet conversations, especially in churches and museums."
-      },
-      {
-        "title": "Public Transportation",
-        "description": "Public transportation in Portugal is clean and safe. In Lisbon and Porto, you can purchase transportation cards to use subways, buses, and trams. Tickets must be validated."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Public restrooms in Portugal are mostly paid, and to use restrooms in cafes or restaurants, you often need to order a drink or simple food. Subway station restrooms are usually paid as well."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Portuguese Wine",
-        "description": "Port wine, Vinho Verde, and other representative Portuguese wines are popular souvenirs. You can find various price ranges and qualities."
-      },
-      {
-        "title": "Azulejo Tiles",
-        "description": "Azulejo, traditional Portuguese tiles, are popular. Small tile products or items with tile patterns make great gifts."
-      },
-      {
-        "title": "Cork Products",
-        "description": "Portugal is the world's largest cork producer. Cork wallets, bags, shoes, and various cork products are popular."
-      },
-      {
-        "title": "Pastel de Nata",
-        "description": "Pastel de Nata (egg tart), a representative Portuguese pastry, makes a great gift. You can also purchase them at the airport."
-      },
-      {
-        "title": "Olive Oil",
-        "description": "High-quality Portuguese olive oil is popular. There are various brands and price ranges available at local markets."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Market Recommendations",
-        "description": "You can purchase olive oil, wine, cheese, and canned goods at affordable prices at large supermarkets like Pingo Doce and Continente."
-      },
-      {
-        "title": "Pharmacy Products",
-        "description": "There are over-the-counter medicines available at Portuguese pharmacies. You can find products available without a prescription."
-      },
-      {
-        "title": "Local Bakeries",
-        "description": "Traditional breads and sweets from local bakeries are popular. You can experience traditional Portuguese bread culture."
-      },
-      {
-        "title": "Market Products",
-        "description": "Fresh fruits, vegetables, and fish purchased at local markets are good. You can purchase various Portuguese ingredients."
-      },
-      {
-        "title": "Convenience Store Products",
-        "description": "Convenience store coffee, energy drinks, and travel snacks are popular. Portuguese convenience stores sell a variety of products."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "Portugal uses Type C/F plugs (230V, 50Hz). You'll need a European-style plug. Most modern electronics support 110V~240V, so a voltage converter may not be necessary. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "In Lisbon, use the rechargeable navegante ocasional card (formerly Viva Viagem); in Porto, use the Andante card. Buy and top them up at metro or airport ticket machines. If you plan to visit many sights in Lisbon, the Lisboa Card (24/48/72 hours) bundles transport with attraction entry."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "You can pre-purchase a European eSIM or buy a local SIM at the airport. Portugal has well-developed WiFi, so you can use free WiFi in many places."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that covers medical, theft, and travel delay. Medical costs in Portugal are reasonable, but insurance is still safe to have."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "Portugal is best visited in spring (April-June) and autumn (September-October). The weather is mild and there are fewer tourists, making it comfortable for travel. Summer (July-August) is hot but great for beaches, while winter (December-February) is mild but can be rainy."
-      }
-    ],
     "visa": [
       {
         "title": "무비자 입국",
@@ -4942,16 +2989,6 @@ export const destinations: Destination[] = [
       {
         "title": "EES 출입국 등록",
         "description": "2026년 4월부터 솅겐 지역 출입국 시스템(EES)이 전면 시행되어, 처음 입국할 때 여권 정보와 얼굴 사진·지문을 등록합니다. 여권 도장 대신 전자 기록이 남으며, 첫 입국 때는 심사가 길어질 수 있으니 여유 있게 이동하시기 바랍니다. 사전 여행허가제(ETIAS)는 아직 시행되지 않았고 공식 시작일도 정해지지 않았습니다. ETIAS 신청을 유료로 대행한다는 사이트에 주의하시고, 출발 전 EU 공식 사이트(travel-europe.europa.eu)에서 확인하세요."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa-Free Entry",
-        "description": "US citizens can stay in the Schengen area (including Portugal) visa-free for up to 90 days in any 180-day period for tourism. Your passport must be valid for at least 3 months beyond your planned departure from the Schengen area and must have been issued within the last 10 years. Border officers may ask to see a return or onward ticket."
-      },
-      {
-        "title": "EES Border Registration",
-        "description": "Since April 2026, the Schengen Entry/Exit System (EES) records your passport details, facial image, and fingerprints at your first entry, replacing passport stamps. Allow extra time at the border on your first trip. The ETIAS travel authorization has not launched yet and has no official start date, so be wary of sites charging for ETIAS applications. Check the official EU site (travel-europe.europa.eu) before you go."
       }
     ],
     "cities": [
@@ -5008,7 +3045,6 @@ export const destinations: Destination[] = [
     "flag": "🇵🇭",
     "languageCode": "fil-PH",
     "summary": "열대 해안과 따뜻한 사람들이 있는 필리핀 여행 가이드.",
-    "summaryEn": "Guide for traveling to the Philippines, with tropical coasts and warm people.",
     "currency": {
       "code": "PHP",
       "name": "필리핀 페소",
@@ -5100,7 +3136,6 @@ export const destinations: Destination[] = [
       },
       {
         "title": "필리핀 eSIM",
-        "titleEn": "Philippines eSIM",
         "link": "https://link.coupang.com/a/c5SjcD",
         "iframe": "<iframe src=\"https://coupa.ng/ckJrEU\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
       },
@@ -5117,102 +3152,6 @@ export const destinations: Destination[] = [
         "description": "필리핀은 건기(11월~4월)가 가장 여행하기 좋은 시기입니다. 날씨가 맑고 습도가 낮아 편안하게 여행할 수 있습니다. 우기(5월~10월)는 비가 많지만 호텔 가격이 저렴합니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Tipping Culture",
-        "description": "Tipping is common in the Philippines. It's customary to leave about 10% tip at restaurants, and rounding up is sufficient for taxis. Hotel bellboys typically receive 20~50 pesos per bag."
-      },
-      {
-        "title": "Greeting Etiquette",
-        "description": "Filipinos prefer very friendly and warm greetings. There's a traditional greeting called 'Mano po' where you place an elder's hand on your forehead, and generally greeting with a smile is good."
-      },
-      {
-        "title": "Time Concept",
-        "description": "The Philippines has a flexible time concept called 'Filipino Time'. It's common to have some flexibility rather than arriving exactly on time, but it's good to be punctual for official appointments."
-      },
-      {
-        "title": "Public Place Etiquette",
-        "description": "Making phone calls loudly in public places is common, but it's polite to be quiet in places like churches and museums."
-      },
-      {
-        "title": "Photography",
-        "description": "Filipinos are very friendly about photography, but it's good to ask for permission before taking photos. Especially when taking photos of children, getting parental permission is important."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Restrooms in malls and restaurants are usually free, but some public and terminal toilets charge a small fee. Many lack toilet paper, so carry tissues, and in many places used paper goes in the bin."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Pearl Products",
-        "description": "The Philippines is a world-renowned pearl producer. Various pearl products like necklaces, earrings, and rings are popular."
-      },
-      {
-        "title": "Banana Chips",
-        "description": "Banana chips, a representative Filipino snack, make great gifts. They're sold in various flavors and packaging."
-      },
-      {
-        "title": "Mango Products",
-        "description": "Mango dried, mango juice, mango candy, and other Philippine mango products are popular. Philippine mangoes are world-famous."
-      },
-      {
-        "title": "Coconut Products",
-        "description": "Various coconut products like coconut oil, coconut soap, and coconut candy make great gifts."
-      },
-      {
-        "title": "Handmade Products",
-        "description": "Traditional Filipino handicrafts like baskets, mats, and fabric products are popular. You can find regionally unique products."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Market Recommendations",
-        "description": "You can purchase mango products, banana chips, and coconut products at affordable prices at large supermarkets like SM Supermarket and Robinsons."
-      },
-      {
-        "title": "Pharmacy Products",
-        "description": "There are over-the-counter medicines available at Philippine pharmacies. You can find products available without a prescription."
-      },
-      {
-        "title": "Local Fruits",
-        "description": "Fresh tropical fruits like mangoes, papayas, and coconuts purchased at markets are popular. You can experience various Philippine fruits."
-      },
-      {
-        "title": "Convenience Store Products",
-        "description": "You can purchase simple food and drinks at convenience stores like 7-Eleven and Ministop. Many convenience stores are open 24 hours."
-      },
-      {
-        "title": "Market Products",
-        "description": "Fresh seafood, fruits, and vegetables purchased at local markets are good. You can purchase various Philippine ingredients."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "The Philippines uses Type A/B/C plugs (220V, 60Hz). You'll need a US-style plug. Most modern electronics support 110V~240V, so a voltage converter may not be necessary. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "In Manila, you can purchase a Beep card to use subways, buses, and trains. They can be purchased and recharged at convenience stores or stations."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "You can pre-purchase a Philippine eSIM or buy a local SIM at the airport. Major carriers include Globe and Smart, and you can purchase directly at the airport."
-      },
-      {
-        "title": "Cash Preparation",
-        "description": "The Philippines is still a cash-based society, so small cash is needed. Check convenience store ATM locations or exchange at the airport."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that covers medical, theft, and travel delay. Medical costs in the Philippines are reasonable, but insurance is still safe to have."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "The Philippines is best visited during the dry season (November-April). The weather is clear and humidity is low, making it comfortable for travel. The rainy season (May-October) has more rain but hotel prices are lower."
-      }
-    ],
     "visa": [
       {
         "title": "무비자 입국",
@@ -5221,16 +3160,6 @@ export const destinations: Destination[] = [
       {
         "title": "eTravel 등록 필수",
         "description": "필리핀에 입국하는 모든 외국인은 도착 전 72시간 이내에 공식 사이트(etravel.gov.ph)에서 eTravel을 등록하고 QR코드를 받아야 합니다. 등록은 무료이며 입국할 때마다 새로 해야 합니다. 비용을 요구하는 대행 사이트에 주의하시고, 출발 전 공식 사이트에서 확인하세요."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa-Free Entry",
-        "description": "US citizens can enter the Philippines visa-free for up to 30 days for tourism. Your passport must be valid for at least 6 months beyond your stay, and you need a return or onward ticket departing within 30 days. Extensions beyond 30 days are handled by the Bureau of Immigration."
-      },
-      {
-        "title": "eTravel Registration",
-        "description": "All foreign arrivals must register on eTravel (etravel.gov.ph) within 72 hours before arrival and show the QR code. Registration is free and required for every entry. Beware of look-alike sites that charge a fee, and check the official site before you go."
       }
     ],
     "cities": [
@@ -5289,7 +3218,6 @@ export const destinations: Destination[] = [
     "flag": "🇻🇳",
     "languageCode": "vi-VN",
     "summary": "풍부한 역사와 맛있는 음식이 있는 베트남 여행 가이드.",
-    "summaryEn": "Guide for traveling to Vietnam, with rich history and delicious food.",
     "currency": {
       "code": "VND",
       "name": "베트남 동",
@@ -5381,7 +3309,6 @@ export const destinations: Destination[] = [
       },
       {
         "title": "베트남 eSIM",
-        "titleEn": "Vietnam eSIM",
         "link": "https://link.coupang.com/a/c5Sgws",
         "iframe": "<iframe src=\"https://coupa.ng/ckJrye\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
       },
@@ -5398,112 +3325,10 @@ export const destinations: Destination[] = [
         "description": "베트남은 남북으로 길어 지역마다 날씨가 다릅니다. 하노이 등 북부는 10월~4월이 선선하고(12월~2월은 쌀쌀함), 다낭 등 중부는 2월~8월이 맑은 편이며 9월~12월은 비와 태풍이 잦습니다. 호치민 등 남부는 12월~4월 건기가 여행하기 좋습니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Tipping Culture",
-        "description": "Tipping is not common in Vietnam, but it's good to leave a small tip if you're satisfied with the service. About 5~10% at restaurants and rounding up for taxis is sufficient. For hotel bellboys, 20,000~50,000 dong per bag is good."
-      },
-      {
-        "title": "Greeting Etiquette",
-        "description": "Vietnamese people traditionally use 'Chào' with both hands together. It's important to show respect when greeting elders, and generally greeting with a smile is good."
-      },
-      {
-        "title": "Shoe Etiquette",
-        "description": "In Vietnam, it's common to remove shoes when entering homes or temples. It's polite to organize shoes neatly in the designated area."
-      },
-      {
-        "title": "Public Place Etiquette",
-        "description": "Making phone calls loudly in public places is common, but it's polite to be quiet in places like temples and museums."
-      },
-      {
-        "title": "Photography",
-        "description": "Vietnamese people are friendly about photography, but it's good to ask for permission before taking photos. Be careful especially when photographing temples or traditional buildings."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Restrooms in malls, cafes, and restaurants are usually free, while some public toilets at sights and parks charge a small fee. Carry tissues, as some have none, and in many places used paper goes in the bin."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Ao Dai",
-        "description": "Ao Dai, the traditional Vietnamese dress, is a popular souvenir. You can find various colors and designs."
-      },
-      {
-        "title": "Coffee",
-        "description": "Vietnamese coffee is world-famous. Various coffee products like Robusta beans, coffee filters, and coffee capsules are popular."
-      },
-      {
-        "title": "Lacquer Products",
-        "description": "Lacquer (lacquerware) products, traditional Vietnamese crafts, make great gifts. You can purchase various lacquer products like plates, bowls, and decorations."
-      },
-      {
-        "title": "Silk Products",
-        "description": "Vietnamese silk scarves, dresses, and bags are popular. You can find various silk products in Hanoi and Ho Chi Minh City."
-      },
-      {
-        "title": "Incense",
-        "description": "Traditional Vietnamese incense makes a great gift. You can purchase various scents of incense and incense sticks."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Market Recommendations",
-        "description": "You can purchase coffee, incense, and lacquer products at affordable prices at large supermarkets like WinMart (formerly VinMart) and Co.opmart."
-      },
-      {
-        "title": "Pharmacy Products",
-        "description": "There are over-the-counter medicines available at Vietnamese pharmacies. You can find products available without a prescription."
-      },
-      {
-        "title": "Local Fruits",
-        "description": "Fresh tropical fruits purchased at markets are popular. You can experience various Vietnamese fruits like dragon fruit, rambutan, and mangosteen."
-      },
-      {
-        "title": "Convenience Store Products",
-        "description": "You can purchase simple food and drinks at convenience stores like Circle K and GS25. Many convenience stores are open 24 hours."
-      },
-      {
-        "title": "Market Products",
-        "description": "Fresh seafood, fruits, and vegetables purchased at local markets are good. You can purchase various Vietnamese ingredients."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "Vietnam uses Type A/C plugs (220V, 50Hz). You'll need a US-style or European-style plug. Most modern electronics support 110V~240V, so a voltage converter may not be necessary. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Public Transport",
-        "description": "Ho Chi Minh City's Metro Line 1 opened in December 2024, and Hanoi runs urban rail lines 2A and 3. City buses mostly accept cash, and many visitors use ride-hailing apps such as Grab or Xanh SM."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "You can pre-purchase a Vietnamese eSIM or buy a local SIM at the airport. Major carriers include Viettel and Vinaphone, and you can purchase directly at the airport."
-      },
-      {
-        "title": "Cash Preparation",
-        "description": "Vietnam is still a cash-based society, so small cash is needed. Check convenience store ATM locations or exchange at the airport."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that covers medical, theft, and travel delay. Medical costs in Vietnam are reasonable, but insurance is still safe to have."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "Vietnam's weather varies by region. The north (Hanoi) is pleasant from about October to April, with chilly days in December–February; central Vietnam (Da Nang) is best around February–August, with heavy rain and typhoons in September–December; the south (Ho Chi Minh City) is best in the December–April dry season."
-      }
-    ],
     "visa": [
       {
         "title": "무비자 입국",
         "description": "한국인은 입국일로부터 최대 45일간 무비자로 체류할 수 있습니다. 여권 유효기간이 6개월 이상 남아 있어야 하며, 귀국 또는 제3국행 항공권을 요구받을 수 있습니다. 45일을 넘게 체류하려면 베트남 출입국관리국 공식 사이트(evisa.gov.vn)에서 최대 90일 전자비자를 미리 신청해야 합니다. 비자 수수료는 바뀔 수 있으니 출발 전 공식 사이트에서 확인하세요."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "E-Visa Required",
-        "description": "US citizens need a visa to enter Vietnam. Apply online for an e-visa on the official portal (evisa.gov.vn); it allows stays of up to 90 days with single or multiple entry, and processing usually takes about 3–5 business days. Your passport should be valid for at least 6 months. Avoid look-alike sites that charge extra, and check the official site for current fees before you go."
       }
     ],
     "cities": [
@@ -5561,7 +3386,6 @@ export const destinations: Destination[] = [
     "flag": "🇦🇺",
     "languageCode": "en-AU",
     "summary": "다양한 자연 경관과 현대적인 도시를 갖춘 호주 여행 가이드.",
-    "summaryEn": "Guide for traveling to Australia, with diverse natural landscapes and modern cities.",
     "currency": {
       "code": "AUD",
       "name": "호주 달러",
@@ -5664,112 +3488,10 @@ export const destinations: Destination[] = [
         "description": "호주는 계절이 반대이므로, 한국의 겨울(호주의 여름, 12월~2월)이 가장 여행하기 좋은 시기입니다. 날씨가 따뜻하고 해변을 즐기기에 좋습니다. 가을(3월~5월)과 봄(9월~11월)도 날씨가 좋아 여행하기 적합합니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Tipping Culture",
-        "description": "Tipping is not common in Australia. You can leave about 10% tip at restaurants if you're satisfied with the service, but it's not mandatory. Rounding up for taxis is sufficient. For hotel bellboys, AU$1~2 per bag is sometimes given."
-      },
-      {
-        "title": "Greeting Etiquette",
-        "description": "Australians prefer casual and friendly greetings. Casual greetings like 'G'day' or 'How are you?' are common, and handshakes or hugs are naturally accepted."
-      },
-      {
-        "title": "Public Place Etiquette",
-        "description": "In Australia, it's good to avoid making loud phone calls in public places. It's polite to be quiet on public transportation, especially during morning rush hours."
-      },
-      {
-        "title": "Environmental Protection",
-        "description": "Australia is very sensitive to environmental protection. Don't litter, and it's important to keep beaches and parks especially clean. It's good to minimize the use of single-use plastics."
-      },
-      {
-        "title": "Wildlife",
-        "description": "Australia has many unique wild animals. Don't feed animals and it's important to maintain a safe distance. Be careful especially when encountering animals like kangaroos or koalas."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Public restrooms in Australia are mostly free and clean. You can easily find them at shopping malls, parks, and beaches. It's common to flush toilet paper down the toilet."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Wool Products",
-        "description": "Australian wool products are popular. You can purchase various wool products like sweaters, blankets, and boots. Merino wool products are especially famous for their high quality."
-      },
-      {
-        "title": "Opal",
-        "description": "Australia is the world's largest producer of opals. Opal jewelry and accessories make great souvenirs. It's good to purchase with an authenticity certificate."
-      },
-      {
-        "title": "Tea Tree Oil",
-        "description": "Tea tree oil from Australia is popular. It has excellent antibacterial effects and can be purchased as various skincare products."
-      },
-      {
-        "title": "Vegemite",
-        "description": "Vegemite, a representative Australian food, makes a great gift. It's a fermented food spread on toast, a traditional food that Australians enjoy."
-      },
-      {
-        "title": "Wine",
-        "description": "Australia is a world-class wine producer. Wines from major wine regions like Barossa, Hunter Valley, and Margaret River are popular."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Supermarket Recommendations",
-        "description": "You can purchase Vegemite, Tim Tam cookies, Australian honey, and wine at large supermarkets like Woolworths and Coles. Private label products also offer good value."
-      },
-      {
-        "title": "Pharmacy Products",
-        "description": "You can purchase over-the-counter medicines at pharmacies like Chemist Warehouse and Priceline. Many products are available without a prescription."
-      },
-      {
-        "title": "Convenience Store Products",
-        "description": "You can purchase simple food and drinks at convenience stores like 7-Eleven and BP Connect. Many convenience stores are open 24 hours."
-      },
-      {
-        "title": "Duty-Free Products",
-        "description": "You can purchase Australian wine, wool products, and opals at airport duty-free shops. You can receive duty-free benefits, making prices cheaper."
-      },
-      {
-        "title": "Market Products",
-        "description": "You can purchase fresh fruits, vegetables, and seafood at local markets like Queen Victoria Market (Melbourne) and Paddy's Market (Sydney)."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "Australia uses Type I sockets (230V, 50Hz). Bring a Type I adapter. Many modern electronics support 110V~240V, so a voltage converter may not be necessary, but check your device's voltage range before traveling."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "In both Sydney (Opal) and Melbourne (myki), you can tap a contactless credit card or phone wallet at the readers and pay the adult fare without buying a transport card. Cards are still sold and topped up at convenience stores and stations."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "You can pre-purchase an Australian eSIM or buy a local SIM at the airport. Major carriers include Telstra, Optus, and Vodafone, and you can purchase directly at the airport."
-      },
-      {
-        "title": "Cash Preparation",
-        "description": "Australia commonly uses card payments, but you may need small cash. Check convenience store ATM locations or exchange at the airport."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that covers medical, theft, and travel delay. Medical costs in Australia are expensive, so insurance is essential."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "Since Australia's seasons are opposite, Korea's winter (Australia's summer, December-February) is the best time to visit. The weather is warm and great for enjoying beaches. Autumn (March-May) and spring (September-November) also have good weather for travel."
-      }
-    ],
     "visa": [
       {
         "title": "ETA 필요",
         "description": "한국인은 호주 입국 전에 전자여행허가 ETA(subclass 601)를 받아야 합니다. 'Australian ETA' 공식 앱으로만 신청할 수 있으며, 약 20호주달러의 서비스 수수료가 있습니다. 승인 후 12개월 동안 여러 번 입국할 수 있고, 한 번 입국할 때마다 최대 3개월까지 머물 수 있습니다. 보통 당일 안에 승인되지만 여유 있게 신청하시기 바랍니다. 수수료는 바뀔 수 있으니 출발 전 공식 사이트에서 확인하세요."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "ETA Required",
-        "description": "US citizens need an ETA (Electronic Travel Authority, subclass 601) to enter Australia. Apply only through the official Australian ETA app; there is a service charge of about AUD 20. The ETA allows multiple visits over 12 months, with stays of up to 3 months each, and is usually approved quickly. Fees can change, so check the official site before you go."
       }
     ],
     "cities": [
@@ -5826,7 +3548,6 @@ export const destinations: Destination[] = [
     "flag": "🇹🇭",
     "languageCode": "th-TH",
     "summary": "풍부한 문화와 맛있는 음식이 있는 태국 여행 가이드.",
-    "summaryEn": "Guide for traveling to Thailand, with rich culture and delicious food.",
     "currency": {
       "code": "THB",
       "name": "태국 바트",
@@ -5933,106 +3654,6 @@ export const destinations: Destination[] = [
         "description": "태국은 건기(11월~4월)가 가장 여행하기 좋은 시기입니다. 날씨가 맑고 습도가 낮아 편안하게 여행할 수 있습니다. 우기(5월~10월)는 비가 많지만 호텔 가격이 저렴합니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Tipping Culture",
-        "description": "Tipping is common in Thailand. About 10% at restaurants and rounding up for taxis is sufficient. For massages or spas, it's good to tip about 50~100 baht. For hotel bellboys, 20~50 baht per bag is good."
-      },
-      {
-        "title": "Greeting Etiquette",
-        "description": "Thai people traditionally use 'Wai' (prayer-like greeting). It's important to show respect when greeting elders, and generally greeting with a smile is good."
-      },
-      {
-        "title": "Shoe Etiquette",
-        "description": "In Thailand, it's common to remove shoes when entering temples or homes. It's polite to organize shoes neatly in the designated area."
-      },
-      {
-        "title": "Royal Respect",
-        "description": "Thai people greatly respect the royal family. Don't handle royal photos or portraits carelessly, and avoid critical comments about the royal family."
-      },
-      {
-        "title": "Photography",
-        "description": "Thai people are friendly about photography, but it's good to ask for permission before taking photos. Be careful especially when photographing temples or traditional buildings."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Restrooms in malls, restaurants, and cafes are usually free, while some public and terminal toilets charge a few baht. Carry tissues, as some have none, and because plumbing clogs easily, used paper often goes in the bin."
-      },
-      {
-        "title": "Vaping Ban",
-        "description": "E-cigarettes and vapes, including heated tobacco devices, are illegal to import, sell, or possess in Thailand. Tourists can be fined, detained, or deported, so leave them at home."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Thai Silk",
-        "description": "Thai silk products are popular. You can purchase various silk products like scarves, dresses, and bags."
-      },
-      {
-        "title": "Thai Spices",
-        "description": "Traditional Thai spices make great gifts. You can purchase various scents of spices and incense."
-      },
-      {
-        "title": "Thai Coffee",
-        "description": "Thai coffee beans and instant coffee are popular. Coffee from the Chiang Mai region is especially famous."
-      },
-      {
-        "title": "Thai Snacks",
-        "description": "Traditional Thai snacks and cookies make great gifts. You can purchase various snacks like coconut snacks and sesame snacks."
-      },
-      {
-        "title": "Thai Massage Oil",
-        "description": "Traditional Thai massage oils are popular. You can purchase various scents of massage oils."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Market Recommendations",
-        "description": "You can purchase Thai snacks, coffee, and spices at affordable prices at large supermarkets like Big C and Lotus's (formerly Tesco Lotus)."
-      },
-      {
-        "title": "Pharmacy Products",
-        "description": "There are over-the-counter medicines available at Thai pharmacies. You can find products available without a prescription."
-      },
-      {
-        "title": "Convenience Store Products",
-        "description": "You can purchase simple food and drinks at convenience stores like 7-Eleven. Many convenience stores are open 24 hours."
-      },
-      {
-        "title": "Market Products",
-        "description": "Fresh fruits, vegetables, and seafood purchased at local markets are good. You can purchase various Thai ingredients."
-      },
-      {
-        "title": "Duty-Free Products",
-        "description": "You can purchase Thai spices, coffee, and silk products at airport duty-free shops. You can receive duty-free benefits, making prices cheaper."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "Thailand uses 230V, 50Hz, with a mix of Type A, B, C, F, and O sockets. Most two-pin flat (A) and round (C) plugs fit, but a universal adapter helps with older outlets. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "Since June 2026, Bangkok's MRT no longer accepts its old stored-value cards; tap a contactless Visa or Mastercard bank card directly at the gate. For the BTS Skytrain, buy and top up a Rabbit card at BTS stations (mostly cash) or buy single-journey tickets. Make sure your card is enabled for overseas use."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "You can pre-purchase a Thai eSIM or buy a local SIM at the airport. Major carriers include AIS, True, and dtac, and you can purchase directly at the airport."
-      },
-      {
-        "title": "Cash Preparation",
-        "description": "Thailand is still a cash-based society, so small cash is needed. Check convenience store ATM locations or exchange at the airport."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that covers medical, theft, and travel delay. Medical costs in Thailand are reasonable, but insurance is still safe to have."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "Thailand is best visited during the dry season (November-April). The weather is clear and humidity is low, making it comfortable for travel. The rainy season (May-October) has more rain but hotel prices are lower."
-      }
-    ],
     "visa": [
       {
         "title": "무비자 입국",
@@ -6041,16 +3662,6 @@ export const destinations: Destination[] = [
       {
         "title": "TDAC 작성 필수",
         "description": "태국에 입국하는 모든 외국인은 도착 전 3일 이내에 공식 사이트(tdac.immigration.go.th)에서 디지털 입국신고서(TDAC)를 작성하고 QR코드를 받아야 합니다. 작성은 무료이며, 비용을 요구하는 대행 사이트에 주의하시기 바랍니다. 출발 전 공식 사이트에서 확인하세요."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa-Free Entry",
-        "description": "US citizens can enter Thailand visa-free for up to 30 days for tourism (shortened from 60 days on 15 September 2026). Your passport must be valid for at least 6 months, and you need a return or onward ticket. A one-time extension of up to 30 days may be granted at a local immigration office at the officer's discretion; for longer stays, get an appropriate visa."
-      },
-      {
-        "title": "TDAC Arrival Card",
-        "description": "All foreign arrivals must complete the Thailand Digital Arrival Card (TDAC) at tdac.immigration.go.th within 3 days before arrival and show the QR code. It's free, so avoid sites that charge a fee. Check the official site before you go."
       }
     ],
     "cities": [
@@ -6106,7 +3717,6 @@ export const destinations: Destination[] = [
     "flag": "🇹🇼",
     "languageCode": "zh-TW",
     "summary": "풍부한 역사와 맛있는 음식이 있는 대만 여행 가이드.",
-    "summaryEn": "Guide for traveling to Taiwan, with rich history and delicious food.",
     "currency": {
       "code": "TWD",
       "name": "신대만 달러",
@@ -6209,102 +3819,6 @@ export const destinations: Destination[] = [
         "description": "대만은 봄(3월~5월)과 가을(9월~11월)이 가장 여행하기 좋은 시기입니다. 날씨가 좋고 습도가 낮아 편안하게 여행할 수 있습니다. 여름(6월~8월)은 더우지만 해변을 즐기기에 좋습니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Tipping Culture",
-        "description": "Tipping is not common in Taiwan. You can leave a small tip at restaurants if you're satisfied with the service, but it's not mandatory."
-      },
-      {
-        "title": "Greeting Etiquette",
-        "description": "Taiwanese people traditionally prefer greeting with both hands together. It's important to show respect when greeting elders."
-      },
-      {
-        "title": "Shoe Etiquette",
-        "description": "It's common to remove your shoes when entering Taiwanese homes. Most temples allow shoes, but some inner halls or marked areas require removing them, so follow the signs."
-      },
-      {
-        "title": "Public Place Etiquette",
-        "description": "Making phone calls loudly in public places is common, but it's polite to be quiet in places like temples and museums."
-      },
-      {
-        "title": "Photography",
-        "description": "Taiwanese people are friendly about photography, but it's good to ask for permission before taking photos. Be careful especially when photographing temples or traditional buildings."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Public restrooms in Taiwan are mostly free and clean. You can easily find them at shopping malls, parks, and subway stations. It's common to flush toilet paper down the toilet."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Taiwanese Tea",
-        "description": "Traditional Taiwanese tea is popular. You can purchase various teas like Dong Ding Oolong tea and Alishan tea."
-      },
-      {
-        "title": "Taiwanese Snacks",
-        "description": "Traditional Taiwanese snacks and cookies make great gifts. You can purchase various snacks like pineapple cakes and sun cakes."
-      },
-      {
-        "title": "Taiwanese Spices",
-        "description": "Traditional Taiwanese spices make great gifts. You can purchase various scents of spices and incense."
-      },
-      {
-        "title": "Taiwanese Crafts",
-        "description": "Traditional Taiwanese crafts are popular. You can purchase various crafts like ceramics and woodwork."
-      },
-      {
-        "title": "Taiwanese Cosmetics",
-        "description": "Products from Taiwanese cosmetic brands are popular. You can find local brands like My Scheming sheet masks and Naruko at drugstores."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Market Recommendations",
-        "description": "You can purchase Taiwanese snacks, tea, and spices at affordable prices at supermarkets like Carrefour and PX Mart."
-      },
-      {
-        "title": "Pharmacy Products",
-        "description": "There are over-the-counter medicines available at Taiwanese pharmacies. You can find products available without a prescription."
-      },
-      {
-        "title": "Convenience Store Products",
-        "description": "You can purchase simple food and drinks at convenience stores like 7-Eleven and FamilyMart. Many convenience stores are open 24 hours."
-      },
-      {
-        "title": "Market Products",
-        "description": "Fresh fruits, vegetables, and seafood purchased at local markets are good. You can purchase various Taiwanese ingredients."
-      },
-      {
-        "title": "Duty-Free Products",
-        "description": "You can purchase Taiwanese tea, snacks, and spices at airport duty-free shops. You can receive duty-free benefits, making prices cheaper."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "Taiwan uses Type A plugs (110V, 60Hz). You'll need a US-style plug. Most modern electronics support 110V~240V, so a voltage converter may not be necessary. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "In Taipei, you can purchase an EasyCard to use public transportation. They can be purchased and recharged at convenience stores or stations."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "You can pre-purchase a Taiwanese eSIM or buy a local SIM at the airport. Major carriers include Chunghwa Telecom and Taiwan Mobile, and you can purchase directly at the airport."
-      },
-      {
-        "title": "Cash Preparation",
-        "description": "Taiwan commonly uses card payments, but you may need small cash. Check convenience store ATM locations or exchange at the airport."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that covers medical, theft, and travel delay. Medical costs in Taiwan are reasonable, but insurance is still safe to have."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "Taiwan is best visited in spring (March-May) and autumn (September-November). The weather is good and humidity is low, making it comfortable for travel. Summer (June-August) is hot but great for enjoying beaches."
-      }
-    ],
     "visa": [
       {
         "title": "무비자 입국",
@@ -6313,16 +3827,6 @@ export const destinations: Destination[] = [
       {
         "title": "온라인 입국카드",
         "description": "대만은 입국카드를 온라인(Taiwan Arrival Card)으로 미리 작성할 수 있어, 도착 후 종이 카드를 쓰지 않아도 됩니다. 출발 전 대만 이민서 공식 사이트에서 작성하세요."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa-Free Entry",
-        "description": "US citizens can visit Taiwan visa-free for up to 90 days. Your passport must be valid for the duration of your stay, and you need a confirmed return or onward ticket."
-      },
-      {
-        "title": "Online Arrival Card",
-        "description": "You can fill in Taiwan's arrival card online (Taiwan Arrival Card) before your flight, so you don't need a paper card on arrival. Complete it on the National Immigration Agency's official site before you go."
       }
     ],
     "cities": [
@@ -6375,7 +3879,6 @@ export const destinations: Destination[] = [
     "flag": "🇭🇰",
     "languageCode": "zh-HK",
     "summary": "현대적인 도시와 다양한 문화가 공존하는 홍콩 여행 가이드.",
-    "summaryEn": "Guide for traveling to Hong Kong, where modern city and diverse culture coexist.",
     "currency": {
       "code": "HKD",
       "name": "홍콩 달러",
@@ -6463,7 +3966,6 @@ export const destinations: Destination[] = [
       },
       {
         "title": "중국/홍콩 eSIM",
-        "titleEn": "China/Hong Kong eSIM",
         "link": "https://link.coupang.com/a/c5SqEI",
         "iframe": "<iframe src=\"https://coupa.ng/ckJrSV\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
       },
@@ -6480,112 +3982,10 @@ export const destinations: Destination[] = [
         "description": "홍콩은 가을(10월~12월)과 봄(3월~5월)이 가장 여행하기 좋은 시기입니다. 날씨가 좋고 습도가 낮아 편안하게 여행할 수 있습니다. 여름(6월~9월)은 더우고 습하지만 쇼핑을 즐기기에 좋습니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Tipping Culture",
-        "description": "Most Hong Kong restaurants automatically add a 10% service charge, so extra tipping is optional; leaving small change is enough. Rounding up for taxis is sufficient, and a small tip for hotel porters is customary."
-      },
-      {
-        "title": "Greeting Etiquette",
-        "description": "Hong Kong people traditionally prefer greeting with both hands together. It's important to show respect when greeting elders."
-      },
-      {
-        "title": "Public Place Etiquette",
-        "description": "In Hong Kong, it's good to avoid making loud phone calls in public places. It's polite to be quiet on public transportation, especially during morning rush hours."
-      },
-      {
-        "title": "Public Transportation Etiquette",
-        "description": "On Hong Kong's subway and buses, it's good to avoid phone calls or loud sounds. Priority seats must be kept empty, and during rush hours, it's safer to carry bags in front."
-      },
-      {
-        "title": "Photography",
-        "description": "Hong Kong people are friendly about photography, but it's good to ask for permission before taking photos. Be careful especially when photographing temples or traditional buildings."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Public restrooms in Hong Kong are mostly free and clean. You can easily find them at shopping malls, parks, and subway stations. It's common to flush toilet paper down the toilet."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Hong Kong Tea",
-        "description": "Traditional Hong Kong tea is popular. You can purchase various teas like black tea and oolong tea."
-      },
-      {
-        "title": "Hong Kong Snacks",
-        "description": "Traditional Hong Kong snacks and cookies make great gifts. You can purchase various snacks like egg waffles and almond cookies."
-      },
-      {
-        "title": "Hong Kong Spices",
-        "description": "Traditional Hong Kong spices make great gifts. You can purchase various scents of spices and incense."
-      },
-      {
-        "title": "Hong Kong Crafts",
-        "description": "Traditional Hong Kong crafts are popular. You can purchase various crafts like ceramics and woodwork."
-      },
-      {
-        "title": "Duty-Free Products",
-        "description": "You can purchase luxury cosmetics, perfumes, and watches at Hong Kong airport duty-free shops. Hong Kong has no sales tax, so prices in town are tax-free too; compare before you buy."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Market Recommendations",
-        "description": "You can purchase Hong Kong snacks, tea, and spices at affordable prices at supermarkets like Wellcome and PARKnSHOP."
-      },
-      {
-        "title": "Pharmacy Products",
-        "description": "There are over-the-counter medicines available at Hong Kong pharmacies. You can find products available without a prescription."
-      },
-      {
-        "title": "Convenience Store Products",
-        "description": "You can purchase simple food and drinks at convenience stores like 7-Eleven and Circle K. Many convenience stores are open 24 hours."
-      },
-      {
-        "title": "Market Products",
-        "description": "Fresh fruits, vegetables, and seafood purchased at local markets are good. You can purchase various Hong Kong ingredients."
-      },
-      {
-        "title": "Duty-Free Products",
-        "description": "You can purchase luxury cosmetics, perfumes, and watches at Hong Kong airport duty-free shops. Hong Kong has no sales tax, so prices in town are tax-free too; compare before you buy."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "Hong Kong uses Type G plugs (220V, 50Hz). You'll need a UK-style plug. Most modern electronics support 110V~240V, so a voltage converter may not be necessary. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "In Hong Kong, you can purchase an Octopus card to use public transportation. They can be purchased and recharged at convenience stores or stations."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "You can pre-purchase a Hong Kong eSIM or buy a local SIM at the airport. Major carriers include CSL and 3 Hong Kong, and you can purchase directly at the airport."
-      },
-      {
-        "title": "Cash Preparation",
-        "description": "Hong Kong commonly uses card payments, but you may need small cash. Check convenience store ATM locations or exchange at the airport."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that covers medical, theft, and travel delay. Medical costs in Hong Kong are expensive, so insurance is essential."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "Hong Kong is best visited in autumn (October-December) and spring (March-May). The weather is good and humidity is low, making it comfortable for travel. Summer (June-September) is hot and humid but great for shopping."
-      }
-    ],
     "visa": [
       {
         "title": "무비자 입국",
         "description": "한국인은 관광 목적으로 최대 90일간 무비자 입국이 가능합니다. 여권은 체류 예정 기간보다 최소 1개월 이상 유효해야 하며(항공사 기준을 고려하면 6개월 이상 권장), 귀국 또는 다음 목적지 항공권을 소지해야 합니다."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa-Free Entry",
-        "description": "US citizens can visit Hong Kong visa-free for up to 90 days. Your passport must be valid for at least one month beyond your stay (six months is recommended to avoid airline issues), and you should hold a return or onward ticket."
       }
     ],
     "cities": [
@@ -6639,7 +4039,6 @@ export const destinations: Destination[] = [
     "flag": "🇸🇬",
     "languageCode": "en-SG",
     "summary": "현대적 도시와 다양한 문화가 공존하는 싱가포르 여행 가이드.",
-    "summaryEn": "Guide for traveling to Singapore, where modern city and diverse culture coexist.",
     "currency": {
       "code": "SGD",
       "name": "싱가포르 달러",
@@ -6707,77 +4106,12 @@ export const destinations: Destination[] = [
       },
       {
         "title": "싱가포르 eSIM",
-        "titleEn": "Singapore eSIM",
         "link": "https://link.coupang.com/a/c5TdRz",
         "iframe": "<iframe src=\"https://coupa.ng/ckJs3u\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
       },
       {
         "title": "교통카드",
         "description": "해외 결제가 가능한 비접촉식 신용·체크카드(Visa, Mastercard 등)나 모바일 페이를 MRT 개찰구와 버스 단말기에 바로 찍고 탈 수 있습니다. 해외 발급 Visa·Mastercard는 이용일마다 약 S$0.60의 관리 수수료가 붙으니 출발 전 공식 사이트에서 확인하세요. EZ-Link나 NETS FlashPay 교통카드를 구매해 역이나 편의점에서 충전해 쓸 수도 있습니다."
-      }
-    ],
-    "mannersEn": [
-      {
-        "title": "Public Etiquette",
-        "description": "Singapore is famous for being clean, and littering in public or smoking outside designated areas brings heavy fines. Eating and drinking are prohibited on the MRT and buses."
-      },
-      {
-        "title": "Tipping Culture",
-        "description": "Tipping isn't common in Singapore. Most restaurants and hotels already include a service charge. Rounding up the fare is enough for taxis, and some upscale hotels see small tips for bellhops."
-      },
-      {
-        "title": "Transit Etiquette",
-        "description": "Keep priority seats free on the MRT and buses, and don't block the doors. On escalators, stand on the left and walk on the right."
-      },
-      {
-        "title": "Religious Etiquette",
-        "description": "Singapore is home to many religions. Dress appropriately when visiting temples, mosques, or churches, and ask before taking photos."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Most public restrooms in Singapore are free and very clean. You'll find them easily in malls, MRT stations, and parks. Toilet paper goes in the toilet."
-      },
-      {
-        "title": "Vaping Ban",
-        "description": "Possessing, using, or bringing in e-cigarettes is illegal in Singapore, and penalties were sharply increased in 2026. Foreigners may be fined, deported, and banned from re-entry, and vapes laced with etomidate ('Kpods') are treated like drug offences. Do not bring vapes."
-      },
-      {
-        "title": "No Chewing Gum",
-        "description": "Singapore bans the import and sale of regular chewing gum, so gum may be confiscated or fined at entry. Therapeutic gum such as nicotine gum is an exception, but carry a prescription to be safe; it's best not to bring gum."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "TWG Tea",
-        "description": "TWG Tea, a Singapore-founded tea brand, sells a wide range of blends in elegant tins that make popular gifts. You'll find its shops around the city and at Changi Airport."
-      },
-      {
-        "title": "Spices and Kaya Jam",
-        "description": "Local spices and kaya jam are popular souvenirs and a good way to bring home Singapore's signature flavors."
-      },
-      {
-        "title": "Electronics",
-        "description": "Electronics in Singapore are no longer especially cheap compared with many other countries. If you buy, use official stores; purchases above a set amount (about S$100) may qualify for a GST tourist refund at the airport, so check the official site before you go."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Convenience Store Picks",
-        "description": "Convenience stores such as 7-Eleven and Cheers sell local snacks and drinks. They're open 24 hours and easy to find anywhere in the city."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "Singapore uses Type G plugs (230V, 50Hz). You'll need a UK-style plug adapter. Most modern electronics support 110V~240V, so a voltage converter may not be necessary. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "You can buy a Singapore eSIM in advance or a local SIM at the airport. The main carriers are Singtel, StarHub, and M1, all available right at the airport."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "You can tap a contactless Visa or Mastercard enabled for overseas use (or a mobile wallet) directly at MRT gates and on buses. Foreign-issued Visa and Mastercard cards incur an admin fee of about S$0.60 per day of travel, so check the official site before you go. EZ-Link and NETS FlashPay cards also work and can be topped up at stations and convenience stores."
       }
     ],
     "visa": [
@@ -6788,16 +4122,6 @@ export const destinations: Destination[] = [
       {
         "title": "SG Arrival Card 제출 필수",
         "description": "싱가포르에 입국하는 모든 여행자는 도착일 포함 3일 이내에 ICA 공식 사이트나 MyICA 앱에서 SG Arrival Card(전자 입국신고서와 건강 신고)를 제출해야 합니다. 제출은 무료이며, 입국 심사 없이 환승만 하는 경우는 제외됩니다. 출발 전 공식 사이트에서 확인하세요."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa-Free Entry",
-        "description": "US citizens can enter Singapore visa-free for up to 90 days for tourism; the actual length of stay is set at immigration. Your passport must be valid for at least 6 months, and you need a return or onward ticket."
-      },
-      {
-        "title": "SG Arrival Card",
-        "description": "All travellers must submit the SG Arrival Card, which includes a health declaration, on the ICA website or MyICA app within 3 days before arrival (the arrival day counts). It's free; travellers transiting without clearing immigration are exempt. Check the official site before you go."
       }
     ],
     "cities": [
@@ -6850,7 +4174,6 @@ export const destinations: Destination[] = [
     "flag": "🇲🇾",
     "languageCode": "en-MY",
     "summary": "다채로운 문화와 맛있는 음식이 있는 말레이시아 여행 가이드.",
-    "summaryEn": "Guide for traveling to Malaysia, with diverse culture and delicious food.",
     "currency": {
       "code": "MYR",
       "name": "말레이시아 링깃",
@@ -6942,7 +4265,6 @@ export const destinations: Destination[] = [
       },
       {
         "title": "말레이시아 eSIM",
-        "titleEn": "Malaysia eSIM",
         "link": "https://link.coupang.com/a/c5TeYh",
         "iframe": "<iframe src=\"https://coupa.ng/ckJs5k\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
       },
@@ -6959,102 +4281,6 @@ export const destinations: Destination[] = [
         "description": "말레이시아는 연중 덥고 습하며 비가 자주 내립니다. 쿠알라룸푸르·페낭 등 서해안은 12월~2월과 6월~8월이 비교적 건조하고, 동해안과 그 앞바다 섬들은 11월~3월 몬순 기간에 비가 많아 일부 리조트가 문을 닫습니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Religious Etiquette",
-        "description": "Malaysia is a multi-religious country with Islam as the state religion. Dress appropriately when visiting mosques, and it's good to avoid eating or drinking in public places during Ramadan as a cultural consideration. Women should especially prepare a scarf to cover their head and shoulders when visiting mosques."
-      },
-      {
-        "title": "Tipping Culture",
-        "description": "Tipping is not common in Malaysia, but it's good to leave a small tip if the service was good. About 5~10% at restaurants and rounding up for taxis is sufficient. For hotel bellboys, 5~10 ringgit per bag is good."
-      },
-      {
-        "title": "Greeting Etiquette",
-        "description": "Malaysians traditionally use 'Salam' greeting. When shaking hands, use your right hand, and it's important to show respect when greeting elders."
-      },
-      {
-        "title": "Shoe Etiquette",
-        "description": "In Malaysia, it's common to remove shoes when entering mosques or homes. It's polite to organize shoes neatly in the designated area."
-      },
-      {
-        "title": "Photography",
-        "description": "Malaysians are friendly about photography, but it's good to ask for permission before taking photos. Be careful especially when photographing mosques or traditional buildings."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Restrooms in shopping malls are usually free, while some public toilets charge a small fee. Some have squat toilets or a water hose instead of toilet paper, so carry tissues."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Malaysian Spices",
-        "description": "Malaysian spices, coconut oil, and palm oil are popular souvenirs. Especially spices and coconut products from Penang are famous."
-      },
-      {
-        "title": "Batik",
-        "description": "Batik, Malaysia's traditional fabric, is popular. You can purchase various batik products like fabric, clothing, and accessories."
-      },
-      {
-        "title": "Malaysian Coffee",
-        "description": "Traditional Malaysian coffee like 'Kopi O' and white coffee are popular. Especially coffee from Penang and Malacca regions are famous."
-      },
-      {
-        "title": "Malaysian Snacks",
-        "description": "Traditional Malaysian snacks and cookies make great gifts. You can purchase various snacks like coconut snacks and palm sugar snacks."
-      },
-      {
-        "title": "Malaysian Spice Sets",
-        "description": "Traditional Malaysian spice sets are popular. You can buy curry powder and spice pastes (rempah) for dishes such as rendang and laksa."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Market Recommendations",
-        "description": "You can purchase Malaysian snacks, coffee, and spices at affordable prices at large supermarkets like Lotus's (formerly Tesco), AEON, and Mydin."
-      },
-      {
-        "title": "Pharmacy Items",
-        "description": "There are over-the-counter medicines available at Malaysian pharmacies. You can find products available without a prescription."
-      },
-      {
-        "title": "Convenience Store Products",
-        "description": "You can purchase simple food and drinks at convenience stores like 7-Eleven. There are many 24-hour convenience stores."
-      },
-      {
-        "title": "Market Products",
-        "description": "Fresh fruits, vegetables, and seafood purchased at local markets are good. You can purchase various Malaysian ingredients."
-      },
-      {
-        "title": "Duty-Free Items",
-        "description": "You can purchase Malaysian spices, coffee, and batik products at airport duty-free shops. You can get tax-free benefits, making prices affordable."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "Malaysia uses Type G plugs (230V, 50Hz). UK-style plugs are needed. Most modern electronics support 110V~240V, so a voltage converter may not be necessary. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "In Kuala Lumpur, you can purchase a Touch 'n Go card to use public transportation. You can purchase and recharge at convenience stores or stations."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "You can pre-purchase a Malaysian eSIM or buy a local SIM at the airport. Major carriers include CelcomDigi (the merged Celcom and Digi), Maxis (Hotlink), and U Mobile, and you can purchase directly at the airport."
-      },
-      {
-        "title": "Cash Preparation",
-        "description": "Cards, contactless, and QR payments are widely accepted in cities, but night markets, hawker stalls, and small shops may be cash-only, so carry some small cash. City money changers usually offer better rates than the airport."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that covers medical, theft, and travel delay. Medical costs in Malaysia are reasonable, but insurance is still safe to have."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "Malaysia is hot and humid year-round with frequent rain. The west coast (Kuala Lumpur, Penang) is relatively drier in December–February and June–August, while the east coast and its islands get heavy monsoon rain from November to March, when some resorts close."
-      }
-    ],
     "visa": [
       {
         "title": "무비자 입국",
@@ -7063,16 +4289,6 @@ export const destinations: Destination[] = [
       {
         "title": "MDAC 제출 필수",
         "description": "무비자로 입국하더라도 도착 전 3일 이내에 말레이시아 이민국 공식 사이트에서 디지털 입국카드(MDAC)를 제출해야 하며, 공항에서는 작성할 수 없습니다. 제출은 무료이고, MDAC를 제출한 한국인은 쿠알라룸푸르 공항 자동출입국심사대를 이용할 수 있습니다(첫 방문 시에는 일반 심사대를 이용해야 할 수 있습니다). 출발 전 공식 사이트에서 확인하세요."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa-Free Entry",
-        "description": "US citizens can enter Malaysia visa-free for up to 90 days for tourism. Your passport must be valid for at least 6 months, and you need a return or onward ticket."
-      },
-      {
-        "title": "MDAC Arrival Card",
-        "description": "Even visa-free visitors must submit the Malaysia Digital Arrival Card (MDAC) on the official Immigration Department site within 3 days before arrival; it can't be done at the airport. It's free. Check the official site before you go."
       }
     ],
     "cities": [
@@ -7123,7 +4339,6 @@ export const destinations: Destination[] = [
     "flag": "🇮🇩",
     "languageCode": "id-ID",
     "summary": "열대 해안과 문화 유산이 있는 인도네시아 여행 가이드.",
-    "summaryEn": "Guide for traveling to Indonesia, with tropical coasts and cultural heritage.",
     "currency": {
       "code": "IDR",
       "name": "인도네시아 루피아",
@@ -7219,7 +4434,6 @@ export const destinations: Destination[] = [
       },
       {
         "title": "인도네시아 eSIM",
-        "titleEn": "Indonesia eSIM",
         "link": "https://link.coupang.com/a/c5Tf4z",
         "iframe": "<iframe src=\"https://coupa.ng/ckJs7n\" width=\"120\" height=\"240\" frameborder=\"0\" scrolling=\"no\" referrerpolicy=\"unsafe-url\" browsingtopics></iframe>"
       },
@@ -7236,106 +4450,6 @@ export const destinations: Destination[] = [
         "description": "인도네시아는 건기(5월~9월)가 가장 여행하기 좋은 시기입니다. 날씨가 맑고 습도가 낮아 편안하게 여행할 수 있습니다. 우기(10월~4월)는 비가 많지만 호텔 가격이 저렴합니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Religious Etiquette",
-        "description": "Indonesia is a multi-religious country with a large Muslim population. Dress appropriately when visiting mosques, and it's good to avoid eating in public places during Ramadan as a cultural consideration. In Hindu regions like Bali, different etiquette may apply, so it's good to check regional cultures."
-      },
-      {
-        "title": "Tipping Culture",
-        "description": "Tipping isn't mandatory in Indonesia. Many restaurants and hotels add a service charge to the bill; where none is included, a small tip or rounding up a taxi fare is enough. A small tip for hotel porters is common."
-      },
-      {
-        "title": "Greeting Etiquette",
-        "description": "Indonesians traditionally use 'Salam' greeting. When shaking hands, use your right hand, and it's important to show respect when greeting elders."
-      },
-      {
-        "title": "Shoe Etiquette",
-        "description": "In Indonesia, it's common to remove shoes when entering mosques, temples, or homes. It's polite to organize shoes neatly in the designated area."
-      },
-      {
-        "title": "Photography",
-        "description": "Indonesians are friendly about photography, but it's good to ask for permission before taking photos. Be careful especially when photographing temples or traditional buildings."
-      },
-      {
-        "title": "Restroom Usage",
-        "description": "Restrooms in malls and restaurants are usually free, while some public toilets charge a small fee. Some have squat toilets or a water scoop or hose instead of toilet paper, so carry tissues."
-      },
-      {
-        "title": "Strict Drug Laws",
-        "description": "Indonesia punishes drug offences extremely severely, and drug trafficking can carry the death penalty. Never carry luggage for someone you don't know."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Bali Crafts",
-        "description": "Traditional Balinese crafts are popular souvenirs. You can purchase various crafts like wood carvings, silverware, and batik."
-      },
-      {
-        "title": "Indonesian Coffee",
-        "description": "Traditional Indonesian coffee like 'Kopi Luwak' and Sumatra coffee are popular. Especially coffee from Bali and Sumatra regions are famous."
-      },
-      {
-        "title": "Batik",
-        "description": "Batik, Indonesia's traditional fabric, is popular. You can purchase various batik products like fabric, clothing, and accessories."
-      },
-      {
-        "title": "Indonesian Spice Sets",
-        "description": "Traditional Indonesian spice sets are popular. You can purchase various spices like curry powder, ginger, and cinnamon."
-      },
-      {
-        "title": "Indonesian Snacks",
-        "description": "Traditional Indonesian snacks and cookies make great gifts. You can purchase various snacks like coconut snacks and palm sugar snacks."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Market Recommendations",
-        "description": "You can purchase Indonesian snacks, coffee, and spices at affordable prices at large supermarkets like Superindo, Transmart, and Hypermart."
-      },
-      {
-        "title": "Pharmacy Items",
-        "description": "There are over-the-counter medicines available at Indonesian pharmacies. You can find products available without a prescription."
-      },
-      {
-        "title": "Convenience Store Products",
-        "description": "You can purchase simple food and drinks at convenience stores like Indomaret and Alfamart. There are many 24-hour convenience stores."
-      },
-      {
-        "title": "Market Products",
-        "description": "Fresh fruits, vegetables, and seafood purchased at local markets are good. You can purchase various Indonesian ingredients."
-      },
-      {
-        "title": "Duty-Free Items",
-        "description": "You can purchase Indonesian spices, coffee, and batik products at airport duty-free shops. You can get tax-free benefits, making prices affordable."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Electrical Adapter",
-        "description": "Indonesia uses Type C/F plugs (230V, 50Hz). European-style plugs are needed. Most modern electronics support 110V~240V, so a voltage converter may not be necessary. Check your device's voltage range before traveling."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "In Jakarta, you can purchase a Flazz card or Brizzi card to use public transportation. You can purchase and recharge at convenience stores or stations."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "You can pre-purchase an Indonesian eSIM or buy a local SIM at the airport. Major carriers include Telkomsel, Indosat, and XL Axiata, and you can purchase directly at the airport."
-      },
-      {
-        "title": "Cash Preparation",
-        "description": "Indonesia is still a cash-based society, so small cash is needed. Check ATM locations at convenience stores or exchange at the airport."
-      },
-      {
-        "title": "Travel Insurance",
-        "description": "It's recommended to purchase travel insurance that covers medical, theft, and travel delay. Medical costs in Indonesia are reasonable, but insurance is still safe to have."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "Indonesia is best visited during the dry season (May-September). The weather is clear and humidity is low, making it comfortable for travel. The rainy season (October-April) has more rain but hotel prices are lower."
-      }
-    ],
     "visa": [
       {
         "title": "도착 비자 필요",
@@ -7348,20 +4462,6 @@ export const destinations: Destination[] = [
       {
         "title": "발리 관광세",
         "description": "발리를 방문하는 외국인은 비자와 별도로 1인당 약 15만 루피아의 발리 관광세를 내야 합니다. 공식 사이트(lovebali.baliprov.go.id)에서 미리 납부할 수 있으며, 금액이 바뀔 수 있으니 출발 전 공식 사이트에서 확인하세요."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa on Arrival",
-        "description": "US citizens are not visa-exempt for Indonesia and need a Visa on Arrival. Apply in advance for an e-VOA on the official immigration site (evisa.imigrasi.go.id) or get one at the airport; the fee is about IDR 500,000. It allows 30 days and can be extended once for another 30 days. Your passport must be valid for at least 6 months, and you need a return or onward ticket. A fee increase has been proposed, so check the official site before you go."
-      },
-      {
-        "title": "All Indonesia Arrival Card",
-        "description": "All travellers must complete the free 'All Indonesia' digital arrival card (immigration, customs, and health in one form) at allindonesia.imigrasi.go.id or in the app before arrival and show the QR code. It does not replace a visa. Check the official site before you go."
-      },
-      {
-        "title": "Bali Tourist Levy",
-        "description": "Foreign visitors to Bali must pay a provincial tourist levy of about IDR 150,000 per person, separate from the visa. Pay in advance on the official Love Bali site (lovebali.baliprov.go.id). The amount can change, so check the official site before you go."
       }
     ],
     "cities": [
@@ -7414,7 +4514,6 @@ export const destinations: Destination[] = [
     "flag": "🇷🇺",
     "languageCode": "ru-RU",
     "summary": "붉은 광장부터 블라디보스토크까지, 러시아를 여행하기 전에 알아 둘 핵심 정보.",
-    "summaryEn": "Essential information to know before traveling Russia, from Red Square to Vladivostok.",
     "currency": {
       "code": "RUB",
       "name": "러시아 루블",
@@ -7525,120 +4624,10 @@ export const destinations: Destination[] = [
         "description": "5~9월이 여행하기 가장 좋습니다. 6월 하순 상트페테르부르크의 백야가 유명합니다. 겨울(12~2월)은 모스크바도 영하 10도 아래로 내려가고 시베리아는 훨씬 추우니 방한 준비가 필수입니다."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Church Visits",
-        "description": "In Russian Orthodox churches, women should cover their heads with a scarf and wear a skirt, and men should remove their hats. Avoid shorts and sleeveless tops. Some churches lend scarves at the entrance."
-      },
-      {
-        "title": "Giving Flowers",
-        "description": "Always give flowers in odd numbers. Even numbers are associated with funerals."
-      },
-      {
-        "title": "Visiting a Home",
-        "description": "Many homes expect you to take off your shoes at the door, and it's polite to bring a small gift such as cake, chocolate, or wine. By tradition, people don't shake hands across a threshold."
-      },
-      {
-        "title": "A Straight Face Isn't Rude",
-        "description": "Russians don't usually smile at strangers. A clerk or passerby who looks stern isn't being unfriendly."
-      },
-      {
-        "title": "Tipping Culture",
-        "description": "If the service was good, about 10% is a common tip at restaurants. Many places can't add a tip to a card payment, so leave it in cash."
-      },
-      {
-        "title": "Photography",
-        "description": "Photographing military sites, government buildings, police, and border areas is prohibited. Flying drones also requires a permit, so check your surroundings before taking pictures."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Matryoshka Dolls",
-        "description": "Russia's signature souvenir: wooden dolls nested inside one another. Hand-painted ones are sold at souvenir markets and specialty shops."
-      },
-      {
-        "title": "Chocolate and Sweets",
-        "description": "Alenka chocolate with the baby on the wrapper, Krasny Oktyabr chocolate, and Tula pryanik (gingerbread) are easy gifts to bring home."
-      },
-      {
-        "title": "Tea and Teaware",
-        "description": "Russia loves its tea. Ivan-chai (herbal tea), black tea sets, and samovar-shaped items are popular."
-      },
-      {
-        "title": "Traditional Crafts",
-        "description": "Blue-patterned Gzhel porcelain, red-and-gold Khokhloma woodenware, and wool shawls are well-known regional crafts."
-      },
-      {
-        "title": "Natural Cosmetics",
-        "description": "Cosmetics made with Siberian plants, such as Natura Siberica, are popular as gifts."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Supermarkets",
-        "description": "Pyaterochka and Magnit are affordable chains found everywhere; Azbuka Vkusa carries more imported and premium food."
-      },
-      {
-        "title": "Supermarket Picks",
-        "description": "Alenka chocolate, sunflower seeds (semechki), honey, buckwheat (grechka), and condensed milk are popular."
-      },
-      {
-        "title": "Dairy",
-        "description": "Kefir, tvorog (farmer's cheese), and other dairy products come in many varieties and are good to try at your accommodation."
-      },
-      {
-        "title": "Pharmacy Picks",
-        "description": "Moisturizing creams, lip balms, and herbal lozenges from pharmacies (Apteka) are inexpensive and good quality."
-      },
-      {
-        "title": "Souvenir Market",
-        "description": "Moscow's Izmailovsky Market gathers matryoshkas, crafts, and Soviet-era items in one place."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Bring Cash",
-        "description": "Since 2022, Visa and Mastercard cards issued outside Russia don't work for payments or ATM withdrawals. Bring enough US dollars or euros in cash and exchange them for rubles at local banks or exchange offices. Check the latest situation before you go."
-      },
-      {
-        "title": "Check Travel Advisories",
-        "description": "Check your government's travel advisory for Russia before planning a trip. The U.S. Department of State advises against all travel to Russia."
-      },
-      {
-        "title": "Flights",
-        "description": "There are no direct flights between the US and Russia. Plan to connect via Türkiye, the Middle East, Central Asia, or China, and check transit rules and the risk of schedule changes in advance."
-      },
-      {
-        "title": "Electrical Adapter",
-        "description": "Russia uses Type C/F plugs (220V, 50Hz). You'll need a European-style plug adapter."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "Since 2025, foreigners need a Gosuslugi (government portal) account and biometric registration at a bank to buy a Russian SIM, which makes it practically impossible for short-term visitors. Check with your carrier whether roaming works in Russia. WhatsApp is blocked, Telegram is restricted, and mobile internet is often shut down in some regions, so download offline maps, rely on accommodation Wi-Fi, and agree on how to stay in touch before you go."
-      },
-      {
-        "title": "Registration",
-        "description": "Foreigners must register their place of stay within 7 business days of arrival (not needed if you leave sooner). Hotels do this for you; at a private rental, ask your host to register you. Keep the migration card you receive on entry until you leave, as hotels and border officers ask for it."
-      },
-      {
-        "title": "Transportation Card",
-        "description": "Use the Troika card in Moscow and the Podorozhnik card in Saint Petersburg for the metro and buses."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "May to September is the best time to visit, and Saint Petersburg's White Nights in late June are famous. Winters (December–February) drop below -10°C even in Moscow and are far colder in Siberia, so pack for the cold."
-      }
-    ],
     "visa": [
       {
         "title": "무비자 입국",
         "description": "한국 일반여권 소지자는 관광 목적으로 한 번에 최대 60일, 180일 안에 모두 합쳐 90일까지 무비자로 머물 수 있습니다. 여권 유효기간은 6개월 이상 남아 있는 것이 좋습니다. 주러시아 대사관은 입국 전 러시아 RuID 앱으로 입국 정보와 생체정보를 미리 보내 둘 것을 강력히 권고합니다. 한국인은 현재 의무가 아니지만, 입국 72시간 전까지 등록해 두면 공항 혼선을 줄일 수 있습니다. 규정이 바뀔 수 있으니 출발 전 대사관 공지를 확인하세요."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa Required",
-        "description": "US citizens need a Russian tourist visa issued in advance. Requirements can change, so check with a Russian consulate before you travel."
       }
     ],
     "cities": [
@@ -7697,7 +4686,6 @@ export const destinations: Destination[] = [
     "flag": "🇳🇿",
     "languageCode": "en-NZ",
     "summary": "피오르와 빙하, 마오리 문화가 있는 뉴질랜드를 여행하기 전에 알아 둘 핵심 정보.",
-    "summaryEn": "Essential information before you travel New Zealand, a land of fiords, glaciers, and Māori culture.",
     "currency": {
       "code": "NZD",
       "name": "뉴질랜드 달러",
@@ -7800,112 +4788,10 @@ export const destinations: Destination[] = [
         "description": "남반구라 계절이 한국과 반대입니다. 12~2월 여름이 트레킹과 관광에 좋고, 6~8월 겨울에는 퀸스타운 등에서 스키를 탈 수 있습니다. 하루에도 날씨가 자주 바뀌니 겹쳐 입을 옷을 챙기세요."
       }
     ],
-    "mannersEn": [
-      {
-        "title": "Strict Biosecurity",
-        "description": "New Zealand has very strict biosecurity rules. Declare food such as fruit, honey, and meat, as well as hiking boots or camping gear with soil on them. Undeclared items can mean an on-the-spot fine (NZ$400)."
-      },
-      {
-        "title": "Respect Māori Culture",
-        "description": "\"Kia ora\" is a Māori greeting used across the country. When visiting a marae (Māori meeting ground), follow your hosts' guidance, remove your shoes when asked, and don't touch a seated person's head."
-      },
-      {
-        "title": "Tipping Culture",
-        "description": "Tipping isn't expected. Service is included in prices, though some people leave about 10% for exceptional service."
-      },
-      {
-        "title": "Protecting Nature",
-        "description": "In national parks and on tracks, carry out all your rubbish and stay on marked paths. Don't feed wildlife."
-      },
-      {
-        "title": "Driving Etiquette",
-        "description": "New Zealand drives on the left. Rural roads have many one-lane bridges, so check the signs for who gives way, and pull over to let faster traffic pass."
-      }
-    ],
-    "souvenirsEn": [
-      {
-        "title": "Mānuka Honey",
-        "description": "New Zealand's signature souvenir. Higher UMF or MGO numbers mean a higher grade and price. Supermarkets are often cheaper than airport duty-free."
-      },
-      {
-        "title": "Wool Products",
-        "description": "Merino clothing and possum-merino blend gloves and scarves are light, warm, and popular."
-      },
-      {
-        "title": "Greenstone Pendants",
-        "description": "Pounamu (jade) pendants carry meanings of luck and protection and are a popular gift."
-      },
-      {
-        "title": "Wine",
-        "description": "Marlborough Sauvignon Blanc and Central Otago Pinot Noir are famous. Check your home country's duty-free alcohol allowance."
-      },
-      {
-        "title": "Kiwi Keepsakes",
-        "description": "Kiwi bird toys, keyrings, and tea towels make light, easy souvenirs."
-      }
-    ],
-    "marketEn": [
-      {
-        "title": "Supermarkets",
-        "description": "PAK'nSAVE is the cheapest, Woolworths has the most stores, and New World is known for quality."
-      },
-      {
-        "title": "Chocolate",
-        "description": "Whittaker's is the locals' favorite chocolate brand, with many flavors at good prices."
-      },
-      {
-        "title": "Supermarket Picks",
-        "description": "Pic's peanut butter, Pineapple Lumps, and the lemon soft drink L&P are uniquely Kiwi snacks."
-      },
-      {
-        "title": "Pharmacy Picks",
-        "description": "Propolis, lanolin cream, and vitamins from pharmacies (chemists) are popular health and skincare buys."
-      },
-      {
-        "title": "Farmers' Markets",
-        "description": "Weekend farmers' markets are a good place to try local cheese, fruit, and honey."
-      }
-    ],
-    "essentialsEn": [
-      {
-        "title": "Apply for an NZeTA",
-        "description": "Even visa-free visitors must apply for an NZeTA (electronic travel authority) through the app or Immigration New Zealand website and pay the tourism levy (IVL) before departure. Approval can take a few days, so apply early."
-      },
-      {
-        "title": "Electrical Adapter",
-        "description": "New Zealand uses Type I plugs (230V, 50Hz). Bring a travel adapter."
-      },
-      {
-        "title": "Sun Protection",
-        "description": "The sun is very strong here. Pack sunscreen, sunglasses, and a hat, even on cloudy days."
-      },
-      {
-        "title": "Car Rental and License",
-        "description": "Many visitors travel by rental car. Bring your home driver's license, plus an International Driving Permit if it isn't in English."
-      },
-      {
-        "title": "Internet Connection",
-        "description": "One NZ, Spark, and 2degrees are the main carriers. Many mountain and national park areas have no signal, so download offline maps."
-      },
-      {
-        "title": "Getting Around",
-        "description": "Rental cars and domestic flights are the easiest way between cities. Auckland public transport accepts AT HOP cards and contactless bank cards."
-      },
-      {
-        "title": "Best Time to Visit",
-        "description": "Seasons are reversed from the Northern Hemisphere. December–February (summer) is best for hiking and sightseeing, and June–August brings ski season around Queenstown. The weather changes quickly, so pack layers."
-      }
-    ],
     "visa": [
       {
         "title": "무비자 입국 (NZeTA 필요)",
         "description": "한국 여권 소지자는 관광 목적으로 최대 90일까지 무비자로 머물 수 있지만, 출발 전에 NZeTA(전자여행허가)를 받아야 합니다. 여권은 출국 예정일로부터 3개월 이상 남아 있어야 하며, 돌아가는 항공권이 필요합니다."
-      }
-    ],
-    "visaEn": [
-      {
-        "title": "Visa Waiver (NZeTA Required)",
-        "description": "US citizens can visit visa-free for up to 90 days but must get an NZeTA before departure. Your passport must be valid for at least 3 months beyond your departure date, and you need an onward or return ticket."
       }
     ],
     "cities": [
@@ -7954,7 +4840,6 @@ export const destinations: Destination[] = [
     "flag": "🇬🇺",
     "languageCode": "en-US",
     "summary": "에메랄드빛 바다와 쇼핑을 가까이서 즐기는 미국령 휴양지 괌 여행 가이드.",
-    "summaryEn": "Guide for traveling to Guam, a US island resort close to Korea with clear seas and shopping.",
     "currency": { "code": "USD", "name": "미국 달러", "nameEn": "US Dollar", "symbol": "$" },
     "manners": [
       { "title": "팁 문화", "description": "미국식 팁 문화가 있습니다. 식당에서는 보통 음식값의 10~15%를 팁으로 주는데, 계산서에 봉사료(service charge)가 이미 붙어 있으면 따로 주지 않아도 됩니다. 호텔 객실 청소나 짐을 들어 준 직원에게도 1~2달러 정도를 줍니다." },
@@ -7985,9 +4870,6 @@ export const destinations: Destination[] = [
     "visa": [
       { "title": "비자 없이 45일", "description": "한국인은 괌·북마리아나 제도 비자면제 프로그램으로 관광 목적이면 비자 없이 최대 45일까지 머물 수 있습니다. 2024년 11월부터는 이 제도로 입국하려면 출발 전에 공식 사이트(g-cnmi-eta.cbp.dhs.gov)에서 전자여행허가(G-CNMI ETA)를 받아야 합니다. 수수료는 없고, 출발 일주일쯤 전에 신청해 두면 안전합니다. 유료 대행 사이트에 주의하세요. 유효한 미국 ESTA가 있으면 ESTA로 입국해도 됩니다(최대 90일). 45일보다 오래 머물거나 미국 본토를 함께 들르면 ESTA나 비자가 필요합니다. 여권은 체류 기간 이상 유효해야 하고 돌아가는 항공권이 있어야 합니다. 입국 조건은 바뀔 수 있으니 출발 전 항공사와 주한미국대사관 안내를 확인하세요." }
     ],
-    "visaEn": [
-      { "title": "45 Days Without a Visa", "description": "Korean tourists can stay up to 45 days without a visa under the Guam-CNMI Visa Waiver Program. Since November 2024 you must get a free G-CNMI Electronic Travel Authorization (ETA) at g-cnmi-eta.cbp.dhs.gov before departure; apply about a week ahead. Travelers with a valid ESTA may enter with it instead (up to 90 days). Longer stays or trips that include the US mainland need an ESTA or a visa. Check the latest rules with your airline before departure." }
-    ],
     "cities": [
       { "name": "Tumon", "nameKo": "투몬" },
       { "name": "Hagatna", "nameKo": "하갓냐" },
@@ -8017,7 +4899,6 @@ export const destinations: Destination[] = [
     "flag": "🇲🇳",
     "languageCode": "mn-MN",
     "summary": "끝없는 초원과 게르, 별이 쏟아지는 밤하늘을 만나는 몽골 여행 가이드.",
-    "summaryEn": "Guide for traveling to Mongolia, with endless steppe, ger camps and starry skies.",
     "currency": { "code": "MNT", "name": "몽골 투그릭", "nameEn": "Mongolian Tögrög", "symbol": "₮" },
     "manners": [
       { "title": "게르 예절", "description": "게르에 들어갈 때 문턱을 밟지 말고, 안에서는 시계 방향으로 움직입니다. 가운데 기둥에 기대거나 그 사이를 지나가지 않는 것이 예의입니다." },
@@ -8048,9 +4929,6 @@ export const destinations: Destination[] = [
     "visa": [
       { "title": "무비자 입국 (한시 시행)", "description": "한국인은 관광 목적으로 최대 90일간 비자 없이 입국할 수 있습니다. 다만 이 비자 면제는 한시 조치로 2026년 12월 31일까지로 안내되어 있어, 그 뒤 여행이라면 연장 여부를 주몽골 대한민국 대사관이나 항공사에서 꼭 확인하세요. 여권은 입국일 기준 6개월 이상 남아 있어야 합니다." }
     ],
-    "visaEn": [
-      { "title": "Visa-Free Entry (Temporary)", "description": "Korean tourists can enter visa-free for up to 90 days. The waiver is a temporary measure announced to run until 31 December 2026, so check whether it has been extended before later trips. Your passport must be valid for at least six months on arrival." }
-    ],
     "cities": [
       { "name": "Ulaanbaatar", "nameKo": "울란바토르" },
       { "name": "Kharkhorin", "nameKo": "하르허린" },
@@ -8080,7 +4958,6 @@ export const destinations: Destination[] = [
     "flag": "🇨🇿",
     "languageCode": "cs-CZ",
     "summary": "동화 같은 붉은 지붕과 중세 골목을 걷는 프라하·체코 여행 가이드.",
-    "summaryEn": "Guide for traveling to the Czech Republic, with Prague's red rooftops and medieval lanes.",
     "currency": { "code": "CZK", "name": "체코 코루나", "nameEn": "Czech Koruna", "symbol": "Kč" },
     "manners": [
       { "title": "팁 문화", "description": "식당에서는 서비스가 만족스러우면 음식값의 10% 안팎을 팁으로 줍니다. 계산할 때 직원에게 팁을 포함한 금액을 말하면 됩니다. 계산서에 봉사료가 이미 붙어 있는지 먼저 확인하세요." },
@@ -8110,9 +4987,6 @@ export const destinations: Destination[] = [
     ],
     "visa": [
       { "title": "무비자 입국 (쉥겐 90일)", "description": "한국인은 관광 목적으로 쉥겐 지역 전체에서 180일 중 최대 90일까지 비자 없이 머물 수 있습니다. 여권은 쉥겐 지역을 떠나는 날로부터 3개월 이상 남아 있어야 하고 발급된 지 10년이 지나지 않아야 합니다. 유럽 출입국 시스템(EES)으로 입국 때 지문과 얼굴 사진을 등록할 수 있고, 사전 여행 허가(ETIAS)는 시행 전이므로 출발 전 시행 여부를 확인하세요." }
-    ],
-    "visaEn": [
-      { "title": "Visa-Free Entry (Schengen 90 Days)", "description": "Korean tourists can stay visa-free in the Schengen Area for up to 90 days within any 180-day period. Your passport must be valid for three months beyond departure and issued within the last ten years. ETIAS has not started yet; check its status before you travel." }
     ],
     "cities": [
       { "name": "Prague", "nameKo": "프라하" },
@@ -8144,7 +5018,6 @@ export const destinations: Destination[] = [
     "flag": "🇦🇪",
     "languageCode": "ar-AE",
     "summary": "사막 위 초고층 빌딩과 전통 시장이 공존하는 두바이·아부다비 여행 가이드.",
-    "summaryEn": "Guide for traveling to the UAE, where desert skyscrapers meet traditional souks in Dubai and Abu Dhabi.",
     "currency": { "code": "AED", "name": "아랍에미리트 디르함", "nameEn": "UAE Dirham", "symbol": "AED" },
     "manners": [
       { "title": "옷차림", "description": "쇼핑몰이나 관공서 같은 공공장소에서는 어깨와 무릎을 가리는 옷이 무난합니다. 모스크에 들어갈 때는 팔다리를 가리고, 여성은 머리카락도 가려야 합니다." },
@@ -8175,9 +5048,6 @@ export const destinations: Destination[] = [
     "visa": [
       { "title": "무비자 입국", "description": "한국인은 관광 목적으로 최대 90일간 비자 없이 입국할 수 있습니다. 여권은 입국일 기준 6개월 이상 남아 있어야 합니다. 입국 조건은 바뀔 수 있으니 출발 전 항공사나 주한 아랍에미리트 대사관 안내를 확인하세요." }
     ],
-    "visaEn": [
-      { "title": "Visa-Free Entry", "description": "Korean tourists can enter the UAE visa-free for up to 90 days. Your passport must be valid for at least six months on arrival. Check the latest rules with your airline before departure." }
-    ],
     "cities": [
       { "name": "Dubai", "nameKo": "두바이" },
       { "name": "Abu Dhabi", "nameKo": "아부다비" },
@@ -8207,7 +5077,6 @@ export const destinations: Destination[] = [
     "flag": "🇱🇦",
     "languageCode": "lo-LA",
     "summary": "느린 메콩강과 사원의 아침, 방비엥의 자연을 즐기는 라오스 여행 가이드.",
-    "summaryEn": "Guide for traveling to Laos, with the slow Mekong, temple mornings and Vang Vieng's nature.",
     "currency": { "code": "LAK", "name": "라오스 낍", "nameEn": "Lao Kip", "symbol": "₭" },
     "manners": [
       { "title": "탁밧(새벽 탁발) 예절", "description": "루앙프라방의 새벽 탁발 행렬은 신앙 의식입니다. 멀리서 조용히 보고, 플래시를 터뜨리거나 승려 앞을 가로막지 마세요. 공양에 참여할 때는 무릎을 꿇거나 앉아서 하고, 어깨와 무릎을 가리는 옷을 입습니다." },
@@ -8237,9 +5106,6 @@ export const destinations: Destination[] = [
     ],
     "visa": [
       { "title": "무비자 입국", "description": "한국인은 관광 목적으로 최대 30일간 비자 없이 입국할 수 있습니다. 여권은 입국일 기준 6개월 이상 남아 있어야 합니다. 30일보다 오래 머물려면 비자가 필요하니 출발 전 주한 라오스 대사관이나 항공사 안내를 확인하세요." }
-    ],
-    "visaEn": [
-      { "title": "Visa-Free Entry", "description": "Korean tourists can enter Laos visa-free for up to 30 days. Your passport must be valid for at least six months on arrival. Longer stays need a visa." }
     ],
     "cities": [
       { "name": "Luang Prabang", "nameKo": "루앙프라방" },
@@ -8271,7 +5137,6 @@ export const destinations: Destination[] = [
     "flag": "🇲🇴",
     "languageCode": "zh-HK",
     "summary": "포르투갈풍 옛 거리와 화려한 리조트가 함께 있는 마카오 여행 가이드.",
-    "summaryEn": "Guide for traveling to Macau, where Portuguese-style old streets meet glittering resorts.",
     "currency": { "code": "MOP", "name": "마카오 파타카", "nameEn": "Macanese Pataca", "symbol": "MOP$" },
     "manners": [
       { "title": "팁 문화", "description": "호텔과 식당 대부분은 계산서에 10% 봉사료를 붙이므로 따로 팁을 주지 않아도 됩니다. 서비스가 좋았다면 잔돈을 남기는 정도면 충분합니다." },
@@ -8302,9 +5167,6 @@ export const destinations: Destination[] = [
     "visa": [
       { "title": "무비자 입국", "description": "한국인은 관광 목적으로 최대 90일간 비자 없이 입국할 수 있습니다. 여권은 체류 기간 이상 남아 있어야 하며, 홍콩·중국 본토는 따로 입국 심사를 받습니다. 입국 조건은 바뀔 수 있으니 출발 전 외교부 해외안전여행 누리집에서 확인하세요." }
     ],
-    "visaEn": [
-      { "title": "Visa-Free Entry", "description": "Korean tourists can enter Macau visa-free for up to 90 days. Your passport must be valid for the length of your stay. Hong Kong and mainland China have separate immigration checks. Check the latest rules before departure." }
-    ],
     "cities": [
       { "name": "Macau", "nameKo": "마카오" },
       { "name": "Taipa", "nameKo": "타이파" },
@@ -8334,7 +5196,6 @@ export const destinations: Destination[] = [
     "flag": "🇲🇵",
     "languageCode": "en-US",
     "summary": "맑은 바다와 산호섬, 가족 리조트가 가까운 미국령 휴양지 사이판 여행 가이드.",
-    "summaryEn": "Guide for traveling to Saipan, a US island resort with clear lagoons and family-friendly resorts.",
     "currency": { "code": "USD", "name": "미국 달러", "nameEn": "US Dollar", "symbol": "$" },
     "manners": [
       { "title": "팁 문화", "description": "미국식 팁 문화가 있습니다. 식당에서는 음식값의 10~15%를 팁으로 주는데, 계산서에 봉사료가 이미 붙어 있으면 따로 주지 않아도 됩니다." },
@@ -8365,9 +5226,6 @@ export const destinations: Destination[] = [
     "visa": [
       { "title": "비자 없이 45일", "description": "한국인은 괌·북마리아나 제도 비자면제 프로그램으로 관광 목적이면 비자 없이 최대 45일까지 머물 수 있습니다. 2024년 11월부터는 이 제도로 입국하려면 출발 전에 공식 사이트(g-cnmi-eta.cbp.dhs.gov)에서 전자여행허가(G-CNMI ETA)를 받아야 합니다. 수수료는 없고, 출발 일주일쯤 전에 신청해 두면 안전합니다. 유료 대행 사이트에 주의하세요. 유효한 미국 ESTA가 있으면 ESTA로 입국해도 됩니다(최대 90일). 여권은 체류 기간 이상 유효해야 하고 돌아가는 항공권이 있어야 합니다. 입국 조건은 바뀔 수 있으니 출발 전 항공사와 주한미국대사관 안내를 확인하세요." }
     ],
-    "visaEn": [
-      { "title": "45 Days Without a Visa", "description": "Korean tourists can stay up to 45 days without a visa under the Guam-CNMI Visa Waiver Program. Since November 2024 you must get a free G-CNMI Electronic Travel Authorization (ETA) at g-cnmi-eta.cbp.dhs.gov before departure; apply about a week ahead. Travelers with a valid ESTA may enter with it instead (up to 90 days). Check the latest rules with your airline before departure." }
-    ],
     "cities": [
       { "name": "Garapan", "nameKo": "가라판" },
       { "name": "Susupe", "nameKo": "수수페" },
@@ -8397,7 +5255,6 @@ export const destinations: Destination[] = [
     "flag": "🇭🇷",
     "languageCode": "hr-HR",
     "summary": "아드리아해의 성벽 도시와 에메랄드빛 호수를 잇는 크로아티아 여행 가이드.",
-    "summaryEn": "Guide for traveling to Croatia, from walled towns on the Adriatic to emerald lakes.",
     "currency": { "code": "EUR", "name": "유로", "nameEn": "Euro", "symbol": "€" },
     "manners": [
       { "title": "팁 문화", "description": "식당에서는 서비스가 만족스러우면 음식값의 10% 안팎을 팁으로 줍니다. 카페에서는 잔돈을 남기는 정도면 충분합니다." },
@@ -8427,9 +5284,6 @@ export const destinations: Destination[] = [
     ],
     "visa": [
       { "title": "무비자 입국 (솅겐 90일)", "description": "크로아티아는 2023년부터 솅겐 지역입니다. 한국인은 관광 목적으로 솅겐 지역 전체에서 180일 중 최대 90일까지 비자 없이 머물 수 있으며, 다른 솅겐 국가에서 머문 날도 함께 셉니다. 여권은 솅겐 지역을 떠나는 날로부터 3개월 이상 남아 있어야 하고 발급된 지 10년이 지나지 않아야 합니다. 입국 때 유럽 출입국 시스템(EES)에 지문과 얼굴 사진을 등록합니다. 사전 여행 허가(ETIAS)는 시행 전이므로 출발 전 공식 사이트(travel-europe.europa.eu)에서 시행 여부를 확인하세요." }
-    ],
-    "visaEn": [
-      { "title": "Visa-Free Entry (Schengen 90 Days)", "description": "Croatia joined the Schengen Area in 2023. Korean tourists can stay visa-free in the Schengen Area for up to 90 days within any 180-day period, counting days spent in other Schengen countries. Your passport must be valid for at least 3 months after leaving the Schengen Area and issued within the last 10 years. The Entry/Exit System (EES) records your fingerprints and face at the border. ETIAS has not launched yet; check travel-europe.europa.eu before you go." }
     ],
     "cities": [
       { "name": "Zagreb", "nameKo": "자그레브" },
@@ -8461,7 +5315,6 @@ export const destinations: Destination[] = [
     "flag": "🇺🇿",
     "languageCode": "uz-UZ",
     "summary": "푸른 돔의 모스크와 실크로드 옛 도시를 기차로 잇는 우즈베키스탄 여행 가이드.",
-    "summaryEn": "Guide for traveling to Uzbekistan, linking blue-domed Silk Road cities by train.",
     "currency": { "code": "UZS", "name": "우즈베키스탄 숨", "nameEn": "Uzbekistani Som", "symbol": "soʻm" },
     "manners": [
       { "title": "모스크·영묘 예절", "description": "모스크와 영묘에 들어갈 때는 어깨와 무릎을 가리고, 여성은 스카프를 챙기면 좋습니다. 기도 중인 사람 앞을 지나가거나 촬영하지 마세요." },
@@ -8491,9 +5344,6 @@ export const destinations: Destination[] = [
     ],
     "visa": [
       { "title": "무비자 입국 (30일)", "description": "한국인은 관광 목적으로 최대 30일간 비자 없이 입국할 수 있습니다. 여권은 입국일로부터 3개월 이상 남아 있어야 안전합니다. 외국인은 머무는 곳마다 체류 등록을 해야 하는데, 호텔에 묵으면 호텔이 대신 해 줍니다. 민박이나 지인 집에 묵으면 직접 등록해야 하니 숙소에 확인하세요. 입국 조건은 바뀔 수 있으니 출발 전 주한우즈베키스탄대사관 안내를 확인하세요." }
-    ],
-    "visaEn": [
-      { "title": "Visa-Free Entry (30 Days)", "description": "Korean tourists can enter Uzbekistan visa-free for up to 30 days. A passport valid for at least 3 months from entry is recommended. Foreigners must register their stay; hotels do this automatically, but if you stay in a private home you need to register yourself. Check the latest rules before departure." }
     ],
     "cities": [
       { "name": "Tashkent", "nameKo": "타슈켄트" },
@@ -8525,7 +5375,6 @@ export const destinations: Destination[] = [
     "flag": "🇮🇸",
     "languageCode": "is-IS",
     "summary": "폭포와 빙하, 오로라를 따라 섬을 한 바퀴 도는 아이슬란드 여행 가이드.",
-    "summaryEn": "Guide for traveling to Iceland, circling the island for waterfalls, glaciers, and the northern lights.",
     "currency": { "code": "ISK", "name": "아이슬란드 크로나", "nameEn": "Icelandic Króna", "symbol": "kr" },
     "manners": [
       { "title": "수영장·온천 샤워", "description": "수영장과 온천에 들어가기 전에는 탈의실에서 수영복을 벗고 몸을 씻는 것이 규칙입니다. 직원이 확인하기도 하니 꼭 지키세요." },
@@ -8557,9 +5406,6 @@ export const destinations: Destination[] = [
     "visa": [
       { "title": "무비자 입국 (솅겐 90일)", "description": "아이슬란드는 EU 회원국은 아니지만 솅겐 지역입니다. 한국인은 관광 목적으로 솅겐 지역 전체에서 180일 중 최대 90일까지 비자 없이 머물 수 있으며, 다른 솅겐 국가에서 머문 날도 함께 셉니다. 여권은 솅겐 지역을 떠나는 날로부터 3개월 이상 남아 있어야 하고 발급된 지 10년이 지나지 않아야 합니다. 입국 때 유럽 출입국 시스템(EES)에 지문과 얼굴 사진을 등록합니다. 사전 여행 허가(ETIAS)는 시행 전이므로 출발 전 공식 사이트(travel-europe.europa.eu)에서 시행 여부를 확인하세요." }
     ],
-    "visaEn": [
-      { "title": "Visa-Free Entry (Schengen 90 Days)", "description": "Iceland is not in the EU but is part of the Schengen Area. Korean tourists can stay visa-free in the Schengen Area for up to 90 days within any 180-day period, counting days spent in other Schengen countries. Your passport must be valid for at least 3 months after leaving the Schengen Area and issued within the last 10 years. The Entry/Exit System (EES) records your fingerprints and face at the border. ETIAS has not launched yet; check travel-europe.europa.eu before you go." }
-    ],
     "cities": [
       { "name": "Reykjavik", "nameKo": "레이캬비크" },
       { "name": "Vik", "nameKo": "비크" },
@@ -8590,7 +5436,6 @@ export const destinations: Destination[] = [
     "flag": "🇧🇪",
     "languageCode": "nl-BE",
     "summary": "중세 운하 도시와 초콜릿, 와플, 맥주를 기차로 잇는 벨기에 여행 가이드.",
-    "summaryEn": "Guide for traveling to Belgium, linking medieval canal towns, chocolate, waffles, and beer by train.",
     "currency": { "code": "EUR", "name": "유로", "nameEn": "Euro", "symbol": "€" },
     "manners": [
       { "title": "지역마다 다른 언어", "description": "북쪽 플랑드르(브뤼헤·겐트·안트베르펜)는 네덜란드어, 남쪽 왈로니아는 프랑스어를 쓰고 브뤼셀은 두 언어를 함께 씁니다. 플랑드르에서는 프랑스어보다 영어로 말을 거는 편이 좋습니다." },
@@ -8623,9 +5468,6 @@ export const destinations: Destination[] = [
     "visa": [
       { "title": "무비자 입국 (솅겐 90일)", "description": "한국인은 관광 목적으로 솅겐 지역 전체에서 180일 중 최대 90일까지 비자 없이 머물 수 있으며, 다른 솅겐 국가에서 머문 날도 함께 셉니다. 여권은 솅겐 지역을 떠나는 날로부터 3개월 이상 남아 있어야 하고 발급된 지 10년이 지나지 않아야 합니다. 입국 때 유럽 출입국 시스템(EES)에 지문과 얼굴 사진을 등록합니다. 사전 여행 허가(ETIAS)는 시행 전이므로 출발 전 공식 사이트(travel-europe.europa.eu)에서 시행 여부를 확인하세요." }
     ],
-    "visaEn": [
-      { "title": "Visa-Free Entry (Schengen 90 Days)", "description": "Korean tourists can stay visa-free in the Schengen Area for up to 90 days within any 180-day period, counting days spent in other Schengen countries. Your passport must be valid for at least 3 months after leaving the Schengen Area and issued within the last 10 years. The Entry/Exit System (EES) records your fingerprints and face at the border. ETIAS has not launched yet; check travel-europe.europa.eu before you go." }
-    ],
     "cities": [
       { "name": "Brussels", "nameKo": "브뤼셀" },
       { "name": "Bruges", "nameKo": "브뤼헤" },
@@ -8656,7 +5498,6 @@ export const destinations: Destination[] = [
     "flag": "🇫🇮",
     "languageCode": "fi-FI",
     "summary": "헬싱키의 디자인 거리와 라플란드의 오로라, 사우나를 즐기는 핀란드 여행 가이드.",
-    "summaryEn": "Guide for traveling to Finland, from Helsinki's design streets to Lapland's northern lights and saunas.",
     "currency": { "code": "EUR", "name": "유로", "nameEn": "Euro", "symbol": "€" },
     "manners": [
       { "title": "사우나 예절", "description": "공용 사우나는 남녀가 따로 쓰고 보통 수영복 없이 들어갑니다. 들어가기 전에 샤워하고, 앉을 때는 작은 수건이나 깔개를 깔아요. 수영복을 입어야 하는 곳도 있으니 안내를 확인하세요." },
@@ -8686,9 +5527,6 @@ export const destinations: Destination[] = [
     ],
     "visa": [
       { "title": "무비자 입국 (솅겐 90일)", "description": "한국인은 관광 목적으로 솅겐 지역 전체에서 180일 중 최대 90일까지 비자 없이 머물 수 있으며, 다른 솅겐 국가에서 머문 날도 함께 셉니다. 여권은 솅겐 지역을 떠나는 날로부터 3개월 이상 남아 있어야 하고 발급된 지 10년이 지나지 않아야 합니다. 입국 때 유럽 출입국 시스템(EES)에 지문과 얼굴 사진을 등록합니다. 사전 여행 허가(ETIAS)는 시행 전이므로 출발 전 공식 사이트(travel-europe.europa.eu)에서 시행 여부를 확인하세요." }
-    ],
-    "visaEn": [
-      { "title": "Visa-Free Entry (Schengen 90 Days)", "description": "Korean tourists can stay visa-free in the Schengen Area for up to 90 days within any 180-day period, counting days spent in other Schengen countries. Your passport must be valid for at least 3 months after leaving the Schengen Area and issued within the last 10 years. The Entry/Exit System (EES) records your fingerprints and face at the border. ETIAS has not launched yet; check travel-europe.europa.eu before you go." }
     ],
     "cities": [
       { "name": "Helsinki", "nameKo": "헬싱키" },
@@ -8720,7 +5558,6 @@ export const destinations: Destination[] = [
     "flag": "🇸🇮",
     "languageCode": "sl-SI",
     "summary": "알프스 호수와 동굴, 아드리아해 항구 마을을 가까이 잇는 슬로베니아 여행 가이드.",
-    "summaryEn": "Guide for traveling to Slovenia, linking Alpine lakes, caves, and Adriatic harbor towns.",
     "currency": { "code": "EUR", "name": "유로", "nameEn": "Euro", "symbol": "€" },
     "manners": [
       { "title": "인사", "description": "가게나 식당에 들어갈 때 '도베르 단(안녕하세요)', 나올 때 '흐발라(감사합니다)'라고 인사하면 좋아합니다." },
@@ -8750,9 +5587,6 @@ export const destinations: Destination[] = [
     ],
     "visa": [
       { "title": "무비자 입국 (솅겐 90일)", "description": "한국인은 관광 목적으로 솅겐 지역 전체에서 180일 중 최대 90일까지 비자 없이 머물 수 있으며, 다른 솅겐 국가에서 머문 날도 함께 셉니다. 여권은 솅겐 지역을 떠나는 날로부터 3개월 이상 남아 있어야 하고 발급된 지 10년이 지나지 않아야 합니다. 입국 때 유럽 출입국 시스템(EES)에 지문과 얼굴 사진을 등록합니다. 사전 여행 허가(ETIAS)는 시행 전이므로 출발 전 공식 사이트(travel-europe.europa.eu)에서 시행 여부를 확인하세요." }
-    ],
-    "visaEn": [
-      { "title": "Visa-Free Entry (Schengen 90 Days)", "description": "Korean tourists can stay visa-free in the Schengen Area for up to 90 days within any 180-day period, counting days spent in other Schengen countries. Your passport must be valid for at least 3 months after leaving the Schengen Area and issued within the last 10 years. The Entry/Exit System (EES) records your fingerprints and face at the border. ETIAS has not launched yet; check travel-europe.europa.eu before you go." }
     ],
     "cities": [
       { "name": "Ljubljana", "nameKo": "류블랴나" },

@@ -4,7 +4,6 @@ export interface LatLng {
   lng: number;
 }
 
-/** 다국어 필드 대부분은 한국어 기본값 + 선택적 영어(En) 값 구조 */
 export interface InfoItem {
   title: string;
   description: string;
@@ -14,7 +13,6 @@ export interface InfoItem {
 export interface EssentialItem {
   title: string;
   description?: string;
-  titleEn?: string;
   link?: string;
   iframe?: string;
 }
@@ -91,19 +89,13 @@ export interface Destination {
   /** BCP 47 언어 태그 (회화 음성 재생용, 예: ja-JP) */
   languageCode: string;
   summary: string;
-  summaryEn: string;
   currency: Currency;
   cities: City[];
   manners: InfoItem[];
-  mannersEn?: InfoItem[];
   souvenirs: InfoItem[];
-  souvenirsEn?: InfoItem[];
   market: InfoItem[];
-  marketEn?: InfoItem[];
   essentials: EssentialItem[];
-  essentialsEn?: EssentialItem[];
   visa: InfoItem[];
-  visaEn: InfoItem[];
   /** src/data/phrases.ts 의 phraseSets 키 */
   phraseSet: string;
   profile: CountryProfile;

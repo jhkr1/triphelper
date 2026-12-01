@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { Footer, TopBar } from "@/components/layout/TopBar";
 import { BoardList } from "@/components/board/BoardList";
 import { LoginGate } from "@/components/layout/LoginGate";
@@ -28,7 +29,10 @@ export default function BoardPage() {
       <main className="planner">
         <div className="wrap">
           <LoginGate title="로그인하고 여행 동선을 둘러보세요" desc="다른 여행자가 올린 나라별 동선을 보고, 마음에 들면 내 일정으로 가져올 수 있어요.">
-            <BoardList countries={countries} />
+            {/* 필터는 주소(?country=&nights=&tab=)에서 읽어 이 부분만 브라우저에서 그린다 */}
+            <Suspense fallback={<p className="board__msg">불러오는 중…</p>}>
+              <BoardList countries={countries} />
+            </Suspense>
           </LoginGate>
         </div>
       </main>

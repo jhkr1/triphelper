@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
 import { Icon } from "@/components/ui/Icon";
 import { PostCard, type BoardCountry } from "@/components/board/PostCard";
@@ -16,26 +17,20 @@ type Tab = "all" | "saved";
 
 /** 나라별 여행 동선 게시판 (전체 공개 글, 최신순) + 내가 저장한 동선. 필터·탭은 주소(?country=&nights=, ?tab=saved)에 남겨 공유·뒤로 가기가 되게 */
 export function BoardList({ countries }: { countries: BoardCountry[] }) {
-  const [country, setCountry] = useState<string>("");
-  const [nights, setNights] = useState<NightFilter>("all");
-  const [tab, setTab] = useState<Tab>("all");
-  const [ready, setReady] = useState(false);
-  const [state, setState] = useState<State>({ status: "loading" });
+  // 필터·탭은 주소가 정한다 (상단 '동선 게시판' 링크처럼 같은 화면에서 주소만 바뀌어도 따라가게)
+  const sp = useSearchParams();
+  const tab: Tab = sp.get("tab") === "saved" ? "saved" : "all";
+  const qc = sp.get("country") ?? "";
+  const country = tab === "all" && countries.some((x) => x.slug === qc) ? qc : "";
+  const qn = sp.get("nights");
+  const nights: NightFilter = tab === "all" && NIGHT_FILTERS.some((x) => x.id === qn) ? (qn as NightFilter) : "all";
+  const key = tab === "saved" ? "saved" : `${country}|${nights}`;
+
+  // 불러온 결과는 어느 필터의 것인지(key)와 함께 둔다. 필터가 바뀌면 새 결과가 올 때까지 '불러오는 중'
+  const [loaded, setLoaded] = useState<{ key: string; state: State } | null>(null);
+  const state: State = loaded?.key === key ? loaded.state : { status: "loading" };
   const [loadingMore, setLoadingMore] = useState(false);
   const countryOf = (slug: string) => countries.find((c) => c.slug === slug);
-
-  // 주소에서 처음 필터 읽기 (정적 페이지라 브라우저에서)
-  useEffect(() => {
-    const q = new URLSearchParams(window.location.search);
-    const c = q.get("country") ?? "";
-    const n = q.get("nights") as NightFilter | null;
-    // 외부(주소)에서 값을 한 번 가져오는 것이라 effect 안에서 state를 정한다
-    // eslint-disable-next-line react-hooks/set-state-in-effect
-    if (countries.some((x) => x.slug === c)) setCountry(c);
-    if (n && NIGHT_FILTERS.some((x) => x.id === n)) setNights(n);
-    if (q.get("tab") === "saved") setTab("saved");
-    setReady(true);
-  }, [countries]);
 
   const load = useCallback(async (before?: string) => {
     const items = tab === "saved" ? await listSavedPosts(before) : await listPosts({ country: country || undefined, nights, before });
@@ -43,18 +38,14 @@ export function BoardList({ countries }: { countries: BoardCountry[] }) {
   }, [tab, country, nights]);
 
   useEffect(() => {
-    if (!ready || !authEnabled) return;
+    if (!authEnabled) return;
     let alive = true;
-    const q = new URLSearchParams();
-    if (tab === "saved") q.set("tab", "saved");
-    else {
-      if (country) q.set("country", country);
-      if (nights !== "all") q.set("nights", nights);
-    }
-    history.replaceState(null, "", `${window.location.pathname}${q.size ? `?${q}` : ""}`);
-    load().then((r) => { if (alive) setState({ status: "done", ...r }); }, () => { if (alive) setState({ status: "error" }); });
+    load().then(
+      (r) => { if (alive) setLoaded({ key, state: { status: "done", ...r } }); },
+      () => { if (alive) setLoaded({ key, state: { status: "error" } }); },
+    );
     return () => { alive = false; };
-  }, [ready, tab, country, nights, load]);
+  }, [key, load]);
 
   async function more() {
     if (state.status !== "done") return;
@@ -62,13 +53,23 @@ export function BoardList({ countries }: { countries: BoardCountry[] }) {
     try {
       const last = state.items.at(-1);
       const r = await load(last && ("savedAt" in last ? last.savedAt : last.publishedAt));
-      setState({ status: "done", items: [...state.items, ...r.items], more: r.more });
+      setLoaded({ key, state: { status: "done", items: [...state.items, ...r.items], more: r.more } });
     } finally { setLoadingMore(false); }
   }
 
-  const pick = (c: string) => { setState({ status: "loading" }); setCountry(c); };
-  const pickNights = (n: NightFilter) => { setState({ status: "loading" }); setNights(n); };
-  const pickTab = (t: Tab) => { if (t !== tab) { setState({ status: "loading" }); setTab(t); } };
+  /** 주소를 바꿔 필터를 고른다 (기록은 쌓지 않음: 글을 보고 '뒤로' 오면 고른 필터 그대로) */
+  function go(next: { tab: Tab; country?: string; nights?: NightFilter }) {
+    const q = new URLSearchParams();
+    if (next.tab === "saved") q.set("tab", "saved");
+    else {
+      if (next.country) q.set("country", next.country);
+      if (next.nights && next.nights !== "all") q.set("nights", next.nights);
+    }
+    history.replaceState(null, "", `${window.location.pathname}${q.size ? `?${q}` : ""}`);
+  }
+  const pick = (c: string) => go({ tab: "all", country: c, nights });
+  const pickNights = (n: NightFilter) => go({ tab: "all", country, nights: n });
+  const pickTab = (t: Tab) => { if (t !== tab) go({ tab: t }); };
   const saved = tab === "saved";
   const current = saved ? undefined : countryOf(country);
 

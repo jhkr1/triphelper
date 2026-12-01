@@ -49,6 +49,13 @@ test("로그인하지 않고 플래너를 열면 로그인 안내가 나온다",
   noErrors();
 });
 
+test("로그인하지 않고 글쓴이 페이지를 열면 로그인 안내가 나온다", async ({ page }) => {
+  const noErrors = failOnPageError(page);
+  await page.goto("/board/author/?u=00000000-0000-0000-0000-000000000000");
+  await expect(page.getByRole("heading", { name: "로그인하고 여행자의 동선을 둘러보세요" })).toBeVisible();
+  noErrors();
+});
+
 test.describe("플래너 (공유 링크로 손님 모드)", () => {
   test.beforeEach(async ({ page }) => {
     await page.goto(await sharedTripPath());

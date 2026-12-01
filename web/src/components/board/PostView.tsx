@@ -10,6 +10,7 @@ import { TripMap } from "@/components/trip/TripMap";
 import { RouteDays } from "@/components/trip/RouteDays";
 import { friendlyError } from "@/lib/errors";
 import { flagUrl } from "@/lib/geo";
+import { authorPath } from "@/lib/site";
 import { authEnabled, authStore, enabledProviders, signIn } from "@/lib/supabase";
 import { LOADING, tripStore } from "@/lib/trip-store";
 import { flushSave } from "@/lib/trip-sync";
@@ -150,8 +151,15 @@ export function PostView({ countries }: { countries: PlannerCountry[] }) {
         </p>
         {post.tags.length > 0 && <p className="post__tags">{post.tags.map((t) => <span key={t}>#{t}</span>)}</p>}
         <p className="post__by">
-          <UserAvatar id={post.userId} src={post.avatar} size={28} />
-          <b>{post.nickname}</b>
+          {meId ? (
+            // 글쓴이 페이지는 로그인해야 보인다 (링크로 글만 연 사람에게는 이름만)
+            <Link className="post__author" href={authorPath(post.userId)}>
+              <UserAvatar id={post.userId} src={post.avatar} size={28} />
+              <b>{post.nickname}</b>
+            </Link>
+          ) : (
+            <><UserAvatar id={post.userId} src={post.avatar} size={28} /><b>{post.nickname}</b></>
+          )}
         </p>
         {post.summary && <p className="post__summary">{post.summary}</p>}
 

@@ -6,6 +6,7 @@ import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { useApp } from "@/components/providers/AppProviders";
 import { Icon } from "@/components/ui/Icon";
 import { UserAvatar } from "@/components/ui/UserAvatar";
+import { authorPath } from "@/lib/site";
 import { authEnabled, authStore, enabledProviders, PROVIDERS, signIn, signOut, type ProviderId } from "@/lib/supabase";
 
 /** 소셜 로그인 버튼 모양 (각 회사 안내에 맞춘 색) */
@@ -81,6 +82,11 @@ export function AccountMenu() {
               <UserAvatar id={me.id} src={me.avatar} className="acct__avatar" />
               <span><b>{me.nickname}</b>님</span>
             </p>
+          ) : null}
+          {me ? (
+            <Link className="acct__row acct__mine" href={authorPath(me.id)} onClick={() => setOpen(false)}>
+              <Icon name="pin" /><span>내가 올린 동선</span>
+            </Link>
           ) : authEnabled && providers.length > 0 ? (
             <div className="acct__login">
               <p className="acct__title">로그인하고 일정을 저장하세요</p>

@@ -13,6 +13,9 @@ export const CONTACT_EMAIL = "";
 /** public/ 폴더 파일 주소 (예: withBase("/maplibre-gl-worker.mjs")) */
 export const withBase = (path: string) => BASE_PATH + path;
 
+/** 글쓴이 페이지 주소 (앱 안 링크용, <Link>가 BASE_PATH를 붙인다) */
+export const authorPath = (userId: string) => `/board/author/?u=${encodeURIComponent(userId)}`;
+
 /**
  * 카카오톡·메신저 링크 미리보기(og:image). 1200×630 (public/og-image.png)
  * Next는 페이지에서 openGraph를 정하면 레이아웃의 openGraph를 통째로 바꾸므로, 페이지마다 og()로 이미지까지 넣는다.

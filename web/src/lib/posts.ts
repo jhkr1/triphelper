@@ -218,6 +218,39 @@ export async function listPosts(opts: { country?: string; nights?: NightFilter; 
   return (data as unknown as Row[]).map(toSummary);
 }
 
+/** 글쓴이 페이지의 글 (링크 공유 글은 글쓴이 본인에게만 온다: posts 읽기 정책) */
+export interface AuthorPost extends PostSummary {
+  visibility: Visibility;
+}
+
+export const AUTHOR_MAX = 200;
+
+/**
+ * 한 사람이 올린 게시판 글 (전체 공개 먼저 최신순, 그다음 링크 공유 글). 남에게는 전체 공개 글만 보인다.
+ * 한 사람의 글은 많지 않아 한 번에 받는다 (나라별 개수·첫 글 같은 요약도 브라우저에서 센다).
+ */
+export async function listAuthorPosts(userId: string): Promise<AuthorPost[]> {
+  const { data, error } = await (await db()).from("posts")
+    .select("share_code, user_id, title, country, city, nights, month, tags, place_count, preview, covers, published_at, updated_at, comment_count, save_count, visibility, profiles!posts_user_id_fkey(nickname, avatar_url)")
+    .eq("user_id", userId)
+    .order("published_at", { ascending: false, nullsFirst: false }).order("updated_at", { ascending: false })
+    .limit(AUTHOR_MAX);
+  if (error) throw error;
+  type AuthorRow = Row & { visibility: Visibility; updated_at: string };
+  return (data as unknown as AuthorRow[]).map((r) => ({
+    ...toSummary({ ...r, published_at: r.published_at ?? r.updated_at }),
+    visibility: r.visibility,
+  }));
+}
+
+/** 글쓴이 닉네임·그림 (글이 하나도 없어도). 없는 사람이면 null */
+export async function getAuthor(userId: string): Promise<{ nickname: string; avatar?: string } | null> {
+  const { data, error } = await (await db()).from("profiles").select("nickname, avatar_url").eq("id", userId).maybeSingle();
+  if (error) throw error;
+  if (!data) return null;
+  return { nickname: data.nickname ?? "여행자", ...(data.avatar_url ? { avatar: data.avatar_url as string } : {}) };
+}
+
 const toSummary = (r: Row): PostSummary => ({
   shareCode: r.share_code, userId: r.user_id, title: r.title, country: r.country, city: r.city, nights: r.nights, month: r.month, tags: r.tags,
   placeCount: r.place_count, preview: r.preview ?? [], covers: r.covers ?? [], publishedAt: r.published_at, commentCount: r.comment_count ?? 0,

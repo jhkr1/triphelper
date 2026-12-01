@@ -161,3 +161,27 @@
 .planner .cmt__login p{margin:0;color:var(--text2);font-size:.9rem}
 .planner .cmt__login .acct__sso{width:auto;height:40px;padding:0 18px}
 @media (hover:none){.planner .cmt__formbar small{visibility:hidden}}
+
+/* 글쓴이 페이지 (/board/author/?u=) */
+.planner .author__hd{display:flex;flex-wrap:wrap;gap:18px 24px;align-items:center;padding:24px;border:1px solid var(--line);border-radius:20px;background:var(--card)}
+.planner .author__hd>.uav{width:80px;height:80px;flex:none}
+.planner .author__who{flex:1 1 280px;min-width:0}
+.planner .author__me{margin:0 0 2px;font-size:.8rem;font-weight:700;color:var(--blue)}
+.planner .author__who h1{margin:0 0 4px;font-size:clamp(1.5rem,4vw,2rem);line-height:1.25;overflow-wrap:anywhere}
+.planner .author__sub{margin:0;color:var(--text2);font-size:.92rem}
+.planner .author__stats{display:flex;flex-wrap:wrap;gap:6px 24px;margin:14px 0 0}
+.planner .author__stats>div{display:flex;gap:6px;align-items:baseline}
+.planner .author__stats dt{font-size:.85rem;color:var(--mute)}
+.planner .author__stats dd{margin:0;font-weight:800;font-size:1.1rem;font-variant-numeric:tabular-nums}
+.planner .author__acts{display:flex;flex-wrap:wrap;gap:8px}
+.planner .author__acts .icon{width:16px;height:16px}
+.planner .author__note{display:grid;gap:6px;margin-top:14px;padding:14px 16px;border-radius:14px;background:var(--soft);color:var(--text2);font-size:.9rem;line-height:1.6}
+.planner .author__note p{margin:0}
+.planner .author__note b{color:var(--ink)}
+.planner .author__bar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;margin:28px 0 14px}
+.planner .author__bar h2{margin:0;font-size:1.15rem}
+.planner .pcard__badge{justify-self:start}
+.planner .post__author{display:inline-flex;align-items:center;gap:8px;color:inherit;text-decoration:none;border-radius:99px}
+.planner .post__author:hover b,.planner .cmt__author:hover b{color:var(--blue);text-decoration:underline}
+.planner .cmt__author{color:inherit;text-decoration:none}
+@media (max-width:560px){.planner .author__hd{padding:18px}.planner .author__hd>.uav{width:64px;height:64px}}

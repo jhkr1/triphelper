@@ -460,3 +460,6 @@ button.acct__row:hover{background:var(--soft)}
 }
 @media (prefers-reduced-motion:reduce){.help__fab{transition:none}}
 @media print{.help__fab,.help__panel,.help__scrim{display:none}}
+a.acct__row{text-decoration:none}
+a.acct__row:hover{background:var(--soft)}
+.acct__mine{margin-bottom:4px}

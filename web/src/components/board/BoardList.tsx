@@ -3,15 +3,13 @@
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import { Icon } from "@/components/ui/Icon";
-import { UserAvatar } from "@/components/ui/UserAvatar";
-import { PostThumb } from "@/components/board/RouteThumb";
+import { PostCard, type BoardCountry } from "@/components/board/PostCard";
 import { flagUrl } from "@/lib/geo";
 import { authEnabled } from "@/lib/supabase";
-import { listPosts, listSavedPosts, NIGHT_FILTERS, PAGE_SIZE, timeAgo, type NightFilter, type PostSummary, type SavedPost } from "@/lib/posts";
+import { listPosts, listSavedPosts, NIGHT_FILTERS, PAGE_SIZE, type NightFilter, type PostSummary, type SavedPost } from "@/lib/posts";
 
-export interface BoardCountry { slug: string; name: string; countryCode: string }
+export type { BoardCountry };
 
-const nightsText = (n: number) => (n ? `${n}박 ${n + 1}일` : "당일치기");
 type State = { status: "loading" } | { status: "error" } | { status: "done"; items: (PostSummary | SavedPost)[]; more: boolean };
 /** all: 전체 공개 글 · saved: 내가 저장한 글 */
 type Tab = "all" | "saved";
@@ -131,37 +129,9 @@ export function BoardList({ countries }: { countries: BoardCountry[] }) {
       ) : (
         <>
           <ul className="board__grid">
-            {state.items.map((p) => {
-              const c = countryOf(p.country);
-              return (
-                <li key={p.shareCode}>
-                  <Link className="pcard" href={`/board/post/?c=${encodeURIComponent(p.shareCode)}`}>
-                    <PostThumb covers={p.covers} preview={p.preview} label={p.title} />
-                    <div className="pcard__body">
-                      <b className="pcard__title">{p.title}</b>
-                      <span className="pcard__meta">
-                        {c && (
-                          // eslint-disable-next-line @next/next/no-img-element -- 작은 외부 국기 이미지
-                          <img src={flagUrl(c.countryCode)} alt="" />
-                        )}
-                        {[p.city || c?.name, nightsText(p.nights), p.month ? `${p.month}월` : null, `장소 ${p.placeCount}곳`].filter(Boolean).join(" · ")}
-                      </span>
-                      {p.tags.length > 0 && <span className="pcard__tags">{p.tags.map((t) => <i key={t}>#{t}</i>)}</span>}
-                      <span className="pcard__by">
-                        <UserAvatar id={p.userId} src={p.avatar} size={20} />
-                        {p.nickname} · {timeAgo(p.publishedAt)}
-                        {(p.saveCount > 0 || p.commentCount > 0) && (
-                          <span className="pcard__counts">
-                            {p.saveCount > 0 && <em className="pcard__cmt" aria-label={`저장 ${p.saveCount}명`}><Icon name="bookmark" />{p.saveCount}</em>}
-                            {p.commentCount > 0 && <em className="pcard__cmt" aria-label={`댓글 ${p.commentCount}개`}><Icon name="message" />{p.commentCount}</em>}
-                          </span>
-                        )}
-                      </span>
-                    </div>
-                  </Link>
-                </li>
-              );
-            })}
+            {state.items.map((p) => (
+              <li key={p.shareCode}><PostCard p={p} country={countryOf(p.country)} /></li>
+            ))}
           </ul>
           {state.more && (
             <div className="board__more">

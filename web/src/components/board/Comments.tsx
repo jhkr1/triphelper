@@ -1,8 +1,10 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useRef, useState, useSyncExternalStore, type FormEvent, type KeyboardEvent } from "react";
 import { UserAvatar } from "@/components/ui/UserAvatar";
 import { friendlyError } from "@/lib/errors";
+import { authorPath } from "@/lib/site";
 import { authEnabled, authStore, enabledProviders, PROVIDERS, signIn } from "@/lib/supabase";
 import { addComment, COMMENT_MAX, deleteComment, editComment, listComments, timeAgo, type Comment, type Post } from "@/lib/posts";
 
@@ -136,7 +138,7 @@ export function Comments({ post }: { post: Post }) {
                 <Avatar c={c} />
                 <div className="cmt__main">
                   <p className="cmt__hd">
-                    <b>{c.nickname}</b>
+                    {me ? <Link className="cmt__author" href={authorPath(c.userId)}><b>{c.nickname}</b></Link> : <b>{c.nickname}</b>}
                     {c.userId === post.userId && <span className="cmt__badge">글쓴이</span>}
                     <time dateTime={c.createdAt} title={new Date(c.createdAt).toLocaleString("ko-KR")}>{timeAgo(c.createdAt)}</time>
                     {c.editedAt && <small>(수정됨)</small>}

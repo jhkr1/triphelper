@@ -126,4 +126,28 @@ test.describe("플래너 (공유 링크로 손님 모드)", () => {
     await expect(page.getByLabel("장소 이름 또는 구글 지도 좌표·링크")).toBeVisible();
     noErrors();
   });
+
+  test("체크리스트: 박스로 체크, 이름을 눌러 고치면 체크가 유지된다", async ({ page }) => {
+    const noErrors = failOnPageError(page);
+    await page.getByRole("tab", { name: "체크리스트" }).click();
+    await page.getByRole("button", { name: "준비물 추가" }).first().click();
+    const add = page.getByPlaceholder(/준비물 이름/);
+    for (const x of ["스모크 칫솔", "스모크 치약"]) { await add.fill(x); await add.press("Enter"); }
+    await add.press("Escape");
+
+    await page.getByLabel("스모크 칫솔 챙김").check();
+    await page.getByRole("button", { name: "스모크 칫솔 이름 고치기" }).click();
+    const edit = page.getByRole("textbox", { name: "스모크 칫솔 이름 고치기" });
+    await expect(page.getByLabel("스모크 칫솔 챙김")).toBeChecked(); // 이름을 눌러도 체크는 그대로
+
+    await edit.fill("스모크 치약");
+    await edit.press("Enter");
+    await expect(page.getByRole("alert").filter({ hasText: "이미 목록에 있어요" })).toBeVisible();
+
+    await edit.fill("스모크 전동 칫솔");
+    await edit.press("Enter");
+    await expect(page.getByLabel("스모크 전동 칫솔 챙김")).toBeChecked();
+    await expect(page.getByLabel("스모크 칫솔 챙김")).toHaveCount(0);
+    noErrors();
+  });
 });

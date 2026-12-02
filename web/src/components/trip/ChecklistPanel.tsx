@@ -5,9 +5,9 @@ import {
   DndContext, DragOverlay, KeyboardSensor, MouseSensor, TouchSensor, closestCenter, pointerWithin, useDroppable, useSensor, useSensors,
   type CollisionDetection, type DragEndEvent, type DragOverEvent, type DragStartEvent,
 } from "@dnd-kit/core";
-import { SortableContext, arrayMove, sortableKeyboardCoordinates, useSortable, verticalListSortingStrategy } from "@dnd-kit/sortable";
-import { CSS } from "@dnd-kit/utilities";
+import { SortableContext, arrayMove, sortableKeyboardCoordinates, verticalListSortingStrategy } from "@dnd-kit/sortable";
 import { Icon } from "@/components/ui/Icon";
+import { ChecklistItem, itemId } from "./ChecklistItem";
 import { dayLabel } from "@/lib/trip-model";
 import type { Checklist } from "@/types/trip";
 
@@ -23,8 +23,7 @@ type Groups = Record<string, string[]>;
 
 const RAIN_ITEMS = ["우산", "방수 겉옷"];
 
-// 끌어서 옮기기용 id: 준비물 i: · 카테고리 칸 g: · 가방 탭 b:
-const itemId = (x: string) => `i:${x}`;
+// 끌어서 옮기기용 id: 준비물 i:(itemId) · 카테고리 칸 g: · 가방 탭 b:
 const groupId = (g: string) => `g:${g}`;
 const bagId = (b: string) => `b:${b}`;
 const nameOf = (id: string) => id.slice(2);
@@ -64,24 +63,6 @@ function BagTab({ name, selected, dragging, keyboard, done, total, onClick }: {
 function GroupBox({ name, keyboard, children }: { name: string; keyboard: boolean; children: React.ReactNode }) {
   const { setNodeRef, isOver } = useDroppable({ id: groupId(name), disabled: keyboard });
   return <ul ref={setNodeRef} className={isOver ? "chk is-over" : "chk"}>{children}</ul>;
-}
-
-function Item({ name, done, onToggle, onRemove }: { name: string; done: boolean; onToggle: (on: boolean) => void; onRemove: () => void }) {
-  const { attributes, listeners, setNodeRef, setActivatorNodeRef, transform, transition, isDragging } = useSortable({ id: itemId(name) });
-  return (
-    <li ref={setNodeRef} className={isDragging ? "is-ghost" : undefined} style={{ transform: CSS.Translate.toString(transform), transition }}>
-      <span ref={setActivatorNodeRef} className="chk__grip" {...attributes} {...listeners} aria-label={`${name} 옮기기 · 스페이스로 들어서 방향키로 옮기기`}>
-        <Icon name="grip" />
-      </span>
-      <label>
-        <input type="checkbox" checked={done} onChange={(e) => onToggle(e.target.checked)} />
-        <span>{name}</span>
-        <button type="button" className="del" aria-label={`${name} 삭제`} onClick={(e) => { e.preventDefault(); onRemove(); }}>
-          <Icon name="x" />
-        </button>
-      </label>
-    </li>
-  );
 }
 
 /** 카테고리 이름: 누르면 바로 고치기 */
@@ -261,6 +242,14 @@ export function ChecklistPanel({ checklist, onChange, countryName, rainyDay }: P
     setHint("");
     return true;
   }
+  /** 준비물 이름 바꾸기: 자리와 체크 상태는 그대로 */
+  function renameItem(group: string, from: string, to: string) {
+    setGroups(
+      { ...groups, [group]: groups[group].map((x) => (x === from ? to : x)) },
+      checklist.done.map((x) => (x === from ? to : x)),
+    );
+    setHint("");
+  }
   function addGroup(e: FormEvent) {
     e.preventDefault();
     const name = (newGroup ?? "").trim();
@@ -342,7 +331,15 @@ export function ChecklistPanel({ checklist, onChange, countryName, rainyDay }: P
                 <GroupBox name={group} keyboard={Boolean(drag?.keyboard)}>
                   {groups[group].length === 0 && <li className="chk__empty">준비물을 여기로 끌어 놓거나 아래 ‘준비물 추가’를 누르세요</li>}
                   {groups[group].map((x) => (
-                    <Item key={x} name={x} done={checklist.done.includes(x)} onToggle={(on) => toggle(x, on)} onRemove={() => removeItem(group, x)} />
+                    <ChecklistItem
+                      key={x}
+                      name={x}
+                      done={checklist.done.includes(x)}
+                      onToggle={(on) => toggle(x, on)}
+                      onRemove={() => removeItem(group, x)}
+                      taken={(n) => all.includes(n)}
+                      onRename={(to) => renameItem(group, x, to)}
+                    />
                   ))}
                 </GroupBox>
               </SortableContext>

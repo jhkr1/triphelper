@@ -96,10 +96,17 @@
 .planner .grp{margin-bottom:18px}
 .planner .grp h4{margin:0 0 8px;font-size:.78rem;letter-spacing:.14em;color:var(--mute);font-weight:600}
 .planner .chk{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.planner .chk label{display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);cursor:pointer;transition:.15s}
-.planner .chk label:hover{border-color:var(--blue)}
-.planner .chk input{width:20px;height:20px;accent-color:var(--blue);flex:none}
-.planner .chk input:checked+span{color:var(--mute);text-decoration:line-through}
+.planner .chk__row{display:flex;align-items:center;gap:2px;padding:0 8px 0 0;min-height:46px;border:1px solid var(--line);border-radius:14px;background:var(--card);transition:.15s}
+.planner .chk__row:hover,.planner .chk__row.is-editing{border-color:var(--blue)}
+/* 박스 그림은 20px, 누르는 곳은 44px */
+.planner .chk__box{flex:none;display:grid;place-items:center;width:44px;height:44px;cursor:pointer;border-radius:12px}
+.planner .chk__box input{width:20px;height:20px;margin:0;accent-color:var(--blue);cursor:pointer}
+.planner .chk__name{flex:1;min-width:0;text-align:left;border:0;background:none;color:inherit;font:inherit;padding:8px 6px;border-radius:8px;cursor:text;overflow-wrap:anywhere;text-decoration:underline dotted transparent;text-underline-offset:4px;transition:text-decoration-color .15s}
+.planner .chk__name:hover,.planner .chk__name:focus-visible{text-decoration-color:currentColor}
+.planner .chk__name:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+.planner .chk__row.is-done .chk__name{color:var(--mute);text-decoration:line-through}
+.planner .chk__input{flex:1;min-width:0;width:0;border:1px solid var(--blue);box-shadow:0 0 0 3px #2563eb33;background:var(--bg);color:var(--ink);border-radius:8px;padding:6px 8px;font:inherit;outline:0}
+.planner .chk__err{flex:none;color:#dc2626;font-size:.75rem;margin-left:6px}
 .planner .chk .del{margin-left:auto;border:0;background:transparent;color:var(--mute);width:28px;height:28px;border-radius:50%}
 .planner .chk .del:hover{background:var(--soft);color:#dc2626}
 .planner .addrow{display:flex;gap:8px;margin-top:6px}
@@ -418,7 +425,7 @@
 
 /* 체크리스트: 카테고리 편집 · 끌어서 옮기기 */
 .planner .chk li{display:flex;align-items:center;gap:4px}
-.planner .chk li>label{flex:1;min-width:0}
+.planner .chk li>.chk__row{flex:1;min-width:0}
 .planner .chk__grip{flex:none;display:grid;place-items:center;width:28px;height:40px;border-radius:8px;color:var(--mute);cursor:grab;touch-action:none}
 .planner .chk__grip:hover{background:var(--soft);color:var(--ink)}
 .planner .chk__grip:focus-visible{outline:2px solid var(--blue);outline-offset:1px}

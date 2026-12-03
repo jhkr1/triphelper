@@ -114,6 +114,8 @@ h1{font:800 clamp(2.2rem,4.6vw,3.6rem)/1.2 var(--sans);margin:0 0 16px;letter-sp
 .globe-zoom button{width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;background:var(--card);color:var(--ink);font-size:1.15rem;box-shadow:var(--shadow-sm);transition:.2s}
 .globe-zoom button:hover:not([disabled]){border-color:var(--blue);color:var(--blue)}
 .globe-zoom button[disabled]{opacity:.4;cursor:default}
+/* 휴대폰: 오른쪽 아래 도움말(?) 버튼과 겹치지 않게 위로 */
+@media (max-width:640px){.globe-zoom{bottom:auto;top:4%}}
 #globe:active{cursor:grabbing}
 .globe-wrap figcaption{margin-top:6px;color:var(--mute);font-size:.82rem;letter-spacing:.04em}
 .ocean-stop--1{stop-color:var(--ocean1)}.ocean-stop--2{stop-color:var(--ocean2)}.ocean-stop--3{stop-color:var(--ocean3)}
@@ -150,7 +152,7 @@ h1{font:800 clamp(2.2rem,4.6vw,3.6rem)/1.2 var(--sans);margin:0 0 16px;letter-sp
 .ed__lede{font:500 clamp(1.1rem,2vw,1.4rem)/1.7 var(--sans);max-width:46ch;color:var(--text2);margin:0 0 34px;word-break:keep-all;text-wrap:pretty}
 .meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));border-block:1px solid var(--line);margin:0 0 clamp(40px,6vw,80px)}
 .meta div{padding:16px 20px 16px 0}
-.meta dt{font-size:.7rem;font-weight:600;letter-spacing:.16em;color:var(--mute);text-transform:uppercase;margin-bottom:6px}
+.meta dt{font-size:.8rem;font-weight:600;letter-spacing:.16em;color:var(--mute);text-transform:uppercase;margin-bottom:6px}
 .meta dd{margin:0;font-weight:700}
 
 .ed__body{display:grid;grid-template-columns:200px minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
@@ -232,7 +234,7 @@ h1{font:800 clamp(2.2rem,4.6vw,3.6rem)/1.2 var(--sans);margin:0 0 16px;letter-sp
 /* 국가 정보 */
 .facts-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
 .facts-list li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:grid;gap:6px}
-.facts-list .list-item-title{font-size:.72rem;letter-spacing:.14em;color:var(--mute);font-weight:600}
+.facts-list .list-item-title{font-size:.8rem;letter-spacing:.14em;color:var(--mute);font-weight:600}
 .facts-list .list-item-description{font-weight:700}
 
 /* 회화 */
@@ -383,6 +385,13 @@ button.acct__row:hover{background:var(--soft)}
   .top__nav{display:none}
   .acct__nav{display:block}
 }
+/* 휴대폰: 입력칸 글자가 16px보다 작으면 iOS Safari가 눌렀을 때 화면을 확대한다 */
+@media (max-width:640px){
+  input:not([type=checkbox]):not([type=radio]):not([type=range]),textarea,select{font-size:16px!important}
+}
+/* 글자 모양 링크: 모양은 그대로, 누르는 영역만 높이 44px */
+.crumb,.foot__links a{position:relative}
+.crumb::after,.foot__links a::after{content:"";position:absolute;left:-6px;right:-6px;top:50%;height:44px;transform:translateY(-50%)}
 
 /* 사이트 전용 아이콘: 날씨는 날씨 색으로 */
 .ticon--sun{color:#f59e0b}

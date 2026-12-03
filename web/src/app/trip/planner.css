@@ -11,6 +11,12 @@
 .planner .hd__meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
 .planner .hd__meta .date-cta{margin-left:0}
 .planner .hd__set{border:0;background:none;padding:0;color:var(--text2);font:inherit;font-weight:600;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px;cursor:pointer}
+/* 글자 모양 버튼: 모양은 그대로, 누르는 영역만 넓힌다 (휴대폰 손가락) */
+.planner .hd__set,.planner .grp__name,.planner .stop__ph figcaption a{position:relative}
+.planner .hd__set::after,.planner .grp__name::after,.planner .stop__ph figcaption a::after{content:"";position:absolute;left:-6px;right:-6px;top:50%;height:44px;transform:translateY(-50%)}
+/* 장소 카드 시간: 바로 아래 장소 이름에 덜 걸치게 위쪽으로 더 넓힌다 */
+.planner .tp--inline .tp__btn{position:relative}
+.planner .tp--inline .tp__btn::after{content:"";position:absolute;inset:-12px -6px -4px}
 .planner .hd__set:hover,.planner .hd__set[aria-expanded="true"]{color:var(--blue);text-decoration-color:currentColor}
 .planner .hd__share{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 /* 보조 버튼: 테두리 없이 옅은 바탕만 (버튼인 줄은 알아보되 링크 공유보다 약하게) */
@@ -61,7 +67,7 @@
 .planner .stop__txt{flex:1;min-width:0}
 .planner .stop__ph{flex:none;width:112px;margin:0}
 .planner .stop__ph img{display:block;width:112px;height:84px;object-fit:cover;border-radius:12px;background:var(--line)}
-.planner .stop__ph figcaption{margin-top:4px;font-size:.66rem;color:var(--mute);text-align:right}
+.planner .stop__ph figcaption{margin-top:4px;font-size:.75rem;color:var(--mute);text-align:right}
 .planner .stop__ph figcaption a{color:inherit}
 .planner .stop__ph--loading{width:112px;height:84px;border-radius:12px;background:linear-gradient(90deg,var(--line),var(--soft),var(--line));background-size:200% 100%;animation:shimmer 1.2s infinite}
 @keyframes shimmer{to{background-position:-200% 0}}

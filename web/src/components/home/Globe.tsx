@@ -68,7 +68,8 @@ export function Globe({ list, activeSlug, labelOf, onSelect, ariaLabel, zoomInLa
     // 마우스를 올렸거나 키보드 초점이 있는 나라 (땅과 이름표를 함께 강조)
     let hoverSlug: string | null = null;
     const byIso = new Map(list.filter((d) => d.isoNumeric != null).map((d) => [d.isoNumeric!, d]));
-    const setHover = (slug: string | null) => { hoverSlug = slug; draw(); };
+    // 강조만 바뀌므로 나라 모양은 다시 계산하지 않는다 (드래그 중 나라 경계를 지날 때마다 전체를 그리면 무겁다)
+    const setHover = (slug: string | null) => { hoverSlug = slug; highlight(); };
 
     // 나라마다 이름표 자리 하나. 키보드로 고르는 단추 역할도 한다.
     // 지도에 모양이 있는 나라(.pin--area)는 점을 그리지 않고(CSS), 모양이 없는 작은 곳만 작은 점을 그린다
@@ -86,21 +87,36 @@ export function Globe({ list, activeSlug, labelOf, onSelect, ariaLabel, zoomInLa
     // 땅 위 이름은 나라 가운데에, 작은 점의 이름은 점 오른쪽에
     pins.append("text").attr("text-anchor", (d) => (d.isoNumeric == null ? "start" : "middle")).attr("x", (d) => (d.isoNumeric == null ? 10 : 0)).attr("y", 5);
 
-    function draw() {
-      const { activeSlug: activeNow, labelOf: label } = latest.current;
+    /** 고른 나라 · 마우스를 올린 나라 강조 (모양은 그대로, 클래스만) */
+    function highlight() {
+      const activeNow = latest.current.activeSlug;
       const active = list.find((d) => d.slug === activeNow) ?? null;
-      const rotation = proj.rotate();
-      const center: [number, number] = [-rotation[0], -rotation[1]];
-      svg.select(".sphere").attr("d", path({ type: "Sphere" }));
-      svg.select(".grat").attr("d", path(graticule));
-      svg.select(".rim").attr("d", path({ type: "Sphere" }));
       if (countries) {
-        countries.attr("d", path)
+        countries
           .classed("sel", (f) => Number(f.id) === active?.isoNumeric)
           .classed("hover", (f) => hoverSlug != null && byIso.get(Number(f.id))?.slug === hoverSlug);
         // 고른 나라의 테두리가 이웃 나라에 가리지 않게 맨 위로
         countries.filter(".sel").raise();
       }
+      pins.classed("active", (d) => d.slug === activeNow).classed("hover", (d) => d.slug === hoverSlug);
+      pins.filter(".active").raise();
+    }
+
+    // 드래그·핀치 이벤트는 한 장면에 여러 번 올 수 있어서, 그리기는 다음 장면에 한 번만 한다
+    let frame = 0;
+    function requestDraw() {
+      if (!frame) frame = requestAnimationFrame(() => { frame = 0; draw(); });
+    }
+
+    function draw() {
+      if (frame) { cancelAnimationFrame(frame); frame = 0; }
+      const label = latest.current.labelOf;
+      const rotation = proj.rotate();
+      const center: [number, number] = [-rotation[0], -rotation[1]];
+      svg.select(".sphere").attr("d", path({ type: "Sphere" }));
+      svg.select(".grat").attr("d", path(graticule));
+      svg.select(".rim").attr("d", path({ type: "Sphere" }));
+      if (countries) countries.attr("d", path);
       pins.each(function (d) {
         const lngLat = toLngLatTuple(d.center);
         const visible = d3.geoDistance(lngLat, center) < Math.PI / 2 - 0.04;
@@ -110,8 +126,7 @@ export function Globe({ list, activeSlug, labelOf, onSelect, ariaLabel, zoomInLa
         if (p) g.attr("transform", `translate(${p[0]},${p[1]})`).attr("aria-label", label(d));
         g.select("text").text(label(d));
       });
-      pins.classed("active", (d) => d.slug === activeNow).classed("hover", (d) => d.slug === hoverSlug);
-      pins.filter(".active").raise();
+      highlight();
     }
 
     // 나라를 골라 확대를 되돌리는 중에는 zoom "start"가 회전 연출을 끊지 않게 한다
@@ -165,19 +180,36 @@ export function Globe({ list, activeSlug, labelOf, onSelect, ariaLabel, zoomInLa
         last = t;
         latest.current.onZoom?.(t.k);
         proj.scale(R * t.k);
-        draw();
+        requestDraw();
       })
       .on("end", (e: d3.D3ZoomEvent<SVGSVGElement, unknown>) => onZoomEnd.current(e.transform.k));
     svg.call(zoom).on("dblclick.zoom", null);
+
+    // 사용자가 지구본을 잡으면 진행 중인 확대 연출(+/− 버튼, 나라 선택 뒤 되돌리기)도 멈춘다.
+    // d3.zoom은 이름 없는 연출만 멈추므로, 그대로 두면 연출과 손가락이 서로 배율·위치를 덮어써 지구본이 튄다.
+    // d3.zoom의 mousedown/touchstart보다 먼저 오는 pointerdown(캡처)에서 멈춰야 새 제스처가 엉키지 않는다.
+    const stopZoomAnims = (e: PointerEvent | WheelEvent) => {
+      if (e.type === "wheel" ? !(e as WheelEvent).ctrlKey : e.button !== 0) return;
+      svg.interrupt("zoom-btn");
+      svg.interrupt("zoom-reset");
+    };
+    el.addEventListener("pointerdown", stopZoomAnims, true);
+    el.addEventListener("wheel", stopZoomAnims, { capture: true, passive: true });
 
     function zoomBy(factor: number) {
       interacted = true;
       zoom.scaleBy(svg.transition("zoom-btn").duration(reduceMotion ? 0 : 250), factor);
     }
 
+    // 지구본이 화면 밖(아래로 스크롤)이면 자동 회전을 쉰다 (보이지 않는데 매 장면 그리면 스크롤이 버벅인다)
+    let onScreen = true;
+    const io = typeof IntersectionObserver === "undefined" ? null : new IntersectionObserver(([entry]) => { onScreen = entry.isIntersecting; });
+    io?.observe(el);
+
     // 사용자가 만지기 전까지 천천히 자동 회전
     const timer = reduceMotion ? null : d3.timer(() => {
       if (interacted) { timer?.stop(); return; }
+      if (!onScreen) return;
       const r = proj.rotate();
       proj.rotate([r[0] + 0.12, r[1]]);
       draw();
@@ -204,6 +236,10 @@ export function Globe({ list, activeSlug, labelOf, onSelect, ariaLabel, zoomInLa
     return () => {
       cancelled = true;
       timer?.stop();
+      io?.disconnect();
+      cancelAnimationFrame(frame);
+      el.removeEventListener("pointerdown", stopZoomAnims, true);
+      el.removeEventListener("wheel", stopZoomAnims, true);
       svg.interrupt();
       svg.interrupt("zoom-btn");
       svg.interrupt("zoom-reset");

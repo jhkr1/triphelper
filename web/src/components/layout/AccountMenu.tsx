@@ -131,6 +131,9 @@ export function AccountMenu() {
               로그아웃
             </button>
           )}
+          {me && (
+            <Link className="acct__leave" href="/account/" onClick={() => setOpen(false)}>회원 탈퇴</Link>
+          )}
         </div>
       )}
     </div>

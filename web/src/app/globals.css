@@ -380,6 +380,8 @@ button.acct__row:hover{background:var(--soft)}
 
 
 .acct__logout{margin-top:6px;color:var(--mute)}
+.acct__leave{display:block;margin-top:2px;padding:12px 0 4px;text-align:center;color:var(--mute);font-size:.8rem;text-decoration:underline;text-underline-offset:3px}
+.acct__leave:hover{color:#dc2626}
 /* 휴대폰: 상단 바의 주 메뉴를 메뉴 안으로 */
 @media (max-width:640px){
   .top__nav{display:none}

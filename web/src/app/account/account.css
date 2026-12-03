@@ -1,0 +1,17 @@
+/* 회원 탈퇴 (/account/) */
+.planner .acct-del{width:calc(100% - 32px);max-width:560px;margin:clamp(32px,8vh,72px) auto;display:grid;gap:14px}
+.planner .acct-del h1{margin:0;font-size:clamp(1.4rem,3.4vw,1.8rem);letter-spacing:-.02em}
+.planner .acct-del__lead{margin:0;line-height:1.7;color:var(--text2);word-break:keep-all}
+.planner .acct-del__list{margin:0;padding:14px 18px 14px 34px;border:1px solid var(--line);border-radius:14px;background:var(--soft);display:grid;gap:8px;line-height:1.6}
+.planner .acct-del__warn{display:block;color:#dc2626;font-size:.88rem;word-break:keep-all}
+.planner .acct-del__note{margin:0;color:var(--mute);font-size:.88rem;line-height:1.6;word-break:keep-all}
+.planner .acct-del__form{display:grid;gap:8px;margin-top:6px}
+.planner .acct-del__form label{font-size:.92rem;font-weight:600}
+.planner .acct-del__form input{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:10px 12px;font:inherit;font-size:1rem}
+.planner .acct-del__form input:focus{outline:0;border-color:#dc2626;box-shadow:0 0 0 3px #dc262622}
+.planner .acct-del__err{margin:0;color:#dc2626;font-size:.88rem}
+.planner .acct-del__btns{display:flex;gap:8px;justify-content:flex-end;margin-top:6px}
+.planner .acct-del__go{background:#dc2626;border-color:#dc2626;color:#fff}
+.planner .acct-del__go:hover:not(:disabled){background:#b91c1c;border-color:#b91c1c}
+.planner .acct-del__go:disabled{opacity:.45;cursor:not-allowed}
+.acct-del__home{justify-self:center;text-decoration:none}

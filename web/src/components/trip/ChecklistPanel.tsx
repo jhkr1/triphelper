@@ -8,6 +8,7 @@ import {
 import { SortableContext, arrayMove, sortableKeyboardCoordinates, verticalListSortingStrategy } from "@dnd-kit/sortable";
 import { Icon } from "@/components/ui/Icon";
 import { ChecklistItem, itemId } from "./ChecklistItem";
+import { BagAdd, BagTab } from "./ChecklistBags";
 import { dayLabel } from "@/lib/trip-model";
 import type { Checklist } from "@/types/trip";
 
@@ -23,9 +24,8 @@ type Groups = Record<string, string[]>;
 
 const RAIN_ITEMS = ["우산", "방수 겉옷"];
 
-// 끌어서 옮기기용 id: 준비물 i:(itemId) · 카테고리 칸 g: · 가방 탭 b:
+// 끌어서 옮기기용 id: 준비물 i:(itemId) · 카테고리 칸 g: · 가방 탭 b:(bagId)
 const groupId = (g: string) => `g:${g}`;
-const bagId = (b: string) => `b:${b}`;
 const nameOf = (id: string) => id.slice(2);
 
 /** 가방 탭 위를 먼저, 그다음 준비물, 마지막으로 카테고리 칸 */
@@ -46,18 +46,6 @@ const renameKey = (groups: Groups, from: string, to: string): Groups =>
 const groupOfItem = (groups: Groups, item: string) => Object.keys(groups).find((g) => groups[g].includes(item));
 
 /* ───────── 작은 부품 ───────── */
-
-function BagTab({ name, selected, dragging, keyboard, done, total, onClick }: {
-  name: string; selected: boolean; dragging: boolean; keyboard: boolean; done: number; total: number; onClick: () => void;
-}) {
-  // 키보드로 옮길 때는 방향키가 가방 탭으로 튀지 않게 탭을 놓을 곳에서 뺀다
-  const { setNodeRef, isOver } = useDroppable({ id: bagId(name), disabled: keyboard });
-  return (
-    <button ref={setNodeRef} className={`bag${dragging && !selected ? " bag--drop" : ""}${isOver && !selected ? " bag--over" : ""}`} role="tab" aria-selected={selected} onClick={onClick}>
-      {name}<em>{done}/{total}</em>
-    </button>
-  );
-}
 
 /** 카테고리 칸 (빈 카테고리에도 놓을 수 있게). 키보드로 옮길 때는 준비물 사이로만 움직이도록 뺀다 */
 function GroupBox({ name, keyboard, children }: { name: string; keyboard: boolean; children: React.ReactNode }) {
@@ -263,13 +251,30 @@ export function ChecklistPanel({ checklist, onChange, countryName, rainyDay }: P
     const { [name]: gone, ...rest } = groups;
     setGroups(rest, checklist.done.filter((x) => !gone.includes(x)));
   }
+  /** 새 가방은 '기타' 카테고리 하나로 시작해 바로 준비물을 넣을 수 있게 (만들었으면 true) */
+  function addBag(name: string) {
+    if (checklist.bags[name]) { setHint(`'${name}' 가방이 이미 있어요`); return false; }
+    setBags((bags) => ({ ...bags, [name]: { "기타": [] } }));
+    setBag(name);
+    setHint("");
+    return true;
+  }
+  /** 가방과 그 안 준비물 지우기. 준비물은 되돌리기에 없으므로 들어 있으면 묻는다. 마지막 가방은 남긴다 */
+  function removeBag(name: string) {
+    const items = itemsOf(name);
+    if (items.length && !confirm(`"${name}"과(와) 안에 든 준비물 ${items.length}개를 삭제할까요?`)) return;
+    setBags((bags) => { delete bags[name]; return bags; }, checklist.done.filter((x) => !items.includes(x)));
+    setBag(bagNames.find((b) => b !== name) ?? "");
+    setHint(`'${name}' 가방을 삭제했어요`);
+  }
   function addRainItem(item: string) {
+    // 보조 가방을 지웠으면 지금 보는 가방에 (지운 가방을 되살리지 않게)
+    const to = checklist.bags["보조 가방"] || !current ? "보조 가방" : current;
     setBags((bags) => {
-      bags["보조 가방"] ??= {};
-      (bags["보조 가방"]["기타"] ??= []).push(item);
+      ((bags[to] ??= {})["기타"] ??= []).push(item);
       return bags;
     });
-    setBag("보조 가방");
+    setBag(to);
   }
 
   return (
@@ -289,22 +294,30 @@ export function ChecklistPanel({ checklist, onChange, countryName, rainyDay }: P
           onDragEnd={onDragEnd}
           onDragCancel={() => setDrag(null)}
         >
-          <div className="bags" role="tablist" aria-label="가방">
-            {bagNames.map((b) => {
-              const items = itemsOf(b);
-              return (
-                <BagTab
-                  key={b}
-                  name={b}
-                  selected={b === current}
-                  dragging={Boolean(drag) && !drag?.keyboard}
-                  keyboard={Boolean(drag?.keyboard)}
-                  done={items.filter((x) => checklist.done.includes(x)).length}
-                  total={items.length}
-                  onClick={() => { setBag(b); setHint(""); }}
-                />
-              );
-            })}
+          <div className="bags">
+            <div className="bags__tabs" role="tablist" aria-label="가방">
+              {bagNames.map((b) => {
+                const items = itemsOf(b);
+                return (
+                  <BagTab
+                    key={b}
+                    name={b}
+                    selected={b === current}
+                    dragging={Boolean(drag) && !drag?.keyboard}
+                    keyboard={Boolean(drag?.keyboard)}
+                    done={items.filter((x) => checklist.done.includes(x)).length}
+                    total={items.length}
+                    onClick={() => { setBag(b); setHint(""); }}
+                  />
+                );
+              })}
+            </div>
+            {!drag && <BagAdd onAdd={addBag} />}
+            {!drag && current && bagNames.length > 1 && (
+              <button type="button" className="bag__del" onClick={() => removeBag(current)}>
+                {current} 삭제
+              </button>
+            )}
           </div>
           {drag && !drag.keyboard && <p className="ck-hint">다른 가방 탭 위에 놓으면 그 가방으로 옮겨요</p>}
 
@@ -352,7 +365,7 @@ export function ChecklistPanel({ checklist, onChange, countryName, rainyDay }: P
           </DragOverlay>
         </DndContext>
 
-        {newGroup === null ? (
+        {!current ? null : newGroup === null ? (
           <button type="button" className="grp__add" onClick={() => setNewGroup("")}><Icon name="plus" />카테고리 추가</button>
         ) : (
           <form className="addrow" onSubmit={addGroup}>

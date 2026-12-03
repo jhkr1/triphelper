@@ -150,4 +150,32 @@ test.describe("플래너 (공유 링크로 손님 모드)", () => {
     await expect(page.getByLabel("스모크 칫솔 챙김")).toHaveCount(0);
     noErrors();
   });
+
+  test("체크리스트: 가방 추가 → 준비물 넣기 → 확인 후 가방 삭제", async ({ page }) => {
+    const noErrors = failOnPageError(page);
+    await page.getByRole("tab", { name: "체크리스트" }).click();
+
+    await page.getByRole("button", { name: "가방 추가" }).click();
+    await page.getByLabel("새 가방 이름").fill("캐리어");
+    await page.getByLabel("새 가방 이름").press("Enter");
+    await expect(page.getByText("'캐리어' 가방이 이미 있어요")).toBeVisible();
+    await page.getByLabel("새 가방 이름").fill("스모크 배낭");
+    await page.getByLabel("새 가방 이름").press("Enter");
+    const tab = page.getByRole("tab", { name: /스모크 배낭/ });
+    await expect(tab).toHaveAttribute("aria-selected", "true");
+
+    await page.getByRole("button", { name: "준비물 추가" }).click();
+    await page.getByPlaceholder(/준비물 이름/).fill("스모크 물병");
+    await page.getByPlaceholder(/준비물 이름/).press("Enter");
+    await expect(tab).toContainText("0/1");
+
+    let asked = "";
+    page.once("dialog", (d) => { asked = d.message(); void d.accept(); });
+    await page.getByRole("button", { name: "스모크 배낭 삭제" }).click();
+    expect(asked).toContain("준비물 1개");
+    await expect(tab).toHaveCount(0);
+    await expect(page.getByText("스모크 물병")).toHaveCount(0);
+    await expect(page.getByRole("tablist", { name: "가방" }).getByRole("tab", { selected: true })).toHaveCount(1);
+    noErrors();
+  });
 });

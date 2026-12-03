@@ -85,7 +85,16 @@
 .planner .prog__bar{flex:1;height:10px;border-radius:99px;background:var(--line);overflow:hidden}
 .planner .prog__bar i{display:block;height:100%;background:var(--blue);border-radius:99px;transition:width .3s}
 .planner .prog strong{font-size:1.4rem;letter-spacing:-.02em}
-.planner .bags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.planner .bags{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.planner .bags__tabs{display:flex;gap:8px;flex-wrap:wrap}
+.planner .bag--add{display:inline-flex;align-items:center;gap:6px;border-style:dashed;background:transparent;color:var(--text3);cursor:pointer}
+.planner .bag--add:hover{border-color:var(--blue);color:var(--blue)}
+.planner .bag--add .icon{width:14px;height:14px}
+.planner .bag__addform{display:flex;gap:6px;min-width:0}
+.planner .bag__addform input{min-width:0;width:180px;border:1px solid var(--blue);box-shadow:0 0 0 3px #2563eb33;background:var(--bg);color:var(--ink);border-radius:99px;padding:7px 14px;font:inherit;font-size:.9rem;outline:0}
+.planner .bag__addform .btn{padding:7px 14px}
+.planner .bag__del{margin-left:auto;border:0;background:none;color:var(--mute);font:inherit;font-size:.82rem;padding:6px 10px;border-radius:8px;cursor:pointer}
+.planner .bag__del:hover{background:var(--soft);color:#dc2626}
 .planner .bag{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:8px 16px;font-weight:600;font-size:.9rem}
 .planner .bag em{font-style:normal;color:var(--mute);margin-left:6px;font-weight:500}
 .planner .bag[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
